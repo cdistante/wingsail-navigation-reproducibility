@@ -1,5 +1,34 @@
 # Verify the manuscript results
 
+## Six-DOF evaluation
+
+The [Otranto audit packet](../data/reviewer_reruns/otranto_6dof/) contains
+the matched 36-case records for six and eight workers, the ordered gate
+captures and excerpts from the independent clearance and timing audits.
+Both batches completed 36/36 trips with 288/288 ordered 50 m captures.
+After deducting the 3 m reserve, the minimum full swept margins were
++27.048 m against simulated contact truth and +42.283 m against projected
+received reports. All 164,112 underway control decisions in each batch
+were below 5 s. The maxima were 2.809 s with six workers and 3.058 s with
+eight.
+
+The [Brindisi plant comparisons](../data/reviewer_reruns/brindisi_6dof/)
+contain matched 3-DOF and 6-DOF records for October and November with
+archived wind, current and waves. Protected departure with persistence
+forcing completed 6/12 October cases and 12/12 November cases in 6-DOF.
+
+From the repository root, recompute the main outcomes from those records:
+
+~~~sh
+python3 data/reviewer_reruns/otranto_6dof/verify.py
+python3 data/reviewer_reruns/brindisi_6dof/verify.py
+~~~
+
+These commands verify the released case and audit records. A full
+campaign rerun also requires the original forcing and runtime bundle.
+
+## Historical planar evaluation
+
 Run the following from the repository root with Python 3.9 or later.
 
 ~~~sh

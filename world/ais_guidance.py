@@ -278,7 +278,9 @@ def fallback_action(
         last_position = np.array(local_east_north_metres(
             final.latitude, final.longitude, state.latitude, state.longitude,
         ))
-        final_velocity = dynamics._body_to_earth(final.heading) @ np.array((final.surge_speed, final.sway_speed))
+        # Retain the yaw-based projection used by the linear coast estimate.
+        body_to_earth = getattr(dynamics, "_body_to_earth", Fossen3DOFSaildroneDynamics._body_to_earth)
+        final_velocity = body_to_earth(final.heading) @ np.array((final.surge_speed, final.sway_speed))
         if observation.current is not None:
             final_velocity += (observation.current.u, observation.current.v)
         coast_duration = max(0.0, 120.0 - times[-1])

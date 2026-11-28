@@ -42,6 +42,7 @@ from world.animate_episode import EpisodeFrame, SaildroneAnimation
 
 FORMAT = "maritime_world.navigation_replay"
 VERSION = 1
+SUPPORTED_VERSIONS = (1, 2)
 
 
 @dataclass(frozen=True)
@@ -194,9 +195,17 @@ def _decode_grid(row: dict | None) -> ReplayGrid | None:
     )
 
 
+def _decode_boat_state(data: dict) -> BoatState:
+    if "heave_m" in data:
+        from world.fossen_6dof import BoatState6DOF
+
+        return BoatState6DOF(**data)
+    return BoatState(**data)
+
+
 def _decode_episode_frame(row: dict) -> EpisodeFrame:
     observation = row["observation"]
-    observation["boat"] = BoatState(**observation["boat"])
+    observation["boat"] = _decode_boat_state(observation["boat"])
     observation["time"] = np.datetime64(observation["time"], "ns")
     observation["ais_targets"] = tuple(AISTarget(**target) for target in observation["ais_targets"])
     for name, value_type in (
@@ -222,7 +231,7 @@ def _decode_episode_frame(row: dict) -> EpisodeFrame:
         east, north = row["wind_grid"]
         wind_grid = (np.asarray(east, dtype=float), np.asarray(north, dtype=float))
     return EpisodeFrame(
-        BoatState(**row["state"]), WorldObservation(**observation), forecasts,
+        _decode_boat_state(row["state"]), WorldObservation(**observation), forecasts,
         navigation=row["navigation"], wind_grid=wind_grid,
     )
 
@@ -232,7 +241,8 @@ def load_navigation_replay(path: Path | str) -> NavigationReplay:
 
     with _open_text(Path(path), "rt") as recording:
         header = json.loads(recording.readline())
-        if not isinstance(header, dict) or header.get("format") != FORMAT or header.get("version") != VERSION:
+        if (not isinstance(header, dict) or header.get("format") != FORMAT
+                or header.get("version") not in SUPPORTED_VERSIONS):
             raise ValueError("Unsupported navigation replay format or version.")
         view = ReplayView(**header["view"])
         method_lines = header.get("method_lines", [])
