@@ -11,11 +11,24 @@ simulator dependencies installed, run the model and integration tests:
 python3 -m unittest discover -s tests -p test_fossen_6dof.py
 ~~~
 
-The [results guide](RESULTS.md#six-dof-evaluation) documents how to verify
-the new Otranto and Brindisi records. The following rerun workflows use
-the historical planar simulator and its archived fixtures.
+The [results guide](RESULTS.md#verify-from-a-fresh-checkout) documents
+how to verify the six-DOF Otranto and Brindisi records. Checking the
+records requires only Python's standard library.
 
-## Environment
+## Historical planar reruns
+
+From a parent directory, clone the historical release into its own
+checkout before following the simulation steps below. The Otranto
+launcher checks the original source hashes, which match `paper-v1.2`.
+
+~~~sh
+git clone --branch paper-v1.2 --depth 1 \
+  https://github.com/cdistante/wingsail-navigation-reproducibility.git \
+  wingsail-navigation-planar
+cd wingsail-navigation-planar
+~~~
+
+### Environment
 
 Run commands from the checkout root. Use Python 3.12 and keep the Brindisi and Otranto environments separate. Brindisi and the offline forcing check use CasADi 3.8.2. Native Otranto used CasADi 3.7.2 and pandas 2.3.3. Later CasADi versions can change the AIS escape maneuver selected from the same initial state. The reduced GRPO training environment also has a separate NumPy pin.
 

@@ -4,20 +4,16 @@ Research materials for *Forecast and Learned Guidance for an Autonomous Wingsail
 
 ## Start here
 
-- [Verify the reported results](docs/RESULTS.md) using the recorded outcomes and paired comparisons.
+- [Clone the public repository and verify the reported results](docs/RESULTS.md#verify-from-a-fresh-checkout) from the pinned six-DOF results commit.
 - [Inspect the six-DOF Otranto audit](data/reviewer_reruns/otranto_6dof/) and [Brindisi plant comparisons](data/reviewer_reruns/brindisi_6dof/) with recorded waypoint, clearance and timing results.
 - [Inspect the historical planar Otranto and Brindisi reruns](data/reviewer_reruns/README.md) with per-case audits, replays and telemetry.
 - [Run the simulator](docs/RUN_SIMULATION.md) for setup, a small test, and the commands and prerequisites for the native Brindisi and Otranto workflows.
 - [Check data provenance and access](docs/DATA.md) for the archived forcing, bathymetry, and AIS fixtures.
 
-The `paper-v1.1` tag pins the historical planar simulator setup. The `paper-v1.2` tag includes its fresh rerun evidence. On the current branch, verify the released files and recompute the reported comparisons from the archived records:
-
-```sh
-shasum -a 256 -c SHA256SUMS
-python3 scripts/verify_reported_results.py
-python3 data/reviewer_reruns/otranto_6dof/verify.py
-python3 data/reviewer_reruns/brindisi_6dof/verify.py
-```
+The checks use the archived records and Python's standard library. To
+run the [historical planar simulations](docs/RUN_SIMULATION.md#historical-planar-reruns),
+use a separate `paper-v1.2` checkout with the source versions pinned
+in the original run receipts.
 
 ## What's in the repository
 

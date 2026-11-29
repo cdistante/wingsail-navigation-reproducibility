@@ -1,5 +1,24 @@
 # Verify the manuscript results
 
+## Verify from a fresh checkout
+
+The repository is public and cloning over HTTPS requires no GitHub
+account. The verification scripts require Python 3.9 or later and use
+the standard library.
+
+~~~sh
+git clone https://github.com/cdistante/wingsail-navigation-reproducibility.git
+cd wingsail-navigation-reproducibility
+git checkout --detach a906e3227479fc817599d766a3327b55e602025b
+shasum -a 256 -c SHA256SUMS
+python3 data/reviewer_reruns/otranto_6dof/verify.py
+python3 data/reviewer_reruns/brindisi_6dof/verify.py
+~~~
+
+If your system provides `sha256sum`, you can use
+`sha256sum -c SHA256SUMS` for the same integrity check. Run the commands
+from the checkout root.
+
 ## Six-DOF evaluation
 
 The [Otranto audit packet](../data/reviewer_reruns/otranto_6dof/) contains
@@ -17,15 +36,12 @@ contain matched 3-DOF and 6-DOF records for October and November with
 archived wind, current and waves. Protected departure with persistence
 forcing completed 6/12 October cases and 12/12 November cases in 6-DOF.
 
-From the repository root, recompute the main outcomes from those records:
-
-~~~sh
-python3 data/reviewer_reruns/otranto_6dof/verify.py
-python3 data/reviewer_reruns/brindisi_6dof/verify.py
-~~~
-
-These commands verify the released case and audit records. A full
-campaign rerun also requires the original forcing and runtime bundle.
+The Otranto verifier checks the 36 case pairs and ordered captures,
+then recomputes the decision counts and clearance minima from the
+published audits. The Brindisi verifier recomputes the headline
+protected-departure outcomes from the published case records. A full
+six-DOF campaign rerun also requires the original forcing and runtime
+bundle.
 
 ## Historical planar evaluation
 
@@ -37,7 +53,7 @@ python3 scripts/verify_reported_results.py
 
 The check uses the Python standard library. It recomputes the headline counts, paired differences and wind vector errors from the bundled CSV records. It also reads the Otranto audit receipt and verifies the recorded checksums for the pinned native Brindisi and GRPO run records. These checks verify the archived experiments. The simulation and independent swept-geometry audit scripts are separate entry points.
 
-The [fresh rerun report](../data/reviewer_reruns/README.md) links to the independently audited Otranto and Brindisi runs, the trajectories behind those checks, and commands for re-auditing the published files.
+The [historical planar rerun report](../data/reviewer_reruns/README.md) links to the independently audited Otranto and Brindisi runs, the trajectories behind those checks, and commands for re-auditing the published files. The [historical rerun setup](RUN_SIMULATION.md#historical-planar-reruns) uses a separate checkout.
 
 ## Evidence by experiment
 
@@ -56,6 +72,6 @@ The Otranto [ETA-gated replays](../data/results/otranto_layline_eta/runs/) and [
 ## Record scope
 
 - The holdout comparisons distinguish simulated contact truth from the last delivered synthetic AIS report. The archived margin fields distinguish full uncertainty, full uncertainty plus the steering reserve, and the expanded report-centered screen used for admission in later native trials.
-- The protected Brindisi comparison counts clearance only where a command led to applied motion. Two cases per arm never launched. The Otranto and Brindisi wall times describe the original run hosts and measured timing windows.
+- The historical planar protected Brindisi comparison counts clearance only where a command led to applied motion. Two cases per arm never launched. The Otranto and Brindisi wall times describe the original run hosts and measured timing windows.
 - Selected text records use repository-relative paths and portable placeholders for original temporary build directories. The wind-sweep data fields and Otranto run parameters retain their scientific values. Checksums of original environment and source inputs are preserved as provenance. Native Brindisi and GRPO runs and their pinned input records retain their original bytes.
 - The release includes primary results, selected replay trajectories and training evidence. Additional historical runs are represented by their aggregate or paired records where available. The archived study READMEs also describe pilot runs, videos and intermediate outputs from the original research workspace.
