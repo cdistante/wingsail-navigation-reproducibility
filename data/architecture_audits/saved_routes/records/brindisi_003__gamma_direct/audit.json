@@ -1,0 +1,60 @@
+{
+  "run_id": "brindisi_003__gamma_direct",
+  "route": "opencpn_001_003_test",
+  "method": "gamma_direct",
+  "method_label": "Gamma · Direct acados",
+  "directory": "runs/brindisi_003__gamma_direct",
+  "route_file": "v2_source/current_route/opencpn_001_003_test.gpx",
+  "departure": "2026-10-01T13:00:00Z",
+  "scope": "full_route",
+  "radius_m": 50,
+  "cap_s": 6000,
+  "dt_s": 5,
+  "chart": "v2_source/data/bathymetry/gebco_2026_n44.0_s37.0_w14.0_e22.0.nc",
+  "prediction_model": "fossen_3dof",
+  "plant": "fossen_6dof",
+  "controller": "acados-direct",
+  "planner": "gamma",
+  "return_to_start": false,
+  "environment": "native archived wind, current and waves",
+  "ais": false,
+  "heading_deg": 45,
+  "initial_flap_deg": -10,
+  "status": "step_limit",
+  "steps": 1200,
+  "phase": "outbound",
+  "departure_waypoint": "001",
+  "arrival_radius_metres": 50.0,
+  "waypoint_arrivals": [
+    {
+      "phase": "outbound",
+      "waypoint": "002",
+      "step": 643,
+      "distance_metres": 49.225290358442514
+    }
+  ],
+  "active_waypoint": "003",
+  "waypoint_distance_metres": 242.70534205028616,
+  "nmpc_acados": 1200,
+  "audit_status": "verified",
+  "expected_captures": 2,
+  "capture_count": 1,
+  "simulated_seconds": 6000,
+  "track_length_m": 2374.771456790066,
+  "max_absolute_attitude": {
+    "heave_m": 0.19479600308803643,
+    "heel": 4.791767903529779,
+    "pitch": 2.0496921331013374
+  },
+  "replay_sha256": "ff87f5f48971504e11965218538feb1f437c0cd82a05e841588e2c131fcc9112",
+  "return_code": 0,
+  "wall_seconds": 24.851825084002485,
+  "launched_utc": "2026-12-01T16:17:44.139433+00:00",
+  "control_timing": {
+    "samples": 1200,
+    "applied": 1200,
+    "median_applied_s": 0.017125374999523046,
+    "max_applied_s": 0.02094783400025335,
+    "at_or_above_5s": 0
+  }
+}

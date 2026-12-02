@@ -1,0 +1,548 @@
+{
+  "schema_version": 1,
+  "numeric_policy": "Preserve original float values and original statuses; derive elapsed_s only from recorded step and control_s. Null traffic margins mean no traffic was present, not zero clearance.",
+  "redaction_policy": "Repository absolute paths become v2_source/<relative>; external local paths become external_path/<basename>. No user names, host paths, secrets or nonclassical run records are included.",
+  "scope": "Compact source audit values and full decision timing records. Replays, traffic histories, environmental archives and solver binaries are not included. Rechecking physical substeps requires the original simulation artifacts identified by hashes.",
+  "records": {
+    "records/brindisi_003__diffusion_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_003__diffusion_direct/audit.json",
+      "original_sha256": "ac31c8b2a4317816bc3f6bbbe67983a08a727cc9e55c3f753bb24930c9e867bb",
+      "published_sha256": "ff1fe40c76887e410b4e0c7415eb1fbf0cf310fcfe518b3a3f5e8972757dc0eb",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_003__diffusion_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_003__diffusion_direct/experiment.json",
+      "original_sha256": "7fbb4a390d5c9cdf941df5c224854618a65a1cb3118a6e51a441c1048d27e877",
+      "published_sha256": "bcd4a2d35ec94eb1b7adea67dab4bbf6d303e77fe80097784286f47d137bdc9a",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_003__diffusion_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_003__diffusion_direct/execution.json",
+      "original_sha256": "0f774f8e2f88cefadfd5b5fcc017b1c25a127b37a8610ccfa1810a55113b88dd",
+      "published_sha256": "7b963c9784680a50ee7a1083f97f5623b79b9cf139f9d01b62871413bb0033a7",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_003__diffusion_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_003__diffusion_direct/navigation.jsonl.gz",
+      "original_sha256": "d375d200083ad4e21da0b6b7ed48ea22934410d5d974e9af5392349179d1fa5f",
+      "published_sha256": "57b571002afb86233a7df5c276c0ae2596b9d035e3b525f12a03c29c3a162cef",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/brindisi_003__diffusion_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_003__diffusion_direct/run.log",
+      "original_sha256": "ab40fb5829ad3a5574d3130f705b8d50567ab2ba853c5b2151ea7e619fe1e3cc",
+      "published_sha256": "c93bc4ae4c922191d26ca206835f1b88b1f6dbdb424c2576ebd42e4800924fb8",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/brindisi_003__gamma_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_003__gamma_direct/audit.json",
+      "original_sha256": "d18565ee30e9c6518ed1f7a38248fdcc4229f40c848f2ee0faee18446da48873",
+      "published_sha256": "6e750d7f360da5241c1199ccc008782c84972a961443dc41eb20502b8dc802b1",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_003__gamma_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_003__gamma_direct/experiment.json",
+      "original_sha256": "031fcd5ecc3416045ab7f4558655f4d80f06e895ec2d5f0e4dd402d56a21900f",
+      "published_sha256": "638815caada7db2a9ca809f6efeea0e781e4324252e5de1997602419386dea7f",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_003__gamma_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_003__gamma_direct/execution.json",
+      "original_sha256": "64f018c9c04232885beb2435bdfd7bfa4f2dfcdc983b342d63e06cfb267de4fb",
+      "published_sha256": "49453e005ee13242ee348918fee08271ed9fa8e97768ecbef48c087a9845dc5f",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_003__gamma_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_003__gamma_direct/navigation.jsonl.gz",
+      "original_sha256": "ff87f5f48971504e11965218538feb1f437c0cd82a05e841588e2c131fcc9112",
+      "published_sha256": "721ec94e4fb51a881cbfa9aeabf0101b7a05c6077fb0e748c4d3d8914069fb34",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/brindisi_003__gamma_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_003__gamma_direct/run.log",
+      "original_sha256": "8644e1edd3c171ae055653c7c5fb108b5f383874dc8a888c6eb574f765ab3c73",
+      "published_sha256": "9265896306d559ddb9ea614290ec4f50e154c32f6ae618fe06a3f3fca3bdae97",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/brindisi_004__diffusion_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_004__diffusion_direct/audit.json",
+      "original_sha256": "a1be53d37afc7ab9036ffa882d05fb214e9dcc391dc011a30336cd57c68331e1",
+      "published_sha256": "8c8ff03326afa208092dba80c24d93b9d74e791c78a1d6e3646a2c1b52fe2d42",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_004__diffusion_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_004__diffusion_direct/experiment.json",
+      "original_sha256": "d6ba79f51d27ed148c8294bc1f8191c2a1461c49eb16dd59589b63c933eb3a37",
+      "published_sha256": "b84573297dc5479bb5b134ea9a5a3c2f96b8a1c5be209cca1f5680ecfa131e45",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_004__diffusion_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_004__diffusion_direct/execution.json",
+      "original_sha256": "86a2b5b94fb07cbe548380034ba8b08231017ce27ef06fc11c054e1f1fce9044",
+      "published_sha256": "323dda232af5a528a3eb0ca2b27293610c48837b973c9662833f9d8984dc3c64",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_004__diffusion_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_004__diffusion_direct/navigation.jsonl.gz",
+      "original_sha256": "88fd947bfe742586ecdb5599597a49df09b0b1f8c6e38829d3fc903a867f3ac4",
+      "published_sha256": "36e7fb23b2ab1c2eeaa4a2ac537322ef7b9c6d779046e95fdae46a774aa2e99d",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/brindisi_004__diffusion_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_004__diffusion_direct/run.log",
+      "original_sha256": "4d0e3962bd237644b2f0e895c9aa289439714b94509ac04a42d7697f4977acdc",
+      "published_sha256": "bb5db5c597d3f0a85a8e0cabf4befc1352a9e81091042014d6e89c0d34e916c0",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/brindisi_004__gamma_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_004__gamma_direct/audit.json",
+      "original_sha256": "4ef64e8167474e514777903c9cbc0e6c2b82861e1c5ee24e7a4315a6a9120c1b",
+      "published_sha256": "5aa5515d48360f20cb6410fb1c27cd577a8c9a9ad8110dffc0ea43aadf3c3ccc",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_004__gamma_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_004__gamma_direct/experiment.json",
+      "original_sha256": "c25a2b46a0bd6c880f61ef567fbed870472aece0baf975d59c87886e7d1bdbd6",
+      "published_sha256": "4a40f88f857d25aadf1d1b8ceee7523fd4e76a1ba767ebd534cbadaa410864f2",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_004__gamma_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_004__gamma_direct/execution.json",
+      "original_sha256": "02d29c7f901c47bc05ea9534f144e1f4b00acc95c013834975a93eacb449989b",
+      "published_sha256": "445a367053f24b4a6253fadfca0cdbe36351f22f88327f6f087a7905efee6b92",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_004__gamma_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_004__gamma_direct/navigation.jsonl.gz",
+      "original_sha256": "472ca7425563339cffeb8ab0a06e98c0c33797e8ecae947b1fac1d6242365310",
+      "published_sha256": "a59b52d55d748e52a6fd325370191d6e74e93f012081c2b4667baac127fb03bc",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/brindisi_004__gamma_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_004__gamma_direct/run.log",
+      "original_sha256": "b9ce9fdcae31ccc7a62cead7def019bb1ac71aeae6f163e3cb01327dac6ff26b",
+      "published_sha256": "e4c67ef3a7cef092919b8bc36b73d0d5b9c032adcb9cde4d5e4ff5474103e581",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/brindisi_short__diffusion_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_short__diffusion_direct/audit.json",
+      "original_sha256": "cc6201aea0a56cfabb440e47abdbf442bb0677abbf799b2958bc4912196efa36",
+      "published_sha256": "ffef5813e630964d9d2ea280a62d0121b65530d98845c6c156c80907455d6b6c",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_short__diffusion_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_short__diffusion_direct/experiment.json",
+      "original_sha256": "3540138448f5b45e2cf6eff1f26996d8a2a8988b61394f24d4005c67e939f5ab",
+      "published_sha256": "3018644c2fdbb9164a62b161b29702072aa661b0c2e9a3e75356eded5ff678be",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_short__diffusion_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_short__diffusion_direct/execution.json",
+      "original_sha256": "1eeadb085e93924ad52fdffe9c41afb310b0348446e3c624dff128f791e6a166",
+      "published_sha256": "943e83e271edc08a4958c0b60ba3e607ee2caebabfe6c6651c5c4e68948c3b6a",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_short__diffusion_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_short__diffusion_direct/navigation.jsonl.gz",
+      "original_sha256": "ceebc49992ad4cff32aa8dba5f8086a6e7bfa7090878748c7ef834f6e3f4d3de",
+      "published_sha256": "61e8f06e229a44ffb4e876d21b0abaf2fe4a8d872efbd2ac3de9da06d55dae07",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/brindisi_short__diffusion_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_short__diffusion_direct/run.log",
+      "original_sha256": "0a0953f1cd0b89266440650c6d6e20af567aaf7538d7096f65c11793f72d763e",
+      "published_sha256": "276c64e1e9bb2d3f2a9ba14899a344ba28e4043c1b70718cd9f6b21c0ba08ddb",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/brindisi_short__gamma_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_short__gamma_direct/audit.json",
+      "original_sha256": "845830d7296ca32933415e03a5fd8fc8a5b43ca19db726f231a4c1a759d5964f",
+      "published_sha256": "5a8158e24d7cc051d172b071be36a1f43557cc16b1720a7736b1a899219536c3",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_short__gamma_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_short__gamma_direct/experiment.json",
+      "original_sha256": "8020ef55e3f86e53096d5579ed931a61e0a89abac44917eb5c7418a1b8da86b0",
+      "published_sha256": "77cf48ed88484e2d410c0cae9d1125152ef5041f1b8350324962700e9a2ead0f",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_short__gamma_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_short__gamma_direct/execution.json",
+      "original_sha256": "998065ef40cbee41542f2d98fea5d4c5bb40f40f08c00d3fc7b8b950ba117841",
+      "published_sha256": "2888c114a5ca9fce724c2cc06561e5d3515ab55f5e2df51a2b1cbb9a550dab45",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/brindisi_short__gamma_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_short__gamma_direct/navigation.jsonl.gz",
+      "original_sha256": "ce4c771893f5bebbbad7c362a8bd5d1c531d4fc8d1210c1ea2b8e6d2518541c3",
+      "published_sha256": "07973aae1595d876b3597272ce3e1da93b140b4c6528148b69cd835572419114",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/brindisi_short__gamma_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/brindisi_short__gamma_direct/run.log",
+      "original_sha256": "da4160501d64c28f759e6e82be56f9fcbebe3c751c95b3781a042cc1c42d7a4f",
+      "published_sha256": "5b5843b7a1c34023b141255cf5459a3b9f318f894954079c1afbfa632befc985",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/corfu__diffusion_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/corfu__diffusion_direct/audit.json",
+      "original_sha256": "5750a50bf5f7456bee74034f191ba27bd59bf971273236dc59edda2e1e44b57a",
+      "published_sha256": "e49827b8b7d02aef1975dde81f07fa6b3fff43a88b2ce704208aef14a13384d8",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/corfu__diffusion_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/corfu__diffusion_direct/experiment.json",
+      "original_sha256": "afed8c0452d4988c28657901b06979b7341fcc602547e23d71aedcb548e9705e",
+      "published_sha256": "06c4cef81d048417eeed7e83168cecbeca93951669240e24822ed3276c901a72",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/corfu__diffusion_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/corfu__diffusion_direct/execution.json",
+      "original_sha256": "2b1d92949b0d7f205ddf59289f8c4527198104a02a4c737aba816002cfcfb6ca",
+      "published_sha256": "a3454c9998cdaa10ef718a6bc041213d3b479bb3fe6c1ce04d8fcf782bfaf7f1",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/corfu__diffusion_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/corfu__diffusion_direct/navigation.jsonl.gz",
+      "original_sha256": "7d6ae59eed7786256d2087f3e07e27de29a57bcefd4ffa35199571f317483c78",
+      "published_sha256": "350fe50e6a2d152572f1e10f83491c7a9dae66bd2fd4cf1f98bac29fd099f4f7",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/corfu__diffusion_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/corfu__diffusion_direct/run.log",
+      "original_sha256": "ef0d102fd2350363d8144b9e583599777e6fead4c5985776735b36c8dfff4c9d",
+      "published_sha256": "5e17dce06e555d77e5d08e63c0cb2e110c34826a3c66c53bc0d7179dd1dc191c",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/corfu__gamma_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/corfu__gamma_direct/audit.json",
+      "original_sha256": "6d6f2ddf10071042367c718ccab01407b1595de4d04590baa9f1daff2bd00b03",
+      "published_sha256": "0fad605c03a0d2dc1602e8e2c5b7df58a6fe90344536f5307ad43e641f20de7d",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/corfu__gamma_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/corfu__gamma_direct/experiment.json",
+      "original_sha256": "7e39da8284669259723e88d7acc15515af3206e34503907cbeb2eb1ca4510c92",
+      "published_sha256": "8523fd29122e0d6f849e34f2147288b7ab29f08e77aef73f898e5a8b02ba07c4",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/corfu__gamma_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/corfu__gamma_direct/execution.json",
+      "original_sha256": "70e0cc69beac46d99d46fca1ee754ad13382e0ffc8dd6149f5d368bcdb13bc2d",
+      "published_sha256": "c0178048cf64b7b5b3bb952217a8654f11b10efe88a980d1c337558adaf7df5d",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/corfu__gamma_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/corfu__gamma_direct/navigation.jsonl.gz",
+      "original_sha256": "e2eb1432e3812782bdb69731d05e49ff71381256306df07ea3ab36c5c5dd0b60",
+      "published_sha256": "8a609e254dc5e5034818921089d09091fb595b4c63f39940ebd20cf75da8539a",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/corfu__gamma_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/corfu__gamma_direct/run.log",
+      "original_sha256": "dae690368a81089d4978a7a454cb888d1a2129fa8e2f7216db47316535e7f033",
+      "published_sha256": "b9754a3624372dbe75e673ad6a667ebc658334aedf3fad1557a2fe25c542de2f",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/costiera__diffusion_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/costiera__diffusion_direct/audit.json",
+      "original_sha256": "bb5a9c4b49e1d87f93a4ea3ae9275bead44341cdc7096e16f94da11f1f2601cb",
+      "published_sha256": "2aa6514d4a515d079009302c405d67d7db659350b8757293cc8991ba8107a07e",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/costiera__diffusion_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/costiera__diffusion_direct/experiment.json",
+      "original_sha256": "fc4f31447b96f8faa770703f1673da19b0cb3e6aa57164d245f80af086ead284",
+      "published_sha256": "6a1ca92d2e8c8624904b3d3846356a68c11348bc867d2de4ca46721509cf1c2b",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/costiera__diffusion_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/costiera__diffusion_direct/execution.json",
+      "original_sha256": "059f7053f20ec0a7f3e05676c732512346054c5601a79e7a08f14eecf113bf9f",
+      "published_sha256": "b1efb86f0f467de67d7e9a3b01adc458b9d90676aeb8cae324a47cd8d8ee0c1f",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/costiera__diffusion_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/costiera__diffusion_direct/navigation.jsonl.gz",
+      "original_sha256": "91c62b41b85ddd771aa237d3fe2ac789428723e9856662c347f34c958495c2cc",
+      "published_sha256": "1eea53a5241c795387242b3ab4ea3f4f14c04e10d2fa0744c901f23f05cacf6e",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/costiera__diffusion_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/costiera__diffusion_direct/run.log",
+      "original_sha256": "6b3c7871ccf8b35953c984974bddc0c542f9679d4b13f9ce2fb1891e01b45b4c",
+      "published_sha256": "f8a8d589decb18c7465bd999f96722c1d01dbbf06f41c389c121e2341396c67d",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/costiera__gamma_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/costiera__gamma_direct/audit.json",
+      "original_sha256": "028b58cbb6e6d5e9791ee584860cb147e144986a4251335b2f241392275c1cbd",
+      "published_sha256": "17725b0a9f9003c10be3810c98d67c5b0ec86b3779c957aec16338a6d1558554",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/costiera__gamma_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/costiera__gamma_direct/experiment.json",
+      "original_sha256": "84a3e1fa79cb46817fe4cb8625b5da9c5361bd6cd18b0a9e0d55efb81f9f19c9",
+      "published_sha256": "53e0b23aac53d89576015ff7af48126e0444b03984d6edf647e2007088a4ef3f",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/costiera__gamma_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/costiera__gamma_direct/execution.json",
+      "original_sha256": "766d6518bc385ff09237216efc137d05dc6806a4f06ecb6bbe831b19f0beb569",
+      "published_sha256": "d700f16781f70436d94d2eafd26848ad44769dd16199da63b5e148a0aebe60cd",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/costiera__gamma_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/costiera__gamma_direct/navigation.jsonl.gz",
+      "original_sha256": "c8b91f7688d1ac4572f71aedbf56ba661e2264a3067d61ad0b8b39a94b7d6148",
+      "published_sha256": "9558e79a3c92f862984c9cb9146282624c74dace02b46590f95b94e485acd2fa",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/costiera__gamma_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/costiera__gamma_direct/run.log",
+      "original_sha256": "1c12f081ce858d3f098ad8b31078dbf911024794bcf7d80156a30b71b2538cbe",
+      "published_sha256": "0c01698fda87410c937b410772554c1c60be9a4ce3ec97d9dd121462faf3b3d9",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/naples__diffusion_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/naples__diffusion_direct/audit.json",
+      "original_sha256": "832586a84636d2af93e11cc7198032768e93e73ce44e1520e19a32214ef9a954",
+      "published_sha256": "9f6088d90f93669c28da3a11c1d7c590e868f04baaf7db68fbc4fe158021ef0c",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/naples__diffusion_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/naples__diffusion_direct/experiment.json",
+      "original_sha256": "e4bb1b12948d51eda36a95f86f8df36ba398f0a0311c12f5dd0b6fb8dcad1523",
+      "published_sha256": "161015315880745b4b023390b7ef483f8429d8b0bd1600888c020ea9f0b67300",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/naples__diffusion_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/naples__diffusion_direct/execution.json",
+      "original_sha256": "a86786128fabc3f376da37a965d69200b4a9d27ea76fbf78c3d121a8deca333d",
+      "published_sha256": "6f9e6b839f4b9183971ac61a89555a13126d1063ad809c44013a4059415e0e44",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/naples__diffusion_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/naples__diffusion_direct/navigation.jsonl.gz",
+      "original_sha256": "01ca15270f515919cb743b7dc57c62d3cd8c9ca8e1e7cf52e751329363233e16",
+      "published_sha256": "81721f55d9d140c48dd7fcd1bf13775fb50a83d96754f9c7bf061236180e97f7",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/naples__diffusion_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/naples__diffusion_direct/run.log",
+      "original_sha256": "f7b8eff3f8ce949a2ed65087c49ed8c47abb5859691fabdee5034f991acadb6e",
+      "published_sha256": "e4284e1c4dc83dc5dfe241849006e2aef4c4eeebdd9ed194aa438028d6620345",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/naples__gamma_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/naples__gamma_direct/audit.json",
+      "original_sha256": "d3366dd5ce8afc669ad325130b2c94b3b1bec8d271d17713c074f4f1b2991237",
+      "published_sha256": "5fc93472a521f84d7585452e8d0dcfd9c06bcd2fb981a32ca37529446ced55d9",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/naples__gamma_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/naples__gamma_direct/experiment.json",
+      "original_sha256": "822a346245f50e37f5131f97ed9a14b721b993eaf08303022cf5d257d1c05c61",
+      "published_sha256": "92d227c9c44106c0df92998ae441e05c73019fef2925550e62c721d93b3e80ca",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/naples__gamma_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/naples__gamma_direct/execution.json",
+      "original_sha256": "0c54c8021d2213d85764055f78c9bee0b29b33dec34bb60071f89ea172f85786",
+      "published_sha256": "1524cbdc1222a58f3a38eb51466f2f040254192b59123b504de77226de87079a",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/naples__gamma_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/naples__gamma_direct/navigation.jsonl.gz",
+      "original_sha256": "268193d45a0bb3f41f173d0266956bb17710b6de7b27ad26bb2b65b30375e6d6",
+      "published_sha256": "14045d9bd47ff9c96561de2de5f700cff813beee223a1de47a5eca509b14468a",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/naples__gamma_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/naples__gamma_direct/run.log",
+      "original_sha256": "85a8eb48fab3f04c65aaadb750abb1a93173f446d49688aea2816662141aabbc",
+      "published_sha256": "9f015437b13e952cf6df9310753d3510f7f0eab16128a33a2665aebabf965037",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/otranto_003__diffusion_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_003__diffusion_direct/audit.json",
+      "original_sha256": "63b0a8fe67c747f22d7577c604545c8ea916a31015f02319cc9c59165bd8775c",
+      "published_sha256": "8545206a28122d7e800a2eb13e277c25dca312d7d161b03204740dc1c7382d64",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_003__diffusion_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_003__diffusion_direct/experiment.json",
+      "original_sha256": "f48e68dbd2f600072fd987aa78de467905a2d82ac351044b1d481357d6480324",
+      "published_sha256": "300e3460826019f985b520c2f06d86c17d914e531c330d8038434234a0a7837f",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_003__diffusion_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_003__diffusion_direct/execution.json",
+      "original_sha256": "b76162da0e7b383b823cfcf7676081d2f748b9bd64cd5ab67df894d63e7248ed",
+      "published_sha256": "5f2a7f203db27b9e50af29c16581861a486a9980fb64f3d96ffdd4989d4e28db",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_003__diffusion_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_003__diffusion_direct/navigation.jsonl.gz",
+      "original_sha256": "a5e947f37f8aee2a8f002a4759657bcac2e4880bfe5c7ce1e8bd1384193572c9",
+      "published_sha256": "dea854b04b54300b13e63473b288c43c67b724b111f852e54b8ebd9bc564a9d4",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/otranto_003__diffusion_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_003__diffusion_direct/run.log",
+      "original_sha256": "f6bc1aebbd1565c1013e0cc651c2b9e9e1232768f13227707343383e1dadd8c8",
+      "published_sha256": "4cd59321ff6b6430e6bd4eb155e4c4d2169edbe1a83ca0399e53242f8b282e43",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/otranto_003__gamma_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_003__gamma_direct/audit.json",
+      "original_sha256": "ac882a965167be70c8b8d7cd4cf67d5fcc5cb56c7f46c9bb754c91353ad891a2",
+      "published_sha256": "6772455fe8f053d2caef243c0a4585137d4751fad3b8d628e7a03620c9a69e65",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_003__gamma_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_003__gamma_direct/experiment.json",
+      "original_sha256": "a1206937d9d35488f33253a8fbac7b749abe41902c3d494ef60bf65d8cbafe74",
+      "published_sha256": "fe04dbfe3c8fdcc7e8e0eb79ad7905a11213ff5edf73d1f5347a74644dcdde6e",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_003__gamma_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_003__gamma_direct/execution.json",
+      "original_sha256": "d0ebc8a55463af84d68b4ec3201ab469532045c59e253553952a7c4ba14b9408",
+      "published_sha256": "bb3391e7654757d2d5f16a7c38f3160fd9f545853c0f1cb4009678ae41e54d22",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_003__gamma_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_003__gamma_direct/navigation.jsonl.gz",
+      "original_sha256": "a465d32b5ccc1ce2bbc5cb2df1bc80eae738fb4bc320f30485c49f0fb1ca79b2",
+      "published_sha256": "0ffdbd133e466aa14627364b2984773de55fdcc23fd3905e97fece1f4427c3dc",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/otranto_003__gamma_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_003__gamma_direct/run.log",
+      "original_sha256": "358771faccd712956a4333dd6069bc9b6eade66db579042c362bbaddd27fd21d",
+      "published_sha256": "8bfb7b515aa050d02dee27a28cbd6dc44df98480a58fa94f73112488cbabbae5",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/otranto_005__diffusion_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_005__diffusion_direct/audit.json",
+      "original_sha256": "60072818714f3c589645a1f88badcef38dc6bf4ed78a8305dc1f08244fdb5bb7",
+      "published_sha256": "30f777a29e264c3bb2a353bf59d46c77b72a184468d96c0e261026bcde894008",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_005__diffusion_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_005__diffusion_direct/experiment.json",
+      "original_sha256": "8ed8c300f10c1c30ae8946596183ac9f80687076e4252bf7e2f18ba1025929ac",
+      "published_sha256": "1c444534d9bf1ff807dc335166cfcd8e44d7c823328577384e559a742203a486",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_005__diffusion_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_005__diffusion_direct/execution.json",
+      "original_sha256": "f646ac9bfd1da9a637c2c7efa25da27ba4461ac523e241f727510712c2d9c91e",
+      "published_sha256": "bac5490686a436b6c1aabc9d1e8d09ade9ad5a8b3146ecfcf2084a0520aa9d8c",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_005__diffusion_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_005__diffusion_direct/navigation.jsonl.gz",
+      "original_sha256": "3c3da5de5fb95154c9413469f7961ed556d64d9e1f4f31cf86aa2e4bd73acb3b",
+      "published_sha256": "4098bbdcb206798e3656e6e49f3450c90069b8650c2a62c85bdf289947291d58",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/otranto_005__diffusion_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_005__diffusion_direct/run.log",
+      "original_sha256": "ee61dec5726cd6507ec75c50d93f9b264c5c87b03ac5d8cb8259d1f16f0f201f",
+      "published_sha256": "3e43d5102cc1e5baf8206cdd75d029c98fe5e0881c82b65d8ec7fb859e27d006",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/otranto_005__gamma_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_005__gamma_direct/audit.json",
+      "original_sha256": "f1d31d24596b401e58b0914b7bb850e6f07b85a4d1c95f5666491ab9f762231d",
+      "published_sha256": "b3feb8e84db65a5f581ae9f118a3b9a2843c78fdc91e7a2b824bbbe28161b4d6",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_005__gamma_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_005__gamma_direct/experiment.json",
+      "original_sha256": "d6468c93af9d0d2dea8367cb03c30d22ea7cb4e59967b8c40171a5ee6da91d96",
+      "published_sha256": "35f58f7bd1b066b5cbb3be1780d5ba7cec336319b02801bf08a5dad36001a2e0",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_005__gamma_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_005__gamma_direct/execution.json",
+      "original_sha256": "4890cacabfcb7ab724297f33dce13e64b16bc1e1426f25a35d6c95bcae9a0cc3",
+      "published_sha256": "7016fed3efd13d8b528551aa8dea9bbb5ccdf0205096bfcf685972d1bcec7c53",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_005__gamma_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_005__gamma_direct/navigation.jsonl.gz",
+      "original_sha256": "579bce87beb107c669b75def0086a2ede4b7c8a0ac9e2de97784c7bf99909d8c",
+      "published_sha256": "de2948a717409c8a53c277df60593162522215980b29108f3757cbbdda49eea2",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/otranto_005__gamma_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_005__gamma_direct/run.log",
+      "original_sha256": "4015e3af60b434c94e25d842b380af30fc47b5f434b336a76501029535a6d01d",
+      "published_sha256": "4dd30762b486b30a19704bd31d8cae305c1b7105999c8bff751f812e2977f33b",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/otranto_gate__diffusion_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_gate__diffusion_direct/audit.json",
+      "original_sha256": "8f08fea127886217bdd0fe01f3ab6a4673edec3aa23ca3b2ad0e26e37106c346",
+      "published_sha256": "fd9af6fcc6d36ab433acce8a12b39ccaab8574fd6257d81ce62ea10f1ef84c0f",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_gate__diffusion_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_gate__diffusion_direct/experiment.json",
+      "original_sha256": "8ba5e9f5b3da68b3e3551d6475af175bed31cda4ab048769b6c58c7f7bfc4f76",
+      "published_sha256": "bce2835c5c5e44c6b8adb8f6c50d2fb256bf6347ec87b3f8e102f5bbff8cd70d",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_gate__diffusion_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_gate__diffusion_direct/execution.json",
+      "original_sha256": "1530552cc719e5031f9391f55d5fedf2766ba347ca1cfdd2761ecbb8383df257",
+      "published_sha256": "4e3ca5354fc99e26ff8bfb54004e925ec952b3e543a05eb3890e693ed695006e",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_gate__diffusion_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_gate__diffusion_direct/navigation.jsonl.gz",
+      "original_sha256": "bb1b55be75585c03a24896e5919d14ce20e03380cbb6bda84eda35a8670e9a39",
+      "published_sha256": "42c70d54be74813a96fca35aa9f66808cefa469b6b964b6b9ea2d0d6aebf141d",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/otranto_gate__diffusion_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_gate__diffusion_direct/run.log",
+      "original_sha256": "a8495d2c27c8807804ce6df2e2a45609b5ef023ec739035371c7180c691b20f8",
+      "published_sha256": "3f4e2b0e5c9b9558f476fc440fc652035e4de8c69cc962c80a53a55ffd4c0a82",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    },
+    "records/otranto_gate__gamma_direct/audit.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_gate__gamma_direct/audit.json",
+      "original_sha256": "2dc1e692ac6540c12cdb63ce898b3c69eba470da1f55a5c50d56e763dbeafa90",
+      "published_sha256": "d3a12bc2e7d141fea640ba2069ac0a561d5e4d40abc09aefebf2e5a4c180866b",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_gate__gamma_direct/experiment.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_gate__gamma_direct/experiment.json",
+      "original_sha256": "e2bc0c58a5f93feefa07ab69a854fe1ade74aa1b3deb437e4ff464cfa299ee1b",
+      "published_sha256": "3072d4a146583a07f4aeff69d2c9119d8f7a6154fee9c59f0cee360538459c86",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_gate__gamma_direct/execution.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_gate__gamma_direct/execution.json",
+      "original_sha256": "f8663c0b80f450629619e4572d6b7d0d1b189f7b0a0fe2647ac66598a69b2af7",
+      "published_sha256": "c2792f9ea185546d6149bede1256e84f28c7f97923b1de2961acb1f47fc53a1d",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/otranto_gate__gamma_direct/route.json": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_gate__gamma_direct/navigation.jsonl.gz",
+      "original_sha256": "b7540030457ebcc125bc16d8895a6d5d4f80bc039f712394b5afec70e1d138d4",
+      "published_sha256": "92f19f3acd328f48f6ea19b3b8b2ace8efb92dbdb0ecb55cb77c645c4557768a",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/otranto_gate__gamma_direct/native_control_timing.csv": {
+      "original_source": "data/results/all_routes_methods_20261201/fresh_route_sweep/runs/otranto_gate__gamma_direct/run.log",
+      "original_sha256": "1449ea13c06adec6ab775af6fef236717a4bd59c2a240bae5b1aee073d53b6db",
+      "published_sha256": "d15845cc5963c7bb767735da147778791e5dd8341b64bafe9583b516d959641a",
+      "transformation": "Extract every Native control decision timing JSON line; preserve original values; JSON booleans serialized as True/False"
+    }
+  }
+}

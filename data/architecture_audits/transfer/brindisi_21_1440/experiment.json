@@ -1,0 +1,69 @@
+{
+  "case": "brindisi_21_1440",
+  "arm": "physics",
+  "launch_utc": "2026-11-21T14:40:00Z",
+  "route": "current_route/small route.gpx",
+  "return_to_start": false,
+  "radius_m": 50.0,
+  "control_s": 5.0,
+  "cap_s": 14400.0,
+  "traffic": [
+    {
+      "mmsi": 998721001,
+      "name": "BENCHMARK CROSSING 1",
+      "callsign": "CS1",
+      "ship_type": 70,
+      "initial_east_metres": -365.01206008646477,
+      "initial_north_metres": 462.58985888480163,
+      "speed_metres_per_second": 2.8,
+      "course_degrees": 130.4818421073409,
+      "length_metres": 36.0,
+      "beam_metres": 8.0,
+      "destination": "SIMULATION",
+      "heading_degrees": null
+    },
+    {
+      "mmsi": 998721002,
+      "name": "BENCHMARK CROSSING 2",
+      "callsign": "CS2",
+      "ship_type": 70,
+      "initial_east_metres": 700.3298278869801,
+      "initial_north_metres": -689.3461778838873,
+      "speed_metres_per_second": 2.45,
+      "course_degrees": 327.48184210734087,
+      "length_metres": 42.0,
+      "beam_metres": 8.0,
+      "destination": "SIMULATION",
+      "heading_degrees": null
+    }
+  ],
+  "report_delay_s": 20.0,
+  "dropout_windows_s": [
+    [
+      125.0,
+      165.0
+    ],
+    [
+      355.0,
+      395.0
+    ]
+  ],
+  "weather_manifest": "data/results/november_gfs_replay_20261126/inputs/manifest.json",
+  "current": "data/results/november_full_forcing_replay_20261126/inputs/current/current.nc",
+  "wave": "data/results/november_full_forcing_replay_20261126/inputs/waves/med-arco/wave.nc",
+  "forcing_scope": "Archive drives the plant. Tactical polar persists the most recent available forcing.",
+  "plant_model": "fossen_6dof",
+  "prediction_model": "fossen_3dof",
+  "screening_model": "fossen_6dof",
+  "input_sha256": {
+    "data/results/maneuver_cross_attention/reproduce/run_benchmark.py": "bb0a3ecedddb6ec1a0c8428b3eb86af47f3507bf68ecd33272ab02e8c10f7a0f",
+    "world/run_legacy_fossen.py": "10f76043ee281edd246880669d0980ddb7c2e257cce4ff4fe38a60240009df02",
+    "world/forecast_tacks.py": "6cefcf49f7eb227946bb184ce1690a5013cb1eb377754a4fb3bbf72e5ebdeec8",
+    "world/acados_nmpc.py": "640a2c64357952a6208eb809253d16835dce146a01d4d1c401369ccc922b0553",
+    "world/fossen_6dof.py": "fd5d93803b4b347cb55ecd8c44fe81ecb6c5595096c787f5d01699784a4b5f3e",
+    "current_route/small route.gpx": "90ef106e1a3c0ef552c3e8472d31b5dff4dd25554e0f50cb70b1db25da50c6ac",
+    "data/results/november_gfs_replay_20261126/inputs/manifest.json": "43a5589130a3e4df3a4b073d970f8eeef4a3eafde12107d2293988066da6b377",
+    "data/results/november_full_forcing_replay_20261126/inputs/current/current.nc": "5b5808fa95d6508ea3d79618c28d7dc4b039bcc5a2f2c55854c48b410bce7a00",
+    "data/results/november_full_forcing_replay_20261126/inputs/waves/med-arco/wave.nc": "dbc8b71b0e64e184637c92a2ae7cd24e92c2544915e2a8b47e0583f1b781f4ad"
+  }
+}

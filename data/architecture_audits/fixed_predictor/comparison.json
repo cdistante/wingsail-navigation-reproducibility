@@ -1,0 +1,246 @@
+{
+  "design": "Matched full Otranto round trip with distinct acados predictors, common 6-DOF first-action veto and execution plant",
+  "requested_departure_utc": "2026-11-24T00:00:00Z",
+  "actual_launch_utc": "2026-11-24T00:04:50.000000000",
+  "capture_radius_m": 50,
+  "update_interval_s": 5,
+  "matched_cap_s": 14400,
+  "shared_utc_and_received_ais_frames": 1439,
+  "sailing_time_delta_s": 6020.0,
+  "waypoint_sequence": [
+    [
+      "outbound",
+      "002"
+    ],
+    [
+      "outbound",
+      "003"
+    ],
+    [
+      "outbound",
+      "004"
+    ],
+    [
+      "outbound",
+      "005"
+    ],
+    [
+      "return",
+      "004"
+    ],
+    [
+      "return",
+      "003"
+    ],
+    [
+      "return",
+      "002"
+    ],
+    [
+      "return",
+      "001"
+    ]
+  ],
+  "runs": {
+    "3dof": {
+      "mission_status": "completed",
+      "sailing_seconds": 7190.0,
+      "captures": [
+        {
+          "phase": "outbound",
+          "waypoint": "002",
+          "step": 142,
+          "distance_metres": 47.34042749305405
+        },
+        {
+          "phase": "outbound",
+          "waypoint": "003",
+          "step": 298,
+          "distance_metres": 49.460241193590775
+        },
+        {
+          "phase": "outbound",
+          "waypoint": "004",
+          "step": 393,
+          "distance_metres": 49.60130528289773
+        },
+        {
+          "phase": "outbound",
+          "waypoint": "005",
+          "step": 684,
+          "distance_metres": 49.09544350267069
+        },
+        {
+          "phase": "return",
+          "waypoint": "004",
+          "step": 848,
+          "distance_metres": 48.58976088124844
+        },
+        {
+          "phase": "return",
+          "waypoint": "003",
+          "step": 1022,
+          "distance_metres": 47.30860935898477
+        },
+        {
+          "phase": "return",
+          "waypoint": "002",
+          "step": 1357,
+          "distance_metres": 46.908462857702915
+        },
+        {
+          "phase": "return",
+          "waypoint": "001",
+          "step": 1438,
+          "distance_metres": 47.86346867521175
+        }
+      ],
+      "minimum_truth_full_plus_reserve_m": 98.9854589069963,
+      "minimum_report_full_plus_reserve_m": 98.98548714542908,
+      "end_to_end_maximum_s": 1.4354875829994853,
+      "decisions_at_or_above_5s": 0,
+      "underway_65s_dropouts_verified": true,
+      "full_state_control_boundaries_verified": 1438,
+      "negative_action_counts": {
+        "true_hull": 0,
+        "true_nominal_25m": 0,
+        "truth_full_uncertainty": 0,
+        "projected_full_uncertainty": 0,
+        "truth_with_reserve": 0,
+        "projected_with_reserve": 0
+      },
+      "prediction": "fossen_3dof",
+      "screening_model": "fossen_6dof",
+      "frames": 1439,
+      "replay_sha256": "9f664cab64f6b970f1b82ab994e985d6ae0ef8f09ef0bc2cf280cdc5170721ec",
+      "launch_utc": "2026-11-24T00:04:50.000000000",
+      "median_acados_ms": 3.4799580007529585,
+      "max_acados_ms": 5.479957999341423,
+      "solver_status_counts": {
+        "0": 1430
+      },
+      "solver_fallback_count": 0,
+      "internal_veto_events": [],
+      "ais_predictive_fallback_count": 8,
+      "prediction_state_count": 9,
+      "prediction_parameter_count": 44,
+      "horizon_seconds": 90.0,
+      "control_timing": {
+        "case": "3dof",
+        "attempts": 1438,
+        "applied_attempts": 1438,
+        "unapplied_terminal_attempts": 0,
+        "maximum_complete_native_control_decision_s": 1.4354875829994853,
+        "attempts_at_or_above_5s": 0,
+        "all_complete_native_control_attempts_below_5s": true,
+        "all_applied_timers_and_AIS_acceptance_attempts_bound": true,
+        "overrun_or_unapplied_records": [],
+        "timing_csv_sha256": "80097046a727f8fd5f63d9735ed5d9fce56e646730097a1977a95c7512a04ba6",
+        "run_log_sha256": "5712f1c14d6b7e6f82ba0ce9871e61672d2f68bb6f24e3376bd7b3dcd7e267bc",
+        "replay_sha256": "9f664cab64f6b970f1b82ab994e985d6ae0ef8f09ef0bc2cf280cdc5170721ec",
+        "scope": "Before world.observe/local map and all upstream guidance, controller and AIS selection through command acceptance or strict stop; excludes plant integration and replay I/O."
+      },
+      "state_and_observations_match_prior_veto_run": true
+    },
+    "6dof": {
+      "mission_status": "completed",
+      "sailing_seconds": 13210.0,
+      "captures": [
+        {
+          "phase": "outbound",
+          "waypoint": "002",
+          "step": 515,
+          "distance_metres": 48.517323777257126
+        },
+        {
+          "phase": "outbound",
+          "waypoint": "003",
+          "step": 654,
+          "distance_metres": 49.940233728715846
+        },
+        {
+          "phase": "outbound",
+          "waypoint": "004",
+          "step": 741,
+          "distance_metres": 45.56113852287556
+        },
+        {
+          "phase": "outbound",
+          "waypoint": "005",
+          "step": 1484,
+          "distance_metres": 48.6420715189305
+        },
+        {
+          "phase": "return",
+          "waypoint": "004",
+          "step": 1612,
+          "distance_metres": 48.836222891333
+        },
+        {
+          "phase": "return",
+          "waypoint": "003",
+          "step": 1918,
+          "distance_metres": 49.81939030923071
+        },
+        {
+          "phase": "return",
+          "waypoint": "002",
+          "step": 2573,
+          "distance_metres": 48.6124981980857
+        },
+        {
+          "phase": "return",
+          "waypoint": "001",
+          "step": 2642,
+          "distance_metres": 48.14466819494016
+        }
+      ],
+      "minimum_truth_full_plus_reserve_m": 87.59987083237948,
+      "minimum_report_full_plus_reserve_m": 109.09010018455903,
+      "end_to_end_maximum_s": 1.199881540997012,
+      "decisions_at_or_above_5s": 0,
+      "underway_65s_dropouts_verified": true,
+      "full_state_control_boundaries_verified": 2642,
+      "negative_action_counts": {
+        "true_hull": 0,
+        "true_nominal_25m": 0,
+        "truth_full_uncertainty": 0,
+        "projected_full_uncertainty": 0,
+        "truth_with_reserve": 0,
+        "projected_with_reserve": 0
+      },
+      "prediction": "fossen_6dof",
+      "screening_model": "fossen_6dof",
+      "frames": 2643,
+      "replay_sha256": "0903094916575a26637b79b9545abbf0fca3d90303f0fff432c0dbf4615ac3ec",
+      "launch_utc": "2026-11-24T00:04:50.000000000",
+      "median_acados_ms": 8.679520999066881,
+      "max_acados_ms": 13.800458000332583,
+      "solver_status_counts": {
+        "0": 2632
+      },
+      "solver_fallback_count": 0,
+      "internal_veto_events": [],
+      "ais_predictive_fallback_count": 10,
+      "prediction_state_count": 16,
+      "prediction_parameter_count": 50,
+      "horizon_seconds": 90.0,
+      "control_timing": {
+        "case": "6dof",
+        "attempts": 2642,
+        "applied_attempts": 2642,
+        "unapplied_terminal_attempts": 0,
+        "maximum_complete_native_control_decision_s": 1.199881540997012,
+        "attempts_at_or_above_5s": 0,
+        "all_complete_native_control_attempts_below_5s": true,
+        "all_applied_timers_and_AIS_acceptance_attempts_bound": true,
+        "overrun_or_unapplied_records": [],
+        "timing_csv_sha256": "780ec883378508af1043b81e7283762624d6e5178a8908fa6444ef1db0fd00b1",
+        "run_log_sha256": "8bd7c5e9bc7791303dd3abfa7ce8bec84cb9b01af47ca842980dfd5178289ab1",
+        "replay_sha256": "0903094916575a26637b79b9545abbf0fca3d90303f0fff432c0dbf4615ac3ec",
+        "scope": "Before world.observe/local map and all upstream guidance, controller and AIS selection through command acceptance or strict stop; excludes plant integration and replay I/O."
+      },
+      "state_and_observations_match_prior_veto_run": true
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "route_name": "costiera",
+  "route": [
+    {
+      "latitude": 39.90660803,
+      "longitude": 18.391827091,
+      "name": "001"
+    },
+    {
+      "latitude": 39.911870415,
+      "longitude": 18.397637134,
+      "name": "002"
+    },
+    {
+      "latitude": 39.919176667,
+      "longitude": 18.394151667,
+      "name": "003"
+    }
+  ],
+  "return_to_start": false,
+  "expected_waypoints": [
+    [
+      "outbound",
+      "002"
+    ],
+    [
+      "outbound",
+      "003"
+    ]
+  ],
+  "source_replay_sha256": "91c62b41b85ddd771aa237d3fe2ac789428723e9856662c347f34c958495c2cc",
+  "source_fields": [
+    "route_name",
+    "route"
+  ]
+}

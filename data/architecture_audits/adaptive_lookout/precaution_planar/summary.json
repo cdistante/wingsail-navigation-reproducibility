@@ -1,0 +1,168 @@
+{
+  "mission_status": "completed",
+  "arrival_radius_metres": 50,
+  "captures": [
+    {
+      "phase": "outbound",
+      "waypoint": "002",
+      "step": 216,
+      "distance_metres": 46.981059019993296
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "003",
+      "step": 387,
+      "distance_metres": 49.28040538382767
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "004",
+      "step": 520,
+      "distance_metres": 49.55765946728973
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "005",
+      "step": 816,
+      "distance_metres": 47.050844924851674
+    },
+    {
+      "phase": "return",
+      "waypoint": "004",
+      "step": 1031,
+      "distance_metres": 47.85409669937475
+    },
+    {
+      "phase": "return",
+      "waypoint": "003",
+      "step": 1225,
+      "distance_metres": 46.98157117280428
+    },
+    {
+      "phase": "return",
+      "waypoint": "002",
+      "step": 1585,
+      "distance_metres": 46.601696187344395
+    },
+    {
+      "phase": "return",
+      "waypoint": "001",
+      "step": 1667,
+      "distance_metres": 48.367764921321736
+    }
+  ],
+  "sailing_seconds": 8335.0,
+  "total_sailed_m": 6065.5413116411055,
+  "launch_utc": "2026-11-24T00:04:50Z",
+  "replay_sha256": "44aa649820b4f94ba912c0ba0fe0e86ca90df7e42d4c8b572e9cdb8e9b40065a",
+  "run_log_sha256": "40e69b8c9479a8a5af8817c320261b466710f8ca971431ccd971238007cebd28",
+  "physical_registry_sha256": "3972fd6088a08e682cfc7deaf054aaf4bbed411f6709ad1322efa23c668f1bb0",
+  "maximum_replay_position_error_m": 0.0,
+  "encounters_staged": 8,
+  "encounters_completed": 8,
+  "encounters_with_three_risk_contacts": 8,
+  "encounters_with_three_screened_contacts": 8,
+  "encounters_passing_every_check": 8,
+  "timesteps": 1667,
+  "timed_decisions": 1667,
+  "end_to_end_maximum_s": 1.7935750420001568,
+  "native_only_maximum_s": 1.7935750420001568,
+  "decisions_at_or_above_5s": 0,
+  "negative_action_counts": {
+    "truth_full_plus_reserve": 0,
+    "fused_full_plus_reserve": 0,
+    "report_full_plus_reserve": 0,
+    "truth_nominal_25m": 0,
+    "truth_hulls": 0
+  },
+  "steering_reserve_m": 3.0,
+  "worst_truth_action": {
+    "step": 1047,
+    "start_s": 5230.0,
+    "elapsed_s": 5235.0,
+    "leg": 6,
+    "phase": "return",
+    "waypoint": "003",
+    "ais_mode": "predictive fallback",
+    "ais_reports": 15,
+    "ais_ids": "998140011 998140012 998140013 998140021 998140022 998140023 998140031 998140032 998140033 998140041 998140042 998140043 998140051 998140052 998140053",
+    "lookout_ids": "998140061 998140062 998140063",
+    "ais_colreg_active_contacts": 2,
+    "ais_colreg_risk_contacts": 3,
+    "minimum_truth_full_plus_reserve_m": 4.932046457761871,
+    "truth_mmsi": 998140061,
+    "truth_min_time_s": 5235.0,
+    "truth_source": "lookout",
+    "minimum_report_full_plus_reserve_m": 2607.2528940208695,
+    "minimum_fused_full_plus_reserve_m": 0.9167848071970752,
+    "minimum_truth_nominal_25m_margin_m": 99.13204645776186,
+    "minimum_truth_hull_margin_m": 124.13204645776186,
+    "maximum_held_report_age_s": 25.0,
+    "native_control_decision_s": 1.0625371249989257,
+    "native_without_geometry_s": 1.0625371249989257,
+    "geometry_birth_wall_s": 0.0
+  },
+  "minimum_truth_full_plus_reserve_m": 4.932046457761871,
+  "exit_range_m": 300.0,
+  "unseen_truth_uncertainty_age_s": 65.0,
+  "minimum_report_full_plus_reserve_m": 10.932174232008023,
+  "minimum_fused_full_plus_reserve_m": 0.9167848071970752,
+  "minimum_truth_nominal_25m_margin_m": 26.654068593236865,
+  "minimum_truth_hull_margin_m": 51.654068593236865,
+  "maximum_held_report_age_s": 65.0,
+  "registered_contacts": 24,
+  "maximum_simultaneous_ais": 24,
+  "lookout_ahead_of_ais_contacts": 24,
+  "minimum_lookout_lead_s": 10.0,
+  "maximum_lookout_lead_s": 10.0,
+  "minimum_truth_before_first_ais_m": 4.932046457761871,
+  "minimum_relevant_ship_to_ship_hull_m": 22.95517129873563,
+  "lookout_profile": {
+    "range_m": 450.0,
+    "scan_interval_s": 5.0,
+    "latency_s": 25.0,
+    "position_error_max_m": 12.0,
+    "velocity_error_max_mps": 0.15,
+    "uncertainty_age_budget_s": 65.0,
+    "sensor_reserve_m": 22.5,
+    "max_track_age_s": 50.0,
+    "seed": 251126,
+    "missed_scan_windows_s_after_birth": [
+      [
+        0.0,
+        15.0
+      ],
+      [
+        45.0,
+        65.0
+      ],
+      [
+        90.0,
+        110.0
+      ]
+    ],
+    "noise_index": "SeedSequence([seed, absolute_sailing_scan_index, mmsi]); uniform bounded disks",
+    "retention_scope": "Maximum age since source scan; remove at first real AIS delivery.",
+    "source": "Degraded synthetic sensor; causal25s delivery, seeded bounded errors and local missing scans, no future truth.",
+    "nominal_single_scan": false
+  },
+  "lookout_verified_scan_counts": {
+    "missed": 96,
+    "sampled": 144
+  },
+  "lookout_verified_missed_scan_times": 32,
+  "lookout_applied_tracks": 48,
+  "lookout_retained_applied_tracks": 0,
+  "lookout_maximum_used_age_s": 25.0,
+  "lookout_maximum_used_position_error_m": 11.984506006351907,
+  "lookout_maximum_used_velocity_error_mps": 0.14785978722310097,
+  "lookout_minimum_verified_lead_s": 10.0,
+  "lookout_maximum_verified_lead_s": 10.0,
+  "encounters_with_full_clearance_and_exit": 8,
+  "lookout_scan_rows_independently_reconstructed": 240,
+  "lookout_verified_delivery_counts": {
+    "delivered": 48,
+    "suppressed_by_AIS": 96,
+    "removed_by_AIS": 24
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "case": "early-diffusion-forecast",
+  "attempts": 1425,
+  "applied_attempts": 1425,
+  "unapplied_terminal_attempts": 0,
+  "maximum_complete_native_control_decision_s": 2.1569695829966804,
+  "attempts_at_or_above_5s": 0,
+  "all_complete_native_control_attempts_below_5s": true,
+  "all_applied_timers_and_AIS_acceptance_attempts_bound": true,
+  "overrun_or_unapplied_records": [],
+  "timing_csv_sha256": "a2adf3d66ca49c64a3951af67240d956071273c6a7af081c4af0f46198ee50fb",
+  "run_log_sha256": "07d327cdd51c4138f22eedb01b0d0a58ca3d790db2d76f0f3a128986c2ce1076",
+  "replay_sha256": "f59750cfb3f29a121cfebdc7f5a53ed40f2f715f566c022e646ff68fddcdaf79",
+  "scope": "Before world.observe/local map and all upstream guidance, controller and AIS selection through command acceptance or strict stop; excludes plant integration and replay I/O."
+}

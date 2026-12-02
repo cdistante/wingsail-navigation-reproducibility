@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "sha256": {
+    "comparison.json": "b909d1971ff793065baeb399863b3057f3882a8db005eaff0fd883a6fb4071f6",
+    "coupled_predictor/clearance.json": "892868c979f8ea47ca139f706452d9ad72e48b0493c6f0d14aec7f4dd6402f5b",
+    "coupled_predictor/decision_timing.csv": "780ec883378508af1043b81e7283762624d6e5178a8908fa6444ef1db0fd00b1",
+    "coupled_predictor/execution.json": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+    "coupled_predictor/experiment.json": "fa6b0bc2689557bd93b304f1b2ee6a7bc65e0a44899bafab07c049cf36b35e04",
+    "coupled_predictor/gate.json": "f54d2f776407c872189a1968863bed3498c863b5342bb55f2b652e1fd09aead4",
+    "coupled_predictor/ocp_dimensions.json": "3752bd76f1b189bf6cd291ea377cfa0100f9b6a6ea051563619b40067b819ed1",
+    "coupled_predictor/summary.json": "aa78555d430b9f684d098d88eff0977358bcce1c03539a95b18e32914e8fa59f",
+    "coupled_predictor/timing.json": "c6c355c9e09e8fb0e48ead3138bb964f2c1914ee3f8781f7cabc2a32cf049512",
+    "coupled_predictor/traffic_history.csv": "61bce46b619c8a0b2a3bc006e026994d9afcbfd4e021c596073259e44e6ee07a",
+    "planar_predictor/clearance.json": "5436825682e52b90d7b78ae1b4aedba31d46f5f15c20ddba7b64e305cc18ece8",
+    "planar_predictor/decision_timing.csv": "80097046a727f8fd5f63d9735ed5d9fce56e646730097a1977a95c7512a04ba6",
+    "planar_predictor/execution.json": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+    "planar_predictor/experiment.json": "c75cc0bdd563e1f1aa5ff5403e731231a6929fd577545a890e702f0e1fcdd717",
+    "planar_predictor/gate.json": "6d83ec1641c8cdf41713a58a6a11a7e69a8702ec739074a7c862fb58cdc05ec9",
+    "planar_predictor/ocp_dimensions.json": "8920d61372fb9ff0b3ae3fa8319c37263744d7bb95926a66375531477d858598",
+    "planar_predictor/summary.json": "c2c640d8696a932a8fc2fe036b0f6568f1c25fd6e76baa3efbf99e4dae914395",
+    "planar_predictor/timing.json": "75299c2926e692e7ae314a4d50e4ad30d0a9c39872086a35fe4e74c44cef8f0a",
+    "planar_predictor/traffic_history.csv": "126bbd4e4699ca2549965246e7c1290435795be8478dfe862b442e86909b4f44",
+    "provenance.json": "6a821c82204fe5d5e65d8d661ccb47da432e60abf35b68b29ae0a63f48f757a0",
+    "runs.json": "e264c511980c4e8f85843a20a039e2a26272a9c559c7eda63312e269841861d9",
+    "waypoints.csv": "b8ce27cfae75297ee7eed5b360f8ebdafe4ecb9e56f4188f9530c71b684ddfd8"
+  }
+}

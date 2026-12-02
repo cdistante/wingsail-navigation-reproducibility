@@ -1,5 +1,9 @@
 # Verify the manuscript results
 
+For the architecture-focused I-Boat article, start with the
+[paper-v1.3 reviewer guide](IBOAT_ARCHITECTURE.md). The sections below
+document the earlier results and their original versions.
+
 ## Verify from a fresh checkout
 
 The repository is public and cloning over HTTPS requires no GitHub

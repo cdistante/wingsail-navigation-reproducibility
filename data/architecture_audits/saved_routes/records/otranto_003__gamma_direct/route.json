@@ -1,0 +1,36 @@
+{
+  "route_name": "otranto_short_001_003_loop",
+  "route": [
+    {
+      "latitude": 40.225,
+      "longitude": 18.746666667,
+      "name": "001"
+    },
+    {
+      "latitude": 40.228333333,
+      "longitude": 18.75,
+      "name": "002"
+    },
+    {
+      "latitude": 40.226666667,
+      "longitude": 18.756666667,
+      "name": "003"
+    }
+  ],
+  "return_to_start": false,
+  "expected_waypoints": [
+    [
+      "outbound",
+      "002"
+    ],
+    [
+      "outbound",
+      "003"
+    ]
+  ],
+  "source_replay_sha256": "a465d32b5ccc1ce2bbc5cb2df1bc80eae738fb4bc320f30485c49f0fb1ca79b2",
+  "source_fields": [
+    "route_name",
+    "route"
+  ]
+}

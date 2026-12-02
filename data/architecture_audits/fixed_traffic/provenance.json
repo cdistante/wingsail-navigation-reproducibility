@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "numeric_policy": "Preserve original float values and original statuses; derive elapsed_s only from recorded step and control_s. Null traffic margins mean no traffic was present, not zero clearance.",
+  "redaction_policy": "Repository absolute paths become v2_source/<relative>; external local paths become external_path/<basename>. No user names, host paths, secrets or nonclassical run records are included.",
+  "scope": "Compact source audit values and full decision timing records. Replays, traffic histories, environmental archives and solver binaries are not included. Rechecking physical substeps requires the original simulation artifacts identified by hashes.",
+  "records": {
+    "paired_parallel_deadline.csv": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/paired_parallel_deadline.csv",
+      "original_sha256": "542107a84051d62e6659ed468d768cbd4882819054f989af62a33273c5e6b566",
+      "published_sha256": "29949888569ede4061f9fe8fb831cb908c8b6dd4c0b3358d4c30a65ff09b9840",
+      "transformation": "Filter exactly the six published classical case IDs; preserve all source columns and values"
+    },
+    "records/week_full/early-physics/summary.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/early-physics/summary.json",
+      "original_sha256": "878aa8f6c6556eeb5aa0e2fa931a2973270ad207c7d575003fd849bc6b643408",
+      "published_sha256": "878aa8f6c6556eeb5aa0e2fa931a2973270ad207c7d575003fd849bc6b643408",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/early-physics/timing.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/early-physics/timing.json",
+      "original_sha256": "71530e2502d2c3050da6c35b9b8759251a7514968d816dc13f2f826fd1ceabfe",
+      "published_sha256": "71530e2502d2c3050da6c35b9b8759251a7514968d816dc13f2f826fd1ceabfe",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/early-physics/gate.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/early-physics/gate.json",
+      "original_sha256": "e4cc99e0b1ac9b0a8f850a5b1a7843a1da172835ea10a080ff7fd84f4fd3ca92",
+      "published_sha256": "e4cc99e0b1ac9b0a8f850a5b1a7843a1da172835ea10a080ff7fd84f4fd3ca92",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/early-physics/clearance.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/early-physics/clearance.json",
+      "original_sha256": "ace66b4d750517724392641e9f3571ff50e10d0e3c655b92e2f6e5e0b1570b14",
+      "published_sha256": "dc845a7331627121d918568525626de6a3d02c843a7798709aed19dcc8decb94",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/early-physics/experiment.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/early-physics/experiment.json",
+      "original_sha256": "9e7d476d6399d48e1e44b777a2f4a04067783908cdee008a49cae2d9f6699acb",
+      "published_sha256": "5a3a994eeffd5465a880606d67d05724fa420470cdccfa9f01eb4afe1e48b76e",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/early-physics/route.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/early-physics/navigation.jsonl.gz",
+      "original_sha256": "7edefff25914e1ec5bd8103081bf7bf3894821ecd36bf237dfdf3166da1a5f56",
+      "published_sha256": "45359f5b77c053f9961016310d662288a426d6eec5203d2d845bd4c8c54dc1f0",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/week_full/early-physics/native_control_timing.csv": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/early-physics/independent_native_control_timing/early-physics.csv",
+      "original_sha256": "78ada7f2f542146827ed148dd47c92adcc469e2bda66d012b679f87323e45e1c",
+      "published_sha256": "78ada7f2f542146827ed148dd47c92adcc469e2bda66d012b679f87323e45e1c",
+      "transformation": "Byte-identical authoritative independent timing CSV; contains no local paths"
+    },
+    "records/week_full/late-physics/summary.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/late-physics/summary.json",
+      "original_sha256": "3e485f28700253fb39435abe42923709ef49cb76ae88baf1a9a4c17e27737d5f",
+      "published_sha256": "3e485f28700253fb39435abe42923709ef49cb76ae88baf1a9a4c17e27737d5f",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/late-physics/timing.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/late-physics/timing.json",
+      "original_sha256": "fe668ec0178ea3c496c2eac9af511769f413e67cab8377d967fba9811230fa3e",
+      "published_sha256": "fe668ec0178ea3c496c2eac9af511769f413e67cab8377d967fba9811230fa3e",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/late-physics/gate.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/late-physics/gate.json",
+      "original_sha256": "27a5b194eafca49690e632dc0b2ddd5be626fbd1a122439125f835b3c6bc3be8",
+      "published_sha256": "27a5b194eafca49690e632dc0b2ddd5be626fbd1a122439125f835b3c6bc3be8",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/late-physics/clearance.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/late-physics/clearance.json",
+      "original_sha256": "4680b034777822e2737beff50fd4b33108397879e166490f5fbf98f038d0c776",
+      "published_sha256": "92e189a9e7c04035a518a121b5b4cbf27ea59b89863825e939822b9aab598b90",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/late-physics/experiment.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/late-physics/experiment.json",
+      "original_sha256": "25de917c49c4c0e21409c4a7718c9e4cee4a121d11ad718d300221ce4858464c",
+      "published_sha256": "bf098ea5ad800e724820b5416d95dc489bd77f45eb1ecc5d581b01b538199cdd",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/late-physics/route.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/late-physics/navigation.jsonl.gz",
+      "original_sha256": "84138f2fe960f90cdd4ef57b532e303c78275960aa6c6bed5f43e0ab912391f4",
+      "published_sha256": "08cb1c9fe9d7bf88fc6f5cfb1f8e3ccf9ca8278c1b6176ac9adf3b97e77f5723",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/week_full/late-physics/native_control_timing.csv": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/late-physics/independent_native_control_timing/late-physics.csv",
+      "original_sha256": "3b1fdd787ba5927effe48efbfc77ccc74f1f5ab1ed7dd0c9a7014fd2343e2300",
+      "published_sha256": "3b1fdd787ba5927effe48efbfc77ccc74f1f5ab1ed7dd0c9a7014fd2343e2300",
+      "transformation": "Byte-identical authoritative independent timing CSV; contains no local paths"
+    },
+    "records/week_full/opposed-early-physics/summary.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-early-physics/summary.json",
+      "original_sha256": "bbcf2c290e98c96bbcf85f0266ef9159c2cf734b5ebd55fcbb0c2436d6b1220a",
+      "published_sha256": "bbcf2c290e98c96bbcf85f0266ef9159c2cf734b5ebd55fcbb0c2436d6b1220a",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/opposed-early-physics/timing.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-early-physics/timing.json",
+      "original_sha256": "a0be354a2d54e0a79f78e76ee4253415b65f4cb97aa33a2d8628ad5b3cd1ac41",
+      "published_sha256": "a0be354a2d54e0a79f78e76ee4253415b65f4cb97aa33a2d8628ad5b3cd1ac41",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/opposed-early-physics/gate.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-early-physics/gate.json",
+      "original_sha256": "44b3faf5c6281446d37b49a087a6ca0c762c7ef17ee001b734493156ee89b267",
+      "published_sha256": "44b3faf5c6281446d37b49a087a6ca0c762c7ef17ee001b734493156ee89b267",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/opposed-early-physics/clearance.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-early-physics/clearance.json",
+      "original_sha256": "1868228fd48e14799427608c90e93c254eee9351ac06b5eda9a77f7e0ef3b2b8",
+      "published_sha256": "f87a46a7f2eb212e82d35d1d07e091c43f30c5ab05178fe256ed210fd077632d",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/opposed-early-physics/experiment.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/opposed-early-physics/experiment.json",
+      "original_sha256": "057279cf842f839a41883740a5583a2ad378a354d0c468765444f596a31ee344",
+      "published_sha256": "edcfd15e2fb127478f027fdfa663cad4ebd7739424f0864ebddaacbbb28496eb",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/opposed-early-physics/route.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/opposed-early-physics/navigation.jsonl.gz",
+      "original_sha256": "ddd16df7a200d7e3fdeed4537c234c452c33572581edca6f9d38390f3559567f",
+      "published_sha256": "253ef97562670fe6f7599c6a00f3119e53f877c7319a595290e229ebf9b6f6db",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/week_full/opposed-early-physics/native_control_timing.csv": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-early-physics/independent_native_control_timing/opposed-early-physics.csv",
+      "original_sha256": "9a35d3e9d9646befaf2256389a73af245ba43333fc75ccfb7815a90b2e98ba83",
+      "published_sha256": "9a35d3e9d9646befaf2256389a73af245ba43333fc75ccfb7815a90b2e98ba83",
+      "transformation": "Byte-identical authoritative independent timing CSV; contains no local paths"
+    },
+    "records/week_full/opposed-late-physics/summary.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-late-physics/summary.json",
+      "original_sha256": "49c9d2dfa975547fb81f853dd9aa1dd1116180b726c65d6a5f1c725d3f2919c1",
+      "published_sha256": "49c9d2dfa975547fb81f853dd9aa1dd1116180b726c65d6a5f1c725d3f2919c1",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/opposed-late-physics/timing.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-late-physics/timing.json",
+      "original_sha256": "042cde4a96506807ef85daf27e0943562204ec46d0804d4a70e40043d15f8bca",
+      "published_sha256": "042cde4a96506807ef85daf27e0943562204ec46d0804d4a70e40043d15f8bca",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/opposed-late-physics/gate.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-late-physics/gate.json",
+      "original_sha256": "e23269f521a14764cd5ce8aa6a96edd7089cd0d8c0acbdd4b63e857cb031b6f4",
+      "published_sha256": "e23269f521a14764cd5ce8aa6a96edd7089cd0d8c0acbdd4b63e857cb031b6f4",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/opposed-late-physics/clearance.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-late-physics/clearance.json",
+      "original_sha256": "cf6e1baee3190b07eefddb3fc6f3c8ace9c1d8a435fb66adecf0be86fa3bd9e1",
+      "published_sha256": "d347390a2ceb22f69d4f874e39a3dfe418911e0c0a64f54e58faff056d9d600a",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/opposed-late-physics/experiment.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/opposed-late-physics/experiment.json",
+      "original_sha256": "d9f4e1a613c468ad6bad8b259aa322963e1368c8e5126e63cf56607fff1c3c58",
+      "published_sha256": "dda818c2723a6887935353818e7380d3ebc49090200dde12028e1e0cc98efb0d",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/opposed-late-physics/route.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/opposed-late-physics/navigation.jsonl.gz",
+      "original_sha256": "d58fe553e969017b8c6b0d0ead8f0514ee4fa0992b7ce7d7e01e3339bd506ada",
+      "published_sha256": "276d4c562404138ae72e7e84bf4f4c2d70b5ce28c08d376e7393c42a78024cc7",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/week_full/opposed-late-physics/native_control_timing.csv": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-late-physics/independent_native_control_timing/opposed-late-physics.csv",
+      "original_sha256": "111e4b249f8632bcfa530038c4a83fedc82bef41a79bcf760447e37ed2039853",
+      "published_sha256": "111e4b249f8632bcfa530038c4a83fedc82bef41a79bcf760447e37ed2039853",
+      "transformation": "Byte-identical authoritative independent timing CSV; contains no local paths"
+    },
+    "records/week_full/early-diffusion-forecast/summary.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/early-diffusion-forecast/summary.json",
+      "original_sha256": "8d2ba6694f7e3c2db08d8101f0cac4ea8549a1fed059f621d10514b4a535018e",
+      "published_sha256": "8d2ba6694f7e3c2db08d8101f0cac4ea8549a1fed059f621d10514b4a535018e",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/early-diffusion-forecast/timing.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/early-diffusion-forecast/timing.json",
+      "original_sha256": "601e44977068d02bc6ec4354d1a4781d12671cf17b6598635860644e6213c97c",
+      "published_sha256": "601e44977068d02bc6ec4354d1a4781d12671cf17b6598635860644e6213c97c",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/early-diffusion-forecast/gate.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/early-diffusion-forecast/gate.json",
+      "original_sha256": "51026b170d8da1c6240acf617937e82613d3e09135def8f8ca41e86206e70577",
+      "published_sha256": "51026b170d8da1c6240acf617937e82613d3e09135def8f8ca41e86206e70577",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/early-diffusion-forecast/clearance.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/early-diffusion-forecast/clearance.json",
+      "original_sha256": "9e3ea7ac23cda5275a858f4b0ad0c8351cceb8ade3c2fe86777ccd611364564a",
+      "published_sha256": "77e5dd63330d9d038701c5075820d408d6d845e1d9d3e87b829016ee416e6f4c",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/early-diffusion-forecast/experiment.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/early-diffusion-forecast/experiment.json",
+      "original_sha256": "79e60d3a9e37406bf92c037ba4cc03f5b329b07c6b6fee923c967755e080276a",
+      "published_sha256": "957dfb21f0bafd043be330c7824cdce39dbc06d40d0b8a818c86bf794fa636b6",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/early-diffusion-forecast/route.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/early-diffusion-forecast/navigation.jsonl.gz",
+      "original_sha256": "f59750cfb3f29a121cfebdc7f5a53ed40f2f715f566c022e646ff68fddcdaf79",
+      "published_sha256": "9979a5c45a83859afc84a0032eccf9972458a92ce6ed4138e422b3cad4768190",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/week_full/early-diffusion-forecast/native_control_timing.csv": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/early-diffusion-forecast/independent_native_control_timing/early-diffusion-forecast.csv",
+      "original_sha256": "a2adf3d66ca49c64a3951af67240d956071273c6a7af081c4af0f46198ee50fb",
+      "published_sha256": "a2adf3d66ca49c64a3951af67240d956071273c6a7af081c4af0f46198ee50fb",
+      "transformation": "Byte-identical authoritative independent timing CSV; contains no local paths"
+    },
+    "records/week_full/late-diffusion-forecast/summary.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/late-diffusion-forecast/summary.json",
+      "original_sha256": "b34db7e970c8bd4689698f48a0031ab17723a78fabbe5367c4a4208d08c79796",
+      "published_sha256": "b34db7e970c8bd4689698f48a0031ab17723a78fabbe5367c4a4208d08c79796",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/late-diffusion-forecast/timing.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/late-diffusion-forecast/timing.json",
+      "original_sha256": "6f652ce5a272efbee5fc34cf965b7e5a1479ca75ba825528b1cea937b2047218",
+      "published_sha256": "6f652ce5a272efbee5fc34cf965b7e5a1479ca75ba825528b1cea937b2047218",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/late-diffusion-forecast/gate.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/late-diffusion-forecast/gate.json",
+      "original_sha256": "6dbab475baaf443ffc7171d0b04c75e470fc942030ffd3e86abbf0a6edaa747c",
+      "published_sha256": "6dbab475baaf443ffc7171d0b04c75e470fc942030ffd3e86abbf0a6edaa747c",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/late-diffusion-forecast/clearance.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/late-diffusion-forecast/clearance.json",
+      "original_sha256": "cf6cee0a70e2a5911626580ca64a1c6f31e02324efc11c75fd4c9d548a1caf69",
+      "published_sha256": "bf5951efff2c32e52043e8e40ee73113b60b754d6bfb724888a8c71f4654f246",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/late-diffusion-forecast/experiment.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/late-diffusion-forecast/experiment.json",
+      "original_sha256": "c142dea683339c8cd9c0766e0a72b0bfb0b64c66ff86bec97beabcb12a0fe081",
+      "published_sha256": "bcad57b566db70d8fcf0b7899e1b88374b3118dc3fabd90a444d111b0e1e481b",
+      "transformation": "JSON value/key path redaction and whitespace only; numeric values unchanged"
+    },
+    "records/week_full/late-diffusion-forecast/route.json": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/late-diffusion-forecast/navigation.jsonl.gz",
+      "original_sha256": "d14354121456821a5e91ff3351aa093056b2333bd6092b047c9318bf1b05a8b0",
+      "published_sha256": "0ab091d18196b2bd2c62cc0cdb23bede7009ad7ed6256bc5b9c1f646f6c05200",
+      "transformation": "Selected route fields from first gzip JSONL header; expected order derived by dropping start and reversing for return only when recorded"
+    },
+    "records/week_full/late-diffusion-forecast/native_control_timing.csv": {
+      "original_source": "data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/late-diffusion-forecast/independent_native_control_timing/late-diffusion-forecast.csv",
+      "original_sha256": "464c7eee6bda8ac24a7a26e35b99818384c5681dfde549f8be541486fc560a08",
+      "published_sha256": "464c7eee6bda8ac24a7a26e35b99818384c5681dfde549f8be541486fc560a08",
+      "transformation": "Byte-identical authoritative independent timing CSV; contains no local paths"
+    }
+  }
+}

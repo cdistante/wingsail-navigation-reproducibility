@@ -1,0 +1,646 @@
+{
+  "scope": "Matched scenario-rule comparison of audited six-DOF plant runs; acados predictor differs.",
+  "scenario_inputs_match": true,
+  "normalized_commands_match_except_predictor_and_outputs": true,
+  "prediction_models_distinct": true,
+  "baseline_3dof": {
+    "directory": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview",
+    "prediction_model": "fossen_3dof",
+    "plant_model": "fossen_6dof",
+    "screening_model": "fossen_6dof",
+    "execution_exit_code": 0,
+    "mission_status": "completed",
+    "completed": true,
+    "captures": 8,
+    "expected_captures": 8,
+    "capture_order": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ],
+      [
+        "return",
+        "004"
+      ],
+      [
+        "return",
+        "003"
+      ],
+      [
+        "return",
+        "002"
+      ],
+      [
+        "return",
+        "001"
+      ]
+    ],
+    "sailing_seconds_observed": 8335.0,
+    "total_sailed_m": 6065.5413116411055,
+    "minimum_truth_full_plus_reserve_m": 4.932046457761871,
+    "minimum_report_full_plus_reserve_m": 10.932174232008023,
+    "minimum_fused_full_plus_reserve_m": 0.9167848071970752,
+    "minimum_truth_nominal_25m_margin_m": 26.654068593236865,
+    "minimum_truth_hull_margin_m": 51.654068593236865,
+    "minimum_truth_before_first_ais_m": 4.932046457761871,
+    "negative_action_counts": {
+      "truth_full_plus_reserve": 0,
+      "fused_full_plus_reserve": 0,
+      "report_full_plus_reserve": 0,
+      "truth_nominal_25m": 0,
+      "truth_hulls": 0
+    },
+    "encounters_staged": 8,
+    "encounters_completed": 8,
+    "encounters_passing_every_check": 8,
+    "registered_contacts": 24,
+    "minimum_relevant_ship_to_ship_hull_m": 22.95517129873563,
+    "timing": {
+      "attempts": 1667,
+      "applied_attempts": 1667,
+      "unapplied_attempts": 0,
+      "maximum_complete_decision_s": 1.7935750420001568,
+      "maximum_native_decision_s": 1.7935750420001568,
+      "attempts_at_or_above_5s": 0,
+      "applied_attempts_at_or_above_5s": 0,
+      "scope": "Native decision plus geometry birth, including unapplied terminal attempts."
+    },
+    "acados_ocps": [
+      {
+        "path": "acados_build/direct_ais_6/c_generated_code/ocp.json",
+        "nx": 9,
+        "nu": 2,
+        "name": "maritime_fossen_direct_ais_6",
+        "sha256": "a166de822fc3feb86230c13a9f8420ef9b3ecb6d4ff2dde5b96127d8a827aab3"
+      }
+    ],
+    "sha256": {
+      "experiment.json": "31b403e386a89bcb6cf023900dc191c9e88ba6dad88008be23f395d6ac6988af",
+      "execution.json": "d5743d307a5f4c4b6de6353c3ce7b3f6b68e5591c6cc67c982062230448d656e",
+      "navigation.jsonl.gz": "44aa649820b4f94ba912c0ba0fe0e86ca90df7e42d4c8b572e9cdb8e9b40065a",
+      "run.log": "40e69b8c9479a8a5af8817c320261b466710f8ca971431ccd971238007cebd28",
+      "source_manifest.json": "51dbad51890dc0bce1a82ef04c3dcabac4f896eed87f830b03e5afaab6a4bfd5",
+      "physical_vessels.jsonl": "3972fd6088a08e682cfc7deaf054aaf4bbed411f6709ad1322efa23c668f1bb0",
+      "audit/summary.json": "dd18cd3c18a287ae579525725e115207ef3ea232813d13b67853cfda2b3e6024",
+      "audit/decision_timing.csv": "74249a90dada42247c9a2ac81177b9585ead279a3a8a65db64d0e08d47cf430e"
+    }
+  },
+  "coupled_6dof": {
+    "directory": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof",
+    "prediction_model": "fossen_6dof",
+    "plant_model": "fossen_6dof",
+    "screening_model": "fossen_6dof",
+    "execution_exit_code": 0,
+    "mission_status": "completed",
+    "completed": true,
+    "captures": 8,
+    "expected_captures": 8,
+    "capture_order": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ],
+      [
+        "return",
+        "004"
+      ],
+      [
+        "return",
+        "003"
+      ],
+      [
+        "return",
+        "002"
+      ],
+      [
+        "return",
+        "001"
+      ]
+    ],
+    "sailing_seconds_observed": 13395.0,
+    "total_sailed_m": 11810.982459060706,
+    "minimum_truth_full_plus_reserve_m": -1.1271243848390071,
+    "minimum_report_full_plus_reserve_m": 24.61780602342747,
+    "minimum_fused_full_plus_reserve_m": 6.440020784943826,
+    "minimum_truth_nominal_25m_margin_m": 40.29239983441636,
+    "minimum_truth_hull_margin_m": 65.29239983441636,
+    "minimum_truth_before_first_ais_m": -1.1271243848390071,
+    "negative_action_counts": {
+      "truth_full_plus_reserve": 1,
+      "fused_full_plus_reserve": 0,
+      "report_full_plus_reserve": 0,
+      "truth_nominal_25m": 0,
+      "truth_hulls": 0
+    },
+    "encounters_staged": 8,
+    "encounters_completed": 8,
+    "encounters_passing_every_check": 3,
+    "registered_contacts": 24,
+    "minimum_relevant_ship_to_ship_hull_m": 21.288003601659184,
+    "timing": {
+      "attempts": 2679,
+      "applied_attempts": 2679,
+      "unapplied_attempts": 0,
+      "maximum_complete_decision_s": 1.8104617920034798,
+      "maximum_native_decision_s": 1.8104617920034798,
+      "attempts_at_or_above_5s": 0,
+      "applied_attempts_at_or_above_5s": 0,
+      "scope": "Native decision plus geometry birth, including unapplied terminal attempts."
+    },
+    "acados_ocps": [
+      {
+        "path": "acados_build/direct_ais_6_6dof_b753b428c33b/c_generated_code/ocp.json",
+        "nx": 16,
+        "nu": 2,
+        "name": "maritime_fossen_direct_ais_6_6dof",
+        "sha256": "27cb9d6047da0ff286b7da2d8504a867d90a671528a611af8078b08279932da9"
+      }
+    ],
+    "sha256": {
+      "experiment.json": "aed8b7046536e30d89f3766b2a34c2f08e64cd04a7e9db6b9039b2cacab019bc",
+      "execution.json": "a6ef4bb6d63ef7ff2b34c708decf1b720f2ddc1623703ec9c0e2e18c322e30af",
+      "navigation.jsonl.gz": "4309a8f3f9b1c260102e01b3fc0f4e619d42b2c56f23efdab1ba849d5de23d0e",
+      "run.log": "ffe43468e2107da5c736c00dfefa04385b12d8b0a629fae485e814a1a98d1bb5",
+      "source_manifest.json": "d41f92e0b162b48c82ea550f4c6b2414ee8b081d2ed94291c67ab5547bc828cf",
+      "physical_vessels.jsonl": "3941a6eb681c1aa0d899aa3a7320603704bcf0ee6eafcee6db3b4a8db22be9f1",
+      "audit/summary.json": "88e6e05befd48bc11651f5a3993712df8c010aeaf86abd8333233f0a42b04fea",
+      "audit/decision_timing.csv": "57a12d5fa50813b0602a37f0a9e375e589127aae6947196dda671ed20a3e2b95"
+    }
+  },
+  "both_completed": true,
+  "coupled_minus_baseline_completed_mission_s": 5060.0,
+  "observed_duration_delta_s": 5060.0,
+  "realized_traffic": {
+    "baseline_contacts": 24,
+    "coupled_contacts": 24,
+    "common_ids": 24,
+    "same_id_set": true,
+    "identical_absolute_traffic": false,
+    "identical_geographic_traffic_up_to_per_contact_birth_shift": false,
+    "exact_motion_contact_ids": [],
+    "only_baseline_contact_ids": [],
+    "only_coupled_contact_ids": [],
+    "comparison_tolerances": {
+      "position_m": 1e-06,
+      "velocity_mps": 1e-09,
+      "time_s": 1e-09
+    },
+    "contacts": [
+      {
+        "mmsi": 998140011,
+        "leg": 1,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 153.56259434979,
+        "velocity_difference_mps": 1.3778453046338517,
+        "birth_time_delta_s": 0.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": true
+      },
+      {
+        "mmsi": 998140012,
+        "leg": 1,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 274.6974956988132,
+        "velocity_difference_mps": 1.9592068483595688,
+        "birth_time_delta_s": 0.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": true
+      },
+      {
+        "mmsi": 998140013,
+        "leg": 1,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 415.04074834266214,
+        "velocity_difference_mps": 2.7431309917396196,
+        "birth_time_delta_s": 0.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": true
+      },
+      {
+        "mmsi": 998140021,
+        "leg": 2,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 239.5216011808575,
+        "velocity_difference_mps": 2.238093507256906,
+        "birth_time_delta_s": 1345.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140022,
+        "leg": 2,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 125.00368966610465,
+        "velocity_difference_mps": 0.47506883778352593,
+        "birth_time_delta_s": 1345.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140023,
+        "leg": 2,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 84.02158394839579,
+        "velocity_difference_mps": 1.0997255992696597,
+        "birth_time_delta_s": 1345.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140031,
+        "leg": 3,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 378.4507400459015,
+        "velocity_difference_mps": 3.569452106586794,
+        "birth_time_delta_s": 1380.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140032,
+        "leg": 3,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 738.2459239980222,
+        "velocity_difference_mps": 4.99655731641137,
+        "birth_time_delta_s": 1380.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140033,
+        "leg": 3,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 708.2634318396988,
+        "velocity_difference_mps": 4.99655731641137,
+        "birth_time_delta_s": 1380.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140041,
+        "leg": 4,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 140.82584860809064,
+        "velocity_difference_mps": 2.0247777656552413,
+        "birth_time_delta_s": 1335.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140042,
+        "leg": 4,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 126.18397217647643,
+        "velocity_difference_mps": 2.225898250874245,
+        "birth_time_delta_s": 1335.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140043,
+        "leg": 4,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 58.141369070307505,
+        "velocity_difference_mps": 0.5478499642759617,
+        "birth_time_delta_s": 1335.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140051,
+        "leg": 5,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 189.15315890122866,
+        "velocity_difference_mps": 2.0179943083498197,
+        "birth_time_delta_s": 3155.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140052,
+        "leg": 5,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 498.14906657628603,
+        "velocity_difference_mps": 3.356592143211176,
+        "birth_time_delta_s": 3155.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140053,
+        "leg": 5,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 338.63217058920407,
+        "velocity_difference_mps": 2.2281969092077354,
+        "birth_time_delta_s": 3155.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140061,
+        "leg": 6,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 527.5041781328299,
+        "velocity_difference_mps": 5.796798440913223,
+        "birth_time_delta_s": 3105.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140062,
+        "leg": 6,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 620.0297392587992,
+        "velocity_difference_mps": 5.799278392140381,
+        "birth_time_delta_s": 3105.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140063,
+        "leg": 6,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 835.8980562150123,
+        "velocity_difference_mps": 4.85252297623813,
+        "birth_time_delta_s": 3105.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140071,
+        "leg": 7,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 258.4266887388291,
+        "velocity_difference_mps": 2.0122387025949453,
+        "birth_time_delta_s": 3055.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140072,
+        "leg": 7,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 387.60042167810025,
+        "velocity_difference_mps": 2.4328336188469577,
+        "birth_time_delta_s": 3055.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140073,
+        "leg": 7,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 581.868164935008,
+        "velocity_difference_mps": 2.713837162466784,
+        "birth_time_delta_s": 3055.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140081,
+        "leg": 8,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 120.62639390153143,
+        "velocity_difference_mps": 0.535768686647117,
+        "birth_time_delta_s": 5120.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140082,
+        "leg": 8,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 195.90132915525447,
+        "velocity_difference_mps": 2.917498956143429,
+        "birth_time_delta_s": 5120.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      },
+      {
+        "mmsi": 998140083,
+        "leg": 8,
+        "present_baseline": true,
+        "present_6dof": true,
+        "global_birth_position_difference_m": 38.01210779144724,
+        "velocity_difference_mps": 0.5357686866471183,
+        "birth_time_delta_s": 5120.0,
+        "same_geographic_motion_up_to_time_origin": false,
+        "same_absolute_motion": false,
+        "same_emission_and_delivery_epochs": false
+      }
+    ]
+  },
+  "replay_comparison": {
+    "baseline_frames": 1668,
+    "coupled_frames": 2680,
+    "common_frames": 1668,
+    "first_different_steps": {
+      "state": 1,
+      "applied_commands": 1,
+      "lookout_tracks": 15,
+      "real_AIS": 16
+    },
+    "route_and_initial_state_environment_match": true,
+    "legacy_launch_state_before_first_6dof_step": true,
+    "solver_status_counts": {
+      "0": {
+        "0": 1492
+      },
+      "1": {
+        "0": 2501
+      }
+    },
+    "acados_first_action_screen_model_counts": {
+      "0": {
+        "6dof": 1492
+      },
+      "1": {
+        "6dof": 2501
+      }
+    }
+  },
+  "waypoints": [
+    {
+      "leg": 1,
+      "phase": "outbound",
+      "waypoint": "002",
+      "baseline_3dof_elapsed_s": 1080.0,
+      "baseline_3dof_leg_s": 1080.0,
+      "baseline_3dof_capture_distance_m": 46.981059019993296,
+      "coupled_6dof_elapsed_s": 2425.0,
+      "coupled_6dof_leg_s": 2425.0,
+      "coupled_6dof_capture_distance_m": 48.881842434362234,
+      "coupled_minus_baseline_elapsed_s": 1345.0,
+      "coupled_minus_baseline_leg_s": 1345.0
+    },
+    {
+      "leg": 2,
+      "phase": "outbound",
+      "waypoint": "003",
+      "baseline_3dof_elapsed_s": 1935.0,
+      "baseline_3dof_leg_s": 855.0,
+      "baseline_3dof_capture_distance_m": 49.28040538382767,
+      "coupled_6dof_elapsed_s": 3315.0,
+      "coupled_6dof_leg_s": 890.0,
+      "coupled_6dof_capture_distance_m": 49.20357361877281,
+      "coupled_minus_baseline_elapsed_s": 1380.0,
+      "coupled_minus_baseline_leg_s": 35.0
+    },
+    {
+      "leg": 3,
+      "phase": "outbound",
+      "waypoint": "004",
+      "baseline_3dof_elapsed_s": 2600.0,
+      "baseline_3dof_leg_s": 665.0,
+      "baseline_3dof_capture_distance_m": 49.55765946728973,
+      "coupled_6dof_elapsed_s": 3935.0,
+      "coupled_6dof_leg_s": 620.0,
+      "coupled_6dof_capture_distance_m": 46.77856779527241,
+      "coupled_minus_baseline_elapsed_s": 1335.0,
+      "coupled_minus_baseline_leg_s": -45.0
+    },
+    {
+      "leg": 4,
+      "phase": "outbound",
+      "waypoint": "005",
+      "baseline_3dof_elapsed_s": 4080.0,
+      "baseline_3dof_leg_s": 1480.0,
+      "baseline_3dof_capture_distance_m": 47.050844924851674,
+      "coupled_6dof_elapsed_s": 7245.0,
+      "coupled_6dof_leg_s": 3310.0,
+      "coupled_6dof_capture_distance_m": 49.1356411395348,
+      "coupled_minus_baseline_elapsed_s": 3165.0,
+      "coupled_minus_baseline_leg_s": 1830.0
+    },
+    {
+      "leg": 5,
+      "phase": "return",
+      "waypoint": "004",
+      "baseline_3dof_elapsed_s": 5155.0,
+      "baseline_3dof_leg_s": 1075.0,
+      "baseline_3dof_capture_distance_m": 47.85409669937475,
+      "coupled_6dof_elapsed_s": 8260.0,
+      "coupled_6dof_leg_s": 1015.0,
+      "coupled_6dof_capture_distance_m": 48.47681258338877,
+      "coupled_minus_baseline_elapsed_s": 3105.0,
+      "coupled_minus_baseline_leg_s": -60.0
+    },
+    {
+      "leg": 6,
+      "phase": "return",
+      "waypoint": "003",
+      "baseline_3dof_elapsed_s": 6125.0,
+      "baseline_3dof_leg_s": 970.0,
+      "baseline_3dof_capture_distance_m": 46.98157117280428,
+      "coupled_6dof_elapsed_s": 9180.0,
+      "coupled_6dof_leg_s": 920.0,
+      "coupled_6dof_capture_distance_m": 47.753542889136185,
+      "coupled_minus_baseline_elapsed_s": 3055.0,
+      "coupled_minus_baseline_leg_s": -50.0
+    },
+    {
+      "leg": 7,
+      "phase": "return",
+      "waypoint": "002",
+      "baseline_3dof_elapsed_s": 7925.0,
+      "baseline_3dof_leg_s": 1800.0,
+      "baseline_3dof_capture_distance_m": 46.601696187344395,
+      "coupled_6dof_elapsed_s": 13045.0,
+      "coupled_6dof_leg_s": 3865.0,
+      "coupled_6dof_capture_distance_m": 49.514434004764695,
+      "coupled_minus_baseline_elapsed_s": 5120.0,
+      "coupled_minus_baseline_leg_s": 2065.0
+    },
+    {
+      "leg": 8,
+      "phase": "return",
+      "waypoint": "001",
+      "baseline_3dof_elapsed_s": 8335.0,
+      "baseline_3dof_leg_s": 410.0,
+      "baseline_3dof_capture_distance_m": 48.367764921321736,
+      "coupled_6dof_elapsed_s": 13395.0,
+      "coupled_6dof_leg_s": 350.0,
+      "coupled_6dof_capture_distance_m": 48.39244798295041,
+      "coupled_minus_baseline_elapsed_s": 5060.0,
+      "coupled_minus_baseline_leg_s": -60.0
+    }
+  ],
+  "interpretation": {
+    "causal_adaptive_roster": "Triplets are generated at actual leg handoffs using reached ownship state and accepted first command. Identical rules/seeds do not establish identical external ship trajectories.",
+    "fixed_roster_limit": "Matching geographic paths after shifting each birth is weaker than matching absolute UTC trajectories; report/dropout and sensor-noise clocks can also differ.",
+    "performance": "Completion, time and clearance characterize each realized closed-loop scenario. Do not isolate a predictor-only effect against fixed external traffic unless identical_absolute_traffic is true.",
+    "incomplete": "An incomplete run is reported as an audited prefix; elapsed cap/stop time is not a completed-mission time. All terminal unapplied timing attempts are included.",
+    "model": "Both execution and first-action screening use six DOF. OCP nx=9 versus16 establishes the actual predictor difference; tactical/grid references may remain planar."
+  },
+  "source_sha256": "6cd999cc2ec3f4484d214b414d46aefe65be71da74fa4b927ff3c7a5429bd4c5"
+}

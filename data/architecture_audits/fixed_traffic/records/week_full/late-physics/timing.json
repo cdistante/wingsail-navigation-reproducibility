@@ -1,0 +1,15 @@
+{
+  "case": "late-physics",
+  "attempts": 7587,
+  "applied_attempts": 7587,
+  "unapplied_terminal_attempts": 0,
+  "maximum_complete_native_control_decision_s": 1.878973416001827,
+  "attempts_at_or_above_5s": 0,
+  "all_complete_native_control_attempts_below_5s": true,
+  "all_applied_timers_and_AIS_acceptance_attempts_bound": true,
+  "overrun_or_unapplied_records": [],
+  "timing_csv_sha256": "3b1fdd787ba5927effe48efbfc77ccc74f1f5ab1ed7dd0c9a7014fd2343e2300",
+  "run_log_sha256": "a17550abe2716e4bd2a00821746a8ed426ecec7832ae0943b7a6d132b8b5c14c",
+  "replay_sha256": "84138f2fe960f90cdd4ef57b532e303c78275960aa6c6bed5f43e0ab912391f4",
+  "scope": "Before world.observe/local map and all upstream guidance, controller and AIS selection through command acceptance or strict stop; excludes plant integration and replay I/O."
+}

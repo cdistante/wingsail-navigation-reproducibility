@@ -1,0 +1,60 @@
+{
+  "run_id": "otranto_gate__gamma_direct",
+  "route": "otranto_001_002_test",
+  "method": "gamma_direct",
+  "method_label": "Gamma · Direct acados",
+  "directory": "runs/otranto_gate__gamma_direct",
+  "route_file": "v2_source/current_route/otranto_001_002_test.gpx",
+  "departure": "2026-09-30T03:00:00Z",
+  "scope": "full_route",
+  "radius_m": 50,
+  "cap_s": 6000,
+  "dt_s": 5,
+  "chart": "v2_source/data/bathymetry/gebco_2026_n44.0_s37.0_w14.0_e22.0.nc",
+  "prediction_model": "fossen_3dof",
+  "plant": "fossen_6dof",
+  "controller": "acados-direct",
+  "planner": "gamma",
+  "return_to_start": false,
+  "environment": "native archived wind, current and waves",
+  "ais": false,
+  "heading_deg": 45,
+  "initial_flap_deg": -10,
+  "status": "completed",
+  "steps": 118,
+  "phase": "outbound",
+  "departure_waypoint": "001",
+  "arrival_radius_metres": 50.0,
+  "waypoint_arrivals": [
+    {
+      "phase": "outbound",
+      "waypoint": "002",
+      "step": 118,
+      "distance_metres": 49.88829994867808
+    }
+  ],
+  "active_waypoint": null,
+  "waypoint_distance_metres": 49.88829994867808,
+  "nmpc_acados": 118,
+  "audit_status": "verified",
+  "expected_captures": 1,
+  "capture_count": 1,
+  "simulated_seconds": 590,
+  "track_length_m": 425.2120495711394,
+  "max_absolute_attitude": {
+    "heave_m": 0.2300489644489516,
+    "heel": 3.6044768510238496,
+    "pitch": 2.68844329750308
+  },
+  "replay_sha256": "b7540030457ebcc125bc16d8895a6d5d4f80bc039f712394b5afec70e1d138d4",
+  "return_code": 0,
+  "wall_seconds": 5.2310882919991855,
+  "launched_utc": "2026-12-01T16:18:09.032330+00:00",
+  "control_timing": {
+    "samples": 118,
+    "applied": 118,
+    "median_applied_s": 0.017310103999989224,
+    "max_applied_s": 0.031091708999156253,
+    "at_or_above_5s": 0
+  }
+}

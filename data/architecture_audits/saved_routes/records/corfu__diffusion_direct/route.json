@@ -1,0 +1,45 @@
+{
+  "route_name": "rotta_corfu_nord",
+  "route": [
+    {
+      "latitude": 39.902416747,
+      "longitude": 18.414363207,
+      "name": "001"
+    },
+    {
+      "latitude": 39.884456929,
+      "longitude": 19.576520777,
+      "name": "002"
+    },
+    {
+      "latitude": 39.81045516,
+      "longitude": 19.781688405,
+      "name": "003"
+    },
+    {
+      "latitude": 39.810455,
+      "longitude": 19.780311667,
+      "name": "rotta_nord_corfu"
+    }
+  ],
+  "return_to_start": false,
+  "expected_waypoints": [
+    [
+      "outbound",
+      "002"
+    ],
+    [
+      "outbound",
+      "003"
+    ],
+    [
+      "outbound",
+      "rotta_nord_corfu"
+    ]
+  ],
+  "source_replay_sha256": "7d6ae59eed7786256d2087f3e07e27de29a57bcefd4ffa35199571f317483c78",
+  "source_fields": [
+    "route_name",
+    "route"
+  ]
+}

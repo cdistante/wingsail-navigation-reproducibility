@@ -1,0 +1,5 @@
+case,arm,status,captures,expected_captures,ordered_waypoints,captured_order,capture_times_s,sailing_seconds,sailed_m,minimum_truth_full_m,minimum_report_full_m,minimum_truth_nominal_m,truth_buffer_violations,report_buffer_violations,timed_attempts,max_decision_s,decisions_at_or_above_5s
+otranto_20_0910,physics,step_limit,0,8,True,,,14400.0,1716.0806406205995,115.43151273957926,115.43099304424473,178.0548126063394,0,0,2880,0.25344258299446665,0
+otranto_22_1720,physics,step_limit,3,8,True,outbound:002 > outbound:003 > outbound:004,11745.0;12200.0;12685.0,14400.0,7783.793047102414,137.02191863770267,137.02267266704223,199.3197780914,0,0,2880,1.1818584170105169,0
+brindisi_21_1440,physics,step_limit,0,2,True,,,14400.0,1815.8485038762262,17.680099764471393,17.68013702764172,71.49855139374571,0,0,2880,1.212181958995643,0
+brindisi_23_1035,physics,completed,2,2,True,outbound:002 > outbound:003,1420.0;2035.0,2035.0,1753.5562637723078,108.03857239477591,108.03954595078284,124.06549949500784,0,0,407,0.26844504100154154,0

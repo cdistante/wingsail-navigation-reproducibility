@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "scope": "Source hashes describe the original simulation audit archive. Publication hashes bind the released evidence files.",
+  "records": [
+    {
+      "publication_record": "planar_predictor/summary.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/3dof-summary.json",
+      "source_sha256": "c2c640d8696a932a8fc2fe036b0f6568f1c25fd6e76baa3efbf99e4dae914395",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "planar_predictor/clearance.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/3dof-clearance.json",
+      "source_sha256": "ebc3ed79af45621a768a4578860c01e1d5865a64251f17d8dfc94b204d9b8108",
+      "publication_transform": "JSON path normalization and removal of out-of-scope references",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "planar_predictor/timing.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/3dof-timing.json",
+      "source_sha256": "75299c2926e692e7ae314a4d50e4ad30d0a9c39872086a35fe4e74c44cef8f0a",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "planar_predictor/gate.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/3dof-gate.json",
+      "source_sha256": "6d83ec1641c8cdf41713a58a6a11a7e69a8702ec739074a7c862fb58cdc05ec9",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "planar_predictor/execution.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/3dof-execution.json",
+      "source_sha256": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "planar_predictor/decision_timing.csv",
+      "source_archive_record": "fixed_traffic_audit_working_records/3dof/audit/independent_native_control_timing/3dof.csv",
+      "source_sha256": "80097046a727f8fd5f63d9735ed5d9fce56e646730097a1977a95c7512a04ba6",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "native_complete_decision_timing"
+    },
+    {
+      "publication_record": "planar_predictor/traffic_history.csv",
+      "source_archive_record": "fixed_traffic_audit_working_records/3dof/audit/traffic_history/3dof.csv",
+      "source_sha256": "126bbd4e4699ca2549965246e7c1290435795be8478dfe862b442e86909b4f44",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "swept_clearance_history"
+    },
+    {
+      "publication_record": "planar_predictor/experiment.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/3dof-experiment.json",
+      "source_sha256": "22bc8780aa1c2ead017e79154967c9f0007201510351c58e536b4a20afb2b621",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "run_configuration"
+    },
+    {
+      "publication_record": "planar_predictor/ocp_dimensions.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/3dof-ocp.json",
+      "source_sha256": "97bae47880314fd007833fc7551a9bb62dbaad36fde31877d6e83ce1731e5c11",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "solver_dimensions"
+    },
+    {
+      "publication_record": "coupled_predictor/summary.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/6dof-summary.json",
+      "source_sha256": "aa78555d430b9f684d098d88eff0977358bcce1c03539a95b18e32914e8fa59f",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "coupled_predictor/clearance.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/6dof-clearance.json",
+      "source_sha256": "5bdebd06c2d2142a65d0c94e0c86ef95b344e338aa43c901a2c525341bfa5b88",
+      "publication_transform": "JSON path normalization and removal of out-of-scope references",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "coupled_predictor/timing.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/6dof-timing.json",
+      "source_sha256": "c6c355c9e09e8fb0e48ead3138bb964f2c1914ee3f8781f7cabc2a32cf049512",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "coupled_predictor/gate.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/6dof-gate.json",
+      "source_sha256": "f54d2f776407c872189a1968863bed3498c863b5342bb55f2b652e1fd09aead4",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "coupled_predictor/execution.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/6dof-execution.json",
+      "source_sha256": "e89df0eae5ec7db81135aed16463968955c578bcc4f2ec43172eff351f080c17",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "coupled_predictor/decision_timing.csv",
+      "source_archive_record": "fixed_traffic_audit_working_records/6dof/audit/independent_native_control_timing/6dof.csv",
+      "source_sha256": "780ec883378508af1043b81e7283762624d6e5178a8908fa6444ef1db0fd00b1",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "native_complete_decision_timing"
+    },
+    {
+      "publication_record": "coupled_predictor/traffic_history.csv",
+      "source_archive_record": "fixed_traffic_audit_working_records/6dof/audit/traffic_history/6dof.csv",
+      "source_sha256": "61bce46b619c8a0b2a3bc006e026994d9afcbfd4e021c596073259e44e6ee07a",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "swept_clearance_history"
+    },
+    {
+      "publication_record": "coupled_predictor/experiment.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/6dof-experiment.json",
+      "source_sha256": "aec4bf1c94cedd323de5d4656e1290be4962d9f1cd514473bbb0605f8f57ebe2",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "run_configuration"
+    },
+    {
+      "publication_record": "coupled_predictor/ocp_dimensions.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/6dof-ocp.json",
+      "source_sha256": "ad4f4b44a1edf59745ae6745838935d6608df9e79632bf10e334d2f32b21f13f",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "solver_dimensions"
+    },
+    {
+      "publication_record": "comparison.json",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/comparison.json",
+      "source_sha256": "b909d1971ff793065baeb399863b3057f3882a8db005eaff0fd883a6fb4071f6",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "paired_comparison"
+    },
+    {
+      "publication_record": "waypoints.csv",
+      "source_archive_record": "data/results/acados_6dof_veto_comparison_20261201/waypoints.csv",
+      "source_sha256": "b8ce27cfae75297ee7eed5b360f8ebdafe4ecb9e56f4188f9530c71b684ddfd8",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "paired_comparison"
+    }
+  ]
+}

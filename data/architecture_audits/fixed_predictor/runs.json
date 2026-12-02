@@ -1,0 +1,258 @@
+[
+  {
+    "id": "planar_predictor",
+    "case": "planar_predictor",
+    "method": "gamma",
+    "status": "completed",
+    "radius_m": 50,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ],
+      [
+        "return",
+        "004"
+      ],
+      [
+        "return",
+        "003"
+      ],
+      [
+        "return",
+        "002"
+      ],
+      [
+        "return",
+        "001"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 47.34042749305405,
+        "elapsed_s": 710.0
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 49.460241193590775,
+        "elapsed_s": 1490.0
+      },
+      {
+        "waypoint": "004",
+        "phase": "outbound",
+        "distance_m": 49.60130528289773,
+        "elapsed_s": 1965.0
+      },
+      {
+        "waypoint": "005",
+        "phase": "outbound",
+        "distance_m": 49.09544350267069,
+        "elapsed_s": 3420.0
+      },
+      {
+        "waypoint": "004",
+        "phase": "return",
+        "distance_m": 48.58976088124844,
+        "elapsed_s": 4240.0
+      },
+      {
+        "waypoint": "003",
+        "phase": "return",
+        "distance_m": 47.30860935898477,
+        "elapsed_s": 5110.0
+      },
+      {
+        "waypoint": "002",
+        "phase": "return",
+        "distance_m": 46.908462857702915,
+        "elapsed_s": 6785.0
+      },
+      {
+        "waypoint": "001",
+        "phase": "return",
+        "distance_m": 47.86346867521175,
+        "elapsed_s": 7190.0
+      }
+    ],
+    "sailing_s": 7190.0,
+    "decision_count": 1438,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 1.4354875829994853,
+    "margin_truth_m": 98.9854589069963,
+    "margin_received_m": 98.98548714542908,
+    "margin_received_basis": "ais_reports",
+    "predictor": "fossen_3dof",
+    "controller": "acados-direct",
+    "plant": "fossen_6dof",
+    "first_action_screen": "fossen_6dof",
+    "control_interval_s": 5.0,
+    "steering_reserve_m": 3.0,
+    "launch_utc": "2026-11-24T00:04:50.000000000",
+    "traffic_scope": "fixed_traffic_and_report_clocks",
+    "replay_sha256": "9f664cab64f6b970f1b82ab994e985d6ae0ef8f09ef0bc2cf280cdc5170721ec",
+    "run_log_sha256": "5712f1c14d6b7e6f82ba0ce9871e61672d2f68bb6f24e3376bd7b3dcd7e267bc",
+    "negative_action_counts": {
+      "true_hull": 0,
+      "true_nominal_25m": 0,
+      "truth_full_uncertainty": 0,
+      "projected_full_uncertainty": 0,
+      "truth_with_reserve": 0,
+      "projected_with_reserve": 0
+    },
+    "underway_65s_dropouts_verified": true,
+    "source_records": [
+      "planar_predictor/summary.json",
+      "planar_predictor/clearance.json",
+      "planar_predictor/timing.json",
+      "planar_predictor/gate.json",
+      "planar_predictor/execution.json",
+      "planar_predictor/decision_timing.csv",
+      "planar_predictor/traffic_history.csv",
+      "planar_predictor/experiment.json",
+      "planar_predictor/ocp_dimensions.json"
+    ]
+  },
+  {
+    "id": "coupled_predictor",
+    "case": "coupled_predictor",
+    "method": "gamma",
+    "status": "completed",
+    "radius_m": 50,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ],
+      [
+        "return",
+        "004"
+      ],
+      [
+        "return",
+        "003"
+      ],
+      [
+        "return",
+        "002"
+      ],
+      [
+        "return",
+        "001"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 48.517323777257126,
+        "elapsed_s": 2575.0
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 49.940233728715846,
+        "elapsed_s": 3270.0
+      },
+      {
+        "waypoint": "004",
+        "phase": "outbound",
+        "distance_m": 45.56113852287556,
+        "elapsed_s": 3705.0
+      },
+      {
+        "waypoint": "005",
+        "phase": "outbound",
+        "distance_m": 48.6420715189305,
+        "elapsed_s": 7420.0
+      },
+      {
+        "waypoint": "004",
+        "phase": "return",
+        "distance_m": 48.836222891333,
+        "elapsed_s": 8060.0
+      },
+      {
+        "waypoint": "003",
+        "phase": "return",
+        "distance_m": 49.81939030923071,
+        "elapsed_s": 9590.0
+      },
+      {
+        "waypoint": "002",
+        "phase": "return",
+        "distance_m": 48.6124981980857,
+        "elapsed_s": 12865.0
+      },
+      {
+        "waypoint": "001",
+        "phase": "return",
+        "distance_m": 48.14466819494016,
+        "elapsed_s": 13210.0
+      }
+    ],
+    "sailing_s": 13210.0,
+    "decision_count": 2642,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 1.199881540997012,
+    "margin_truth_m": 87.59987083237948,
+    "margin_received_m": 109.09010018455903,
+    "margin_received_basis": "ais_reports",
+    "predictor": "fossen_6dof",
+    "controller": "acados-direct",
+    "plant": "fossen_6dof",
+    "first_action_screen": "fossen_6dof",
+    "control_interval_s": 5.0,
+    "steering_reserve_m": 3.0,
+    "launch_utc": "2026-11-24T00:04:50.000000000",
+    "traffic_scope": "fixed_traffic_and_report_clocks",
+    "replay_sha256": "0903094916575a26637b79b9545abbf0fca3d90303f0fff432c0dbf4615ac3ec",
+    "run_log_sha256": "8bd7c5e9bc7791303dd3abfa7ce8bec84cb9b01af47ca842980dfd5178289ab1",
+    "negative_action_counts": {
+      "true_hull": 0,
+      "true_nominal_25m": 0,
+      "truth_full_uncertainty": 0,
+      "projected_full_uncertainty": 0,
+      "truth_with_reserve": 0,
+      "projected_with_reserve": 0
+    },
+    "underway_65s_dropouts_verified": true,
+    "source_records": [
+      "coupled_predictor/summary.json",
+      "coupled_predictor/clearance.json",
+      "coupled_predictor/timing.json",
+      "coupled_predictor/gate.json",
+      "coupled_predictor/execution.json",
+      "coupled_predictor/decision_timing.csv",
+      "coupled_predictor/traffic_history.csv",
+      "coupled_predictor/experiment.json",
+      "coupled_predictor/ocp_dimensions.json"
+    ]
+  }
+]

@@ -1,0 +1,1720 @@
+[
+  {
+    "id": "brindisi_003__diffusion_direct",
+    "case": "brindisi_003",
+    "method": "diffusion",
+    "status": "step_limit",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.225290358442514,
+        "elapsed_s": 3215,
+        "step": 643
+      }
+    ],
+    "sailing_s": 6000,
+    "decision_count": 1200,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.011628374999418156,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 2374.771456790066,
+    "departure_utc": "2026-10-01T13:00:00Z",
+    "source_records": [
+      "records/brindisi_003__diffusion_direct/audit.json",
+      "records/brindisi_003__diffusion_direct/experiment.json",
+      "records/brindisi_003__diffusion_direct/execution.json",
+      "records/brindisi_003__diffusion_direct/route.json",
+      "records/brindisi_003__diffusion_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/brindisi_003__diffusion_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/brindisi_003__diffusion_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/brindisi_003__diffusion_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/brindisi_003__diffusion_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/brindisi_003__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/brindisi_003__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/brindisi_003__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "brindisi_003__gamma_direct",
+    "case": "brindisi_003",
+    "method": "gamma",
+    "status": "step_limit",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.225290358442514,
+        "elapsed_s": 3215,
+        "step": 643
+      }
+    ],
+    "sailing_s": 6000,
+    "decision_count": 1200,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.02094783400025335,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 2374.771456790066,
+    "departure_utc": "2026-10-01T13:00:00Z",
+    "source_records": [
+      "records/brindisi_003__gamma_direct/audit.json",
+      "records/brindisi_003__gamma_direct/experiment.json",
+      "records/brindisi_003__gamma_direct/execution.json",
+      "records/brindisi_003__gamma_direct/route.json",
+      "records/brindisi_003__gamma_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/brindisi_003__gamma_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/brindisi_003__gamma_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/brindisi_003__gamma_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/brindisi_003__gamma_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/brindisi_003__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/brindisi_003__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/brindisi_003__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "brindisi_004__diffusion_direct",
+    "case": "brindisi_004",
+    "method": "diffusion",
+    "status": "completed",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.13381935135617,
+        "elapsed_s": 1955,
+        "step": 391
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 48.952455186040055,
+        "elapsed_s": 3225,
+        "step": 645
+      },
+      {
+        "waypoint": "004",
+        "phase": "outbound",
+        "distance_m": 49.36899772441491,
+        "elapsed_s": 3820,
+        "step": 764
+      }
+    ],
+    "sailing_s": 3820,
+    "decision_count": 764,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.011441375001595588,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 2041.9025621071937,
+    "departure_utc": "2026-10-01T13:00:00Z",
+    "source_records": [
+      "records/brindisi_004__diffusion_direct/audit.json",
+      "records/brindisi_004__diffusion_direct/experiment.json",
+      "records/brindisi_004__diffusion_direct/execution.json",
+      "records/brindisi_004__diffusion_direct/route.json",
+      "records/brindisi_004__diffusion_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/brindisi_004__diffusion_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/brindisi_004__diffusion_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/brindisi_004__diffusion_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/brindisi_004__diffusion_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/brindisi_004__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/brindisi_004__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/brindisi_004__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "brindisi_004__gamma_direct",
+    "case": "brindisi_004",
+    "method": "gamma",
+    "status": "completed",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.13381935135617,
+        "elapsed_s": 1955,
+        "step": 391
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 48.952455186040055,
+        "elapsed_s": 3225,
+        "step": 645
+      },
+      {
+        "waypoint": "004",
+        "phase": "outbound",
+        "distance_m": 49.36899772441491,
+        "elapsed_s": 3820,
+        "step": 764
+      }
+    ],
+    "sailing_s": 3820,
+    "decision_count": 764,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.020186707999528153,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 2041.9025621071937,
+    "departure_utc": "2026-10-01T13:00:00Z",
+    "source_records": [
+      "records/brindisi_004__gamma_direct/audit.json",
+      "records/brindisi_004__gamma_direct/experiment.json",
+      "records/brindisi_004__gamma_direct/execution.json",
+      "records/brindisi_004__gamma_direct/route.json",
+      "records/brindisi_004__gamma_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/brindisi_004__gamma_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/brindisi_004__gamma_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/brindisi_004__gamma_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/brindisi_004__gamma_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/brindisi_004__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/brindisi_004__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/brindisi_004__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "brindisi_short__diffusion_direct",
+    "case": "brindisi_short",
+    "method": "diffusion",
+    "status": "completed",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.85117556351857,
+        "elapsed_s": 775,
+        "step": 155
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 48.90007786646526,
+        "elapsed_s": 2030,
+        "step": 406
+      }
+    ],
+    "sailing_s": 2030,
+    "decision_count": 406,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.012331292000453686,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 1124.2127055902913,
+    "departure_utc": "2026-10-01T13:00:00Z",
+    "source_records": [
+      "records/brindisi_short__diffusion_direct/audit.json",
+      "records/brindisi_short__diffusion_direct/experiment.json",
+      "records/brindisi_short__diffusion_direct/execution.json",
+      "records/brindisi_short__diffusion_direct/route.json",
+      "records/brindisi_short__diffusion_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/brindisi_short__diffusion_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/brindisi_short__diffusion_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/brindisi_short__diffusion_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/brindisi_short__diffusion_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/brindisi_short__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/brindisi_short__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/brindisi_short__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "brindisi_short__gamma_direct",
+    "case": "brindisi_short",
+    "method": "gamma",
+    "status": "completed",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.85117556351857,
+        "elapsed_s": 775,
+        "step": 155
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 48.90007786646526,
+        "elapsed_s": 2030,
+        "step": 406
+      }
+    ],
+    "sailing_s": 2030,
+    "decision_count": 406,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.019431833999988157,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 1124.2127055902913,
+    "departure_utc": "2026-10-01T13:00:00Z",
+    "source_records": [
+      "records/brindisi_short__gamma_direct/audit.json",
+      "records/brindisi_short__gamma_direct/experiment.json",
+      "records/brindisi_short__gamma_direct/execution.json",
+      "records/brindisi_short__gamma_direct/route.json",
+      "records/brindisi_short__gamma_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/brindisi_short__gamma_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/brindisi_short__gamma_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/brindisi_short__gamma_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/brindisi_short__gamma_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/brindisi_short__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/brindisi_short__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/brindisi_short__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "corfu__diffusion_direct",
+    "case": "corfu",
+    "method": "diffusion",
+    "status": "step_limit",
+    "radius_m": 100,
+    "control_s": 5,
+    "cap_s": 10800,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "rotta_nord_corfu"
+      ]
+    ],
+    "captures": [],
+    "sailing_s": 10800,
+    "decision_count": 2160,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.03360474999863072,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 6007.730002906097,
+    "departure_utc": "2026-09-30T00:00:00Z",
+    "source_records": [
+      "records/corfu__diffusion_direct/audit.json",
+      "records/corfu__diffusion_direct/experiment.json",
+      "records/corfu__diffusion_direct/execution.json",
+      "records/corfu__diffusion_direct/route.json",
+      "records/corfu__diffusion_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/corfu__diffusion_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/corfu__diffusion_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/corfu__diffusion_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/corfu__diffusion_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/corfu__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/corfu__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/corfu__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "corfu__gamma_direct",
+    "case": "corfu",
+    "method": "gamma",
+    "status": "step_limit",
+    "radius_m": 100,
+    "control_s": 5,
+    "cap_s": 10800,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "rotta_nord_corfu"
+      ]
+    ],
+    "captures": [],
+    "sailing_s": 10800,
+    "decision_count": 2160,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.046937625000282424,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 6007.730002906097,
+    "departure_utc": "2026-09-30T00:00:00Z",
+    "source_records": [
+      "records/corfu__gamma_direct/audit.json",
+      "records/corfu__gamma_direct/experiment.json",
+      "records/corfu__gamma_direct/execution.json",
+      "records/corfu__gamma_direct/route.json",
+      "records/corfu__gamma_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/corfu__gamma_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/corfu__gamma_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/corfu__gamma_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/corfu__gamma_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/corfu__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/corfu__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/corfu__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "costiera__diffusion_direct",
+    "case": "costiera",
+    "method": "diffusion",
+    "status": "step_limit",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ]
+    ],
+    "captures": [],
+    "sailing_s": 6000,
+    "decision_count": 1200,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.03016712499811547,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 1884.345424754071,
+    "departure_utc": "2026-09-30T03:00:00Z",
+    "source_records": [
+      "records/costiera__diffusion_direct/audit.json",
+      "records/costiera__diffusion_direct/experiment.json",
+      "records/costiera__diffusion_direct/execution.json",
+      "records/costiera__diffusion_direct/route.json",
+      "records/costiera__diffusion_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/costiera__diffusion_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/costiera__diffusion_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/costiera__diffusion_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/costiera__diffusion_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/costiera__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/costiera__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/costiera__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "costiera__gamma_direct",
+    "case": "costiera",
+    "method": "gamma",
+    "status": "step_limit",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ]
+    ],
+    "captures": [],
+    "sailing_s": 6000,
+    "decision_count": 1200,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.04248120799820754,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 1893.0470840935498,
+    "departure_utc": "2026-09-30T03:00:00Z",
+    "source_records": [
+      "records/costiera__gamma_direct/audit.json",
+      "records/costiera__gamma_direct/experiment.json",
+      "records/costiera__gamma_direct/execution.json",
+      "records/costiera__gamma_direct/route.json",
+      "records/costiera__gamma_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/costiera__gamma_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/costiera__gamma_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/costiera__gamma_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/costiera__gamma_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/costiera__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/costiera__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/costiera__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "naples__diffusion_direct",
+    "case": "naples",
+    "method": "diffusion",
+    "status": "step_limit",
+    "radius_m": 100,
+    "control_s": 5,
+    "cap_s": 10800,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ]
+    ],
+    "captures": [],
+    "sailing_s": 10800,
+    "decision_count": 2160,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.012504791997344,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 2690.254887324105,
+    "departure_utc": "2026-09-30T13:00:00Z",
+    "source_records": [
+      "records/naples__diffusion_direct/audit.json",
+      "records/naples__diffusion_direct/experiment.json",
+      "records/naples__diffusion_direct/execution.json",
+      "records/naples__diffusion_direct/route.json",
+      "records/naples__diffusion_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/naples__diffusion_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/naples__diffusion_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/naples__diffusion_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/naples__diffusion_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/naples__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/naples__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/naples__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "naples__gamma_direct",
+    "case": "naples",
+    "method": "gamma",
+    "status": "step_limit",
+    "radius_m": 100,
+    "control_s": 5,
+    "cap_s": 10800,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ]
+    ],
+    "captures": [],
+    "sailing_s": 10800,
+    "decision_count": 2160,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.021202332998655038,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 2690.254887324105,
+    "departure_utc": "2026-09-30T13:00:00Z",
+    "source_records": [
+      "records/naples__gamma_direct/audit.json",
+      "records/naples__gamma_direct/experiment.json",
+      "records/naples__gamma_direct/execution.json",
+      "records/naples__gamma_direct/route.json",
+      "records/naples__gamma_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/naples__gamma_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/naples__gamma_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/naples__gamma_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/naples__gamma_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/naples__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/naples__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/naples__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "otranto_003__diffusion_direct",
+    "case": "otranto_003",
+    "method": "diffusion",
+    "status": "completed",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 46.73972216435129,
+        "elapsed_s": 675,
+        "step": 135
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 49.40825859986585,
+        "elapsed_s": 1815,
+        "step": 363
+      }
+    ],
+    "sailing_s": 1815,
+    "decision_count": 363,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.025097541001741774,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 1038.5197708957305,
+    "departure_utc": "2026-09-30T02:40:00Z",
+    "source_records": [
+      "records/otranto_003__diffusion_direct/audit.json",
+      "records/otranto_003__diffusion_direct/experiment.json",
+      "records/otranto_003__diffusion_direct/execution.json",
+      "records/otranto_003__diffusion_direct/route.json",
+      "records/otranto_003__diffusion_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/otranto_003__diffusion_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/otranto_003__diffusion_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/otranto_003__diffusion_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/otranto_003__diffusion_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/otranto_003__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/otranto_003__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/otranto_003__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "otranto_003__gamma_direct",
+    "case": "otranto_003",
+    "method": "gamma",
+    "status": "completed",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 46.73972216435129,
+        "elapsed_s": 675,
+        "step": 135
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 49.40825859986585,
+        "elapsed_s": 1815,
+        "step": 363
+      }
+    ],
+    "sailing_s": 1815,
+    "decision_count": 363,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.03134700000009616,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 1038.5197708957305,
+    "departure_utc": "2026-09-30T02:40:00Z",
+    "source_records": [
+      "records/otranto_003__gamma_direct/audit.json",
+      "records/otranto_003__gamma_direct/experiment.json",
+      "records/otranto_003__gamma_direct/execution.json",
+      "records/otranto_003__gamma_direct/route.json",
+      "records/otranto_003__gamma_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/otranto_003__gamma_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/otranto_003__gamma_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/otranto_003__gamma_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/otranto_003__gamma_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/otranto_003__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/otranto_003__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/otranto_003__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "otranto_005__diffusion_direct",
+    "case": "otranto_005",
+    "method": "diffusion",
+    "status": "step_limit",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.824753041267705,
+        "elapsed_s": 2725,
+        "step": 545
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 49.081110783893074,
+        "elapsed_s": 3635,
+        "step": 727
+      }
+    ],
+    "sailing_s": 6000,
+    "decision_count": 1200,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.025555625001288718,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 2471.706110147443,
+    "departure_utc": "2026-09-30T23:50:00Z",
+    "source_records": [
+      "records/otranto_005__diffusion_direct/audit.json",
+      "records/otranto_005__diffusion_direct/experiment.json",
+      "records/otranto_005__diffusion_direct/execution.json",
+      "records/otranto_005__diffusion_direct/route.json",
+      "records/otranto_005__diffusion_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/otranto_005__diffusion_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/otranto_005__diffusion_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/otranto_005__diffusion_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/otranto_005__diffusion_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/otranto_005__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/otranto_005__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/otranto_005__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "otranto_005__gamma_direct",
+    "case": "otranto_005",
+    "method": "gamma",
+    "status": "step_limit",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.824753041267705,
+        "elapsed_s": 2725,
+        "step": 545
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 49.081110783893074,
+        "elapsed_s": 3635,
+        "step": 727
+      }
+    ],
+    "sailing_s": 6000,
+    "decision_count": 1200,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.03321079200031818,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 2471.706110147443,
+    "departure_utc": "2026-09-30T23:50:00Z",
+    "source_records": [
+      "records/otranto_005__gamma_direct/audit.json",
+      "records/otranto_005__gamma_direct/experiment.json",
+      "records/otranto_005__gamma_direct/execution.json",
+      "records/otranto_005__gamma_direct/route.json",
+      "records/otranto_005__gamma_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/otranto_005__gamma_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/otranto_005__gamma_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/otranto_005__gamma_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/otranto_005__gamma_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/otranto_005__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/otranto_005__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/otranto_005__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "otranto_gate__diffusion_direct",
+    "case": "otranto_gate",
+    "method": "diffusion",
+    "status": "completed",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.88829994867808,
+        "elapsed_s": 590,
+        "step": 118
+      }
+    ],
+    "sailing_s": 590,
+    "decision_count": 118,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.023122875001718057,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 425.2120495711394,
+    "departure_utc": "2026-09-30T03:00:00Z",
+    "source_records": [
+      "records/otranto_gate__diffusion_direct/audit.json",
+      "records/otranto_gate__diffusion_direct/experiment.json",
+      "records/otranto_gate__diffusion_direct/execution.json",
+      "records/otranto_gate__diffusion_direct/route.json",
+      "records/otranto_gate__diffusion_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/otranto_gate__diffusion_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/otranto_gate__diffusion_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/otranto_gate__diffusion_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/otranto_gate__diffusion_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/otranto_gate__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/otranto_gate__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/otranto_gate__diffusion_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "otranto_gate__gamma_direct",
+    "case": "otranto_gate",
+    "method": "gamma",
+    "status": "completed",
+    "radius_m": 50,
+    "control_s": 5,
+    "cap_s": 6000,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.88829994867808,
+        "elapsed_s": 590,
+        "step": 118
+      }
+    ],
+    "sailing_s": 590,
+    "decision_count": 118,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 0.031091708999156253,
+    "margin_truth_m": null,
+    "margin_received_m": null,
+    "margin_reserve_m": null,
+    "traffic": "none",
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "internal_six_dof_veto_recorded": true,
+    "audit_status": "verified",
+    "track_length_m": 425.2120495711394,
+    "departure_utc": "2026-09-30T03:00:00Z",
+    "source_records": [
+      "records/otranto_gate__gamma_direct/audit.json",
+      "records/otranto_gate__gamma_direct/experiment.json",
+      "records/otranto_gate__gamma_direct/execution.json",
+      "records/otranto_gate__gamma_direct/route.json",
+      "records/otranto_gate__gamma_direct/native_control_timing.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/otranto_gate__gamma_direct/audit.json",
+        "key": "status"
+      },
+      "sailing_s": {
+        "file": "records/otranto_gate__gamma_direct/audit.json",
+        "key": "simulated_seconds"
+      },
+      "captures": {
+        "file": "records/otranto_gate__gamma_direct/audit.json",
+        "key": "waypoint_arrivals",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/otranto_gate__gamma_direct/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "margin_received_m": {
+        "value": null,
+        "reason": "No AIS contacts; no measured traffic clearance"
+      },
+      "decision_count": {
+        "file": "records/otranto_gate__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/otranto_gate__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/otranto_gate__gamma_direct/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  }
+]

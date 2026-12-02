@@ -1,0 +1,36 @@
+{
+  "route_name": "opencpn_001_003_test",
+  "route": [
+    {
+      "latitude": 40.593333333,
+      "longitude": 18.193333333,
+      "name": "001"
+    },
+    {
+      "latitude": 40.6,
+      "longitude": 18.188333333,
+      "name": "002"
+    },
+    {
+      "latitude": 40.595,
+      "longitude": 18.186666667,
+      "name": "003"
+    }
+  ],
+  "return_to_start": false,
+  "expected_waypoints": [
+    [
+      "outbound",
+      "002"
+    ],
+    [
+      "outbound",
+      "003"
+    ]
+  ],
+  "source_replay_sha256": "d375d200083ad4e21da0b6b7ed48ea22934410d5d974e9af5392349179d1fa5f",
+  "source_fields": [
+    "route_name",
+    "route"
+  ]
+}

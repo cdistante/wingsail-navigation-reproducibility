@@ -1,0 +1,305 @@
+{
+  "case": "6dof",
+  "plant_model": "fossen_6dof",
+  "parameters": {
+    "mass": 52.2,
+    "yaw_inertia": 50.0,
+    "added_mass_surge": 15.0,
+    "added_mass_sway": 50.0,
+    "added_yaw_inertia": 20.0,
+    "linear_surge_damping": 0.0,
+    "quadratic_surge_damping": 9.0,
+    "surge_resistance_table": [
+      [
+        0.5,
+        1.4562363498491395
+      ],
+      [
+        1.0,
+        5.995346175248446
+      ],
+      [
+        1.25,
+        11.137855222317189
+      ],
+      [
+        1.5,
+        21.29642912290661
+      ],
+      [
+        1.75,
+        40.26879198786445
+      ],
+      [
+        2.0,
+        70.40682392146124
+      ]
+    ],
+    "linear_sway_damping": 80.0,
+    "quadratic_sway_damping": 180.0,
+    "linear_yaw_damping": 20.0,
+    "quadratic_yaw_damping": 60.0,
+    "wave_damping_per_metre": 0.35,
+    "air_density": 1.225,
+    "wing_sail_area": 1.203,
+    "flap_effectiveness": 0.25,
+    "lift_slope_per_radian": 3.494557591666905,
+    "max_lift_coefficient": 1.0,
+    "profile_drag_coefficient": 0.03,
+    "induced_drag_factor": 0.12700431277058982,
+    "wing_sail_longitudinal_position": 0.5,
+    "water_density": 1025.0,
+    "rudder_area": 0.08442925917762516,
+    "rudder_lift_slope": 2.84505091180687,
+    "rudder_max_lift_coefficient": 1.1,
+    "rudder_profile_drag_coefficient": 0.08,
+    "rudder_induced_drag_factor": 0.12,
+    "rudder_longitudinal_position": -1.0211504825635123,
+    "max_integration_step": 0.05,
+    "rudder_min": -30.0,
+    "rudder_max": 30.0,
+    "flap_min": -15.0,
+    "flap_max": 15.0,
+    "flap_rate": 100.0,
+    "centre_of_effort_height": 1.357,
+    "righting_moment_per_degree": 2.3,
+    "max_heel": 30.0,
+    "waterplane_area": 0.7924175758171401,
+    "transverse_waterplane_inertia": 0.010301220363555005,
+    "longitudinal_waterplane_inertia": 0.2905866314786082,
+    "displacement_volume": 0.050926829268292687,
+    "transverse_metacentric_height": 0.2574300789287489,
+    "cg_depth": 0.1720410508160523,
+    "cb_depth": 0.1168858928191785,
+    "roll_inertia": 13.971127918700635,
+    "pitch_inertia": 33.35338344795833,
+    "added_mass_heave": 52.2,
+    "added_roll_inertia": 5.588451167480255,
+    "added_pitch_inertia": 13.341353379183332,
+    "heave_damping_ratio": 0.4,
+    "roll_damping_ratio": 0.23,
+    "pitch_damping_ratio": 0.32,
+    "rudder_centre_depth": 0.33270229906917836,
+    "wave_excitation": true
+  },
+  "plant_source_sha256": "fd5d93803b4b347cb55ecd8c44fe81ecb6c5595096c787f5d01699784a4b5f3e",
+  "audit_wrapper_sha256": "d9d465368cf5bfda6b8b3c65f2466b115e0efaac3af0cf365e85887205de4114",
+  "reference_audit_sha256": "2b4c281813ac4ed3f0852a92844cbf8b9cef4b10b26397d497f827775ee07d77",
+  "mission_status": "completed",
+  "captures": [
+    {
+      "phase": "outbound",
+      "waypoint": "002",
+      "step": 515,
+      "distance_metres": 48.517323777257126
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "003",
+      "step": 654,
+      "distance_metres": 49.940233728715846
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "004",
+      "step": 741,
+      "distance_metres": 45.56113852287556
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "005",
+      "step": 1484,
+      "distance_metres": 48.6420715189305
+    },
+    {
+      "phase": "return",
+      "waypoint": "004",
+      "step": 1612,
+      "distance_metres": 48.836222891333
+    },
+    {
+      "phase": "return",
+      "waypoint": "003",
+      "step": 1918,
+      "distance_metres": 49.81939030923071
+    },
+    {
+      "phase": "return",
+      "waypoint": "002",
+      "step": 2573,
+      "distance_metres": 48.6124981980857
+    },
+    {
+      "phase": "return",
+      "waypoint": "001",
+      "step": 2642,
+      "distance_metres": 48.14466819494016
+    }
+  ],
+  "gate_wait_seconds": 290.0,
+  "sailing_seconds": 13210.0,
+  "minimum_truth_full_plus_reserve_m": 87.59987083237948,
+  "minimum_report_full_plus_reserve_m": 109.09010018455903,
+  "negative_action_counts": {
+    "true_hull": 0,
+    "true_nominal_25m": 0,
+    "truth_full_uncertainty": 0,
+    "projected_full_uncertainty": 0,
+    "truth_with_reserve": 0,
+    "projected_with_reserve": 0
+  },
+  "end_to_end_maximum_s": 1.199881540997012,
+  "decisions_at_or_above_5s": 0,
+  "underway_65s_dropouts_verified": true,
+  "gfs_archive_manifest_sha256": "43a5589130a3e4df3a4b073d970f8eeef4a3eafde12107d2293988066da6b377",
+  "gfs_wind_files_sha256": {
+    "gfs_med_20261119_00_f00.nc": "70a60b36954bac8803f6298736810b18751115ce9f9e01547ea923f7d2010944",
+    "gfs_med_20261119_00_f03.nc": "e373b8139ea1cf534340019d8d43abb9b7c893179eeeb5c13b42b675ca6eddfd",
+    "gfs_med_20261119_06_f00.nc": "c0af09af2cf6f95c02036e14ed7e8afd1ddb5971a67c1e7a08de9494e37df0c1",
+    "gfs_med_20261119_06_f03.nc": "e37ec11816e74bc845f5edc430a745d742a77459db798d593f54244f5baf69c7",
+    "gfs_med_20261119_12_f00.nc": "a374530cf11bcae5ba4868154495315ecc4bb37f3ceccf3277e009baf38ef295",
+    "gfs_med_20261119_12_f03.nc": "e46ab69d3c7840aa944ebcdb4a19b4b1e2ad117b3fc1af8f09298e03f80a9761",
+    "gfs_med_20261119_18_f00.nc": "d7cd0319b8c7680f6f31ffeb70d37dac66707d167c89a98e94b135b48f597a19",
+    "gfs_med_20261119_18_f03.nc": "4c6cee40e649a060b42df2c8aec07e7ddfdeb3289ed1a7c22593f46b14bf3bdb",
+    "gfs_med_20261120_00_f00.nc": "c95e16c3812b93d6f8aca95d8aaf8ac4f39b1ab76e127911e0db803944e19e11",
+    "gfs_med_20261120_00_f03.nc": "cc982f259099005684fc2b9f1339302fbcb4e484d42cbec635da0a3ccef5d28a",
+    "gfs_med_20261120_06_f00.nc": "6c012cf267472bca991583063008f399d60b9a1b87cd0c1b0c7d142ff6b808aa",
+    "gfs_med_20261120_06_f03.nc": "5deb9eb92284a3204be9761a53ba18d1174debbc94317a52762eed07b523f098",
+    "gfs_med_20261120_12_f00.nc": "ffe30144e6f3251c61fd41308eff1bbb5ff559311b8f9c653334eed206e1d559",
+    "gfs_med_20261120_12_f03.nc": "f2ca79d1bbf18d1c5c7d4372139778d4ca1ac0b03ae0bc4c9197b3fbc8622fa2",
+    "gfs_med_20261120_18_f00.nc": "898c7e9b4970717160e91ae451d5a79f42c7476e52b89a2bf75d8675ed8d8874",
+    "gfs_med_20261120_18_f03.nc": "88c3d8ea7a69b8b08f134342f6e4919394d6efedbb71cefd54473045dcc0e161",
+    "gfs_med_20261121_00_f00.nc": "7012a682c72cfb1391d52356822b3d70e3eee9b8e9ba3670933de00957f254c7",
+    "gfs_med_20261121_00_f03.nc": "afa73c549a907d1d2d4dc7a15a9b07806429b25edd2f96b240ec6d292918f79f",
+    "gfs_med_20261121_06_f00.nc": "a4b77d5ba558faf8a3a067fe28c491bc0ff7dd0adb6755e9022552b1f01b3121",
+    "gfs_med_20261121_06_f03.nc": "9aa1d0253365ba62c5fa5390f764ac6d6a1a45dcecf645638589ce6be008eafd",
+    "gfs_med_20261121_12_f00.nc": "079f3109cc1f1003542e38752dd946304b5006682c5b0279a9fc4696dad74a18",
+    "gfs_med_20261121_12_f03.nc": "4655dd81e01d49ed9d1e487dca22e4986ad281660e667728d1d631f2f4885643",
+    "gfs_med_20261121_18_f00.nc": "f90fadd80cc59693133afe226cf8b65fd12a9c9d3353c793e0a8470d47d48c1f",
+    "gfs_med_20261121_18_f03.nc": "a7318a4cb57a69870eb18cd2a0cc1664c572a087440ca3cf89b2ae1e54d1eed9",
+    "gfs_med_20261122_00_f00.nc": "5d7bc01b9a2291b13b394a3ece570a32d2272cbc0c3065b2db398bf7ce472a4c",
+    "gfs_med_20261122_00_f03.nc": "40d3f1522d018022cbb54aa7508204e721644a428c33193802ff6708a1e551e1",
+    "gfs_med_20261122_06_f00.nc": "b417928f151b7aa163828760543584bc4c850ada000567c290bd3c5ba40c6ec9",
+    "gfs_med_20261122_06_f03.nc": "e7d0f202413c91bf132f803e08bf948267b56b5b47b23a73a36615fbc1e435b2",
+    "gfs_med_20261122_12_f00.nc": "835f394a4830d06b9d021b97051d5f16325ce48ed2f3f5c80161465ab710cd41",
+    "gfs_med_20261122_12_f03.nc": "e278e2f3a9779b5e8585808bbbc2dcc23b6f02090706c426128153fdca904c2d",
+    "gfs_med_20261122_18_f00.nc": "7de3021fa92ff9fc826c4ae7d262b700eeee51880a41d623ff0f713173457ef1",
+    "gfs_med_20261122_18_f03.nc": "65f2342981a5287c6e52f2cd2cb9a6993adf6d7243335a78a55d17885709a601",
+    "gfs_med_20261123_00_f00.nc": "c691a8e10a16980f768a4585ba1ba7ad6f218a20645dd85b681d427142fc1865",
+    "gfs_med_20261123_00_f03.nc": "81d5f8c63409488315c914c5a13c2400a6281030ed3b7f647a6ce4b4a4f44d63",
+    "gfs_med_20261123_06_f00.nc": "672526af2471db4617c6d395bf40f7640ff2766d0d5498a58cbcbc2fdf0a0e77",
+    "gfs_med_20261123_06_f03.nc": "1303ae005b33ea44abf600fab7be647193e426b2b8dbd921c91d73466ba573ac",
+    "gfs_med_20261123_12_f00.nc": "fdf754baacc708f2e109e9158389eaf680fe32145475cd9f28a86549505d478c",
+    "gfs_med_20261123_12_f03.nc": "62abf3c589be1bd55c1e6622868e03ef6b5f9d6c42b73989efa77e582079e38c",
+    "gfs_med_20261123_18_f00.nc": "b0ce20f0adc5728f29be03babc92ac985861c094427bbbfb02a01fa9adc64749",
+    "gfs_med_20261123_18_f03.nc": "e7c7bbf31827f0b35bdf936e4b1a5e6526c129a734eb76d972f9ad1d6a4b6aaa",
+    "gfs_med_20261124_00_f00.nc": "9ee20dd9f7d259af491179d3368b4d1a64cf2eee6443efffcaf487de60a62493",
+    "gfs_med_20261124_00_f03.nc": "3e756ddd48b37d9f6505563cce67c74506ee2b0d632ac3c1cfb952c0a9332398",
+    "gfs_med_20261124_06_f00.nc": "a806fe16e479dcfb9b6941acfe51dc67df4387c291d16b38387efda1c6572802",
+    "gfs_med_20261124_06_f03.nc": "82fcaf10d82c45488a5f55b0015804be7b75b80d3c61a6540a927afca4b64b48",
+    "gfs_med_20261124_12_f00.nc": "76a695001e3712b1c5c0d79bd57373ca0390ae0c58d5160823f272343cae2b2b",
+    "gfs_med_20261124_12_f03.nc": "b6a16ce8f2751696c6f1790213afd515c9a3866275bab3b73a433493a835f989",
+    "gfs_med_20261124_18_f00.nc": "6d01d7dcaf64f92c33148fe3f1ba04e58009427504756c678c6c365944fa91b8",
+    "gfs_med_20261124_18_f03.nc": "2164d6d6baaac731eaa6a6929a36f3b645eed87fb4d74ca857147683b6d5ffd8",
+    "gfs_med_20261125_00_f00.nc": "ad14007726de22318ceb8c7c0c29a44211a0f1889cdbc8c32200149e1e82b591",
+    "gfs_med_20261125_00_f03.nc": "84fa14537b81eec8a5702e503f39909dd2ff6cfc03722ec581769a23ecea0b67",
+    "gfs_med_20261125_06_f00.nc": "dc78aab504727be72d6b57d778ee1233e71c195c4d43f2b682cf73403ef7d1d0",
+    "gfs_med_20261125_06_f03.nc": "ccb1dde87855bab333fd9bdc9405aec38ed67f8298f661afd6e5d491fe9811d7",
+    "gfs_med_20261125_12_f00.nc": "093ccaa55ad42a52e57b028f08edc3c390b8c3e021beaac809cf167fe8ac293d",
+    "gfs_med_20261125_12_f03.nc": "f7c2d4001ab462173c32658a8cead9581d1c4d0a4f92c304615b31065c5ad3b6",
+    "gfs_med_20261125_18_f00.nc": "521ffbf2d6ba4b8fd13ed92105068b2e0980235867284264944e858c956a67e7",
+    "gfs_med_20261125_18_f03.nc": "0c0ccfc5aa9ba0550bd2a606cc2f7d708cf09716a104cdd421d4059a287cf1a8"
+  },
+  "marine_input_sha256": {
+    "current": "5b5808fa95d6508ea3d79618c28d7dc4b039bcc5a2f2c55854c48b410bce7a00",
+    "wave": "dbc8b71b0e64e184637c92a2ae7cd24e92c2544915e2a8b47e0583f1b781f4ad"
+  },
+  "marine_nearest_wet_fallbacks": {
+    "current": 0,
+    "wave": 0
+  },
+  "clearance_scope": "Horizontal truth/received AIS swept margins at six-DOF plant integration knots, including the 3 m reserve.",
+  "full_state_control_boundaries_verified": 2642,
+  "maximum_additional_state_endpoint_errors": {
+    "heave_m": {
+      "error": 0.0,
+      "unit": "m"
+    },
+    "heel": {
+      "error": 0.0,
+      "unit": "deg"
+    },
+    "pitch": {
+      "error": 0.0,
+      "unit": "deg"
+    },
+    "surge_speed": {
+      "error": 0.0,
+      "unit": "m/s"
+    },
+    "sway_speed": {
+      "error": 0.0,
+      "unit": "m/s"
+    },
+    "heave_speed": {
+      "error": 0.0,
+      "unit": "m/s"
+    },
+    "roll_rate": {
+      "error": 0.0,
+      "unit": "rad/s"
+    },
+    "pitch_rate": {
+      "error": 0.0,
+      "unit": "rad/s"
+    },
+    "yaw_rate": {
+      "error": 0.0,
+      "unit": "rad/s"
+    },
+    "wave_phase_rad": {
+      "error": 0.0,
+      "unit": "rad"
+    },
+    "speed": {
+      "error": 0.0,
+      "unit": "m/s"
+    },
+    "flap": {
+      "error": 0.0,
+      "unit": "deg"
+    },
+    "rudder": {
+      "error": 0.0,
+      "unit": "deg"
+    }
+  },
+  "sampled_control_boundary_motion_peaks": {
+    "heave_m": {
+      "absolute_peak": 0.6451705409198765,
+      "unit": "m"
+    },
+    "heel": {
+      "absolute_peak": 11.192001894884994,
+      "unit": "deg"
+    },
+    "pitch": {
+      "absolute_peak": 3.5173767919513272,
+      "unit": "deg"
+    },
+    "heave_speed": {
+      "absolute_peak": 0.6475196284811463,
+      "unit": "m/s"
+    },
+    "roll_rate": {
+      "absolute_peak": 0.10360632433629066,
+      "unit": "rad/s"
+    },
+    "pitch_rate": {
+      "absolute_peak": 0.11187543522595159,
+      "unit": "rad/s"
+    }
+  },
+  "colreg_planar_velocity_checks_at_6dof_boundaries": 2641,
+  "maximum_6dof_vs_planar_ground_velocity_difference_mps": 0.10891347311293956
+}

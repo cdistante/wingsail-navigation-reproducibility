@@ -1,0 +1,88 @@
+{
+  "departure_utc": "2026-11-24T00:04:50Z",
+  "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+  "requested_utc": "2026-11-24T00:00:00Z",
+  "fixed_protected_wait_s": 290.0,
+  "launch_scope": "Fixed controlled actual launch; original4 traffic replaced for staged-triplet isolation. No empty-roster departure-gate claim.",
+  "plant_model": "fossen_6dof",
+  "prediction_model": "fossen_3dof",
+  "screening_model": "fossen_6dof",
+  "geometry_module_sha256": "eddd3f41192acb62a300425d07fc3d063f5a8c637abedae1505decb60890fccb",
+  "radius_m": 50.0,
+  "dt_s": 5.0,
+  "cap_s": 14400,
+  "marine_inputs": {
+    "current": {
+      "path": "data/results/november_full_forcing_replay_20261126/inputs/current/current.nc",
+      "sha256": "5b5808fa95d6508ea3d79618c28d7dc4b039bcc5a2f2c55854c48b410bce7a00"
+    },
+    "wave": {
+      "path": "data/results/november_full_forcing_replay_20261126/inputs/waves/med-arco/wave.nc",
+      "sha256": "dbc8b71b0e64e184637c92a2ae7cd24e92c2544915e2a8b47e0583f1b781f4ad"
+    }
+  },
+  "lookout_model": {
+    "range_m": 450.0,
+    "scan_interval_s": 5.0,
+    "latency_s": 25.0,
+    "position_error_max_m": 12.0,
+    "velocity_error_max_mps": 0.15,
+    "uncertainty_age_budget_s": 65.0,
+    "sensor_reserve_m": 22.5,
+    "max_track_age_s": 50.0,
+    "seed": 251126,
+    "missed_scan_windows_s_after_birth": [
+      [
+        0.0,
+        15.0
+      ],
+      [
+        45.0,
+        65.0
+      ],
+      [
+        90.0,
+        110.0
+      ]
+    ],
+    "noise_index": "SeedSequence([seed, absolute_sailing_scan_index, mmsi]); uniform bounded disks",
+    "retention_scope": "Maximum age since source scan; remove at first real AIS delivery.",
+    "source": "Degraded synthetic sensor; causal25s delivery, seeded bounded errors and local missing scans, no future truth."
+  },
+  "first_ais_emission_after_birth_s": 30.0,
+  "comparison_scope": "Same dynamic geometry rule and controller; only modeled lookout changes. Later physical trajectories are regenerated causally at actual handoffs, so later rosters can differ after control divergence.",
+  "report_protocol": {
+    "interval_seconds": 5.0,
+    "delay_seconds": 20.0,
+    "drop_windows": [
+      [
+        85,
+        125
+      ],
+      [
+        145,
+        185
+      ],
+      [
+        645,
+        685
+      ],
+      [
+        705,
+        745
+      ]
+    ],
+    "epoch_utc": "2026-11-24T00:00:40Z",
+    "report_retirement": "None; all born ships report throughmission."
+  },
+  "encounter_exit_scope": "Runtime event only after plannedCPA+30s,all>=300m,receding3decisions; true tracks and AIS remain. Audit must verify no later return.",
+  "timing_scope": "Raw native timer retained; geometry_birth_wall_s plus native is harness_complete_decision_seconds.",
+  "model_sources_sha256": {
+    "fossen_6dof.py": "fd5d93803b4b347cb55ecd8c44fe81ecb6c5595096c787f5d01699784a4b5f3e",
+    "acados_nmpc.py": "640a2c64357952a6208eb809253d16835dce146a01d4d1c401369ccc922b0553",
+    "acados_fossen_6dof.py": "f60f9661614b34cfdf61302f186ccd7c59491da731b684350648348bbbfe6e88",
+    "run_legacy_fossen.py": "10f76043ee281edd246880669d0980ddb7c2e257cce4ff4fe38a60240009df02",
+    "fossen_6dof_integration.py": "3cad320f160b9842e6d7372b496fa3b3712993ab18195a7376e27882b66d6275"
+  },
+  "source_manifest_sha256": "5dfa0a1a70bade56b6c4b865538fa439f69e61f799deff46dd0889efa9d419b2"
+}

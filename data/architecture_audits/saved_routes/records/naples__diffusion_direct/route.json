@@ -1,0 +1,54 @@
+{
+  "route_name": "naples_8_8nm",
+  "route": [
+    {
+      "latitude": 40.666666667,
+      "longitude": 14.088333333,
+      "name": "001"
+    },
+    {
+      "latitude": 40.695,
+      "longitude": 14.071666667,
+      "name": "002"
+    },
+    {
+      "latitude": 40.725,
+      "longitude": 14.116666667,
+      "name": "003"
+    },
+    {
+      "latitude": 40.701666667,
+      "longitude": 14.15,
+      "name": "004"
+    },
+    {
+      "latitude": 40.666666667,
+      "longitude": 14.141666667,
+      "name": "005"
+    }
+  ],
+  "return_to_start": false,
+  "expected_waypoints": [
+    [
+      "outbound",
+      "002"
+    ],
+    [
+      "outbound",
+      "003"
+    ],
+    [
+      "outbound",
+      "004"
+    ],
+    [
+      "outbound",
+      "005"
+    ]
+  ],
+  "source_replay_sha256": "01ca15270f515919cb743b7dc57c62d3cd8c9ca8e1e7cf52e751329363233e16",
+  "source_fields": [
+    "route_name",
+    "route"
+  ]
+}

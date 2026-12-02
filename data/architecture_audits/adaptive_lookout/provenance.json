@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "scope": "Source hashes describe the original simulation audit archive. Publication hashes bind the released evidence files.",
+  "records": [
+    {
+      "publication_record": "nominal_planar/decision_timing.csv",
+      "source_archive_record": "data/results/otranto_simultaneous_lookout_20261201/runs/gamma-classical/audit/decision_timing.csv",
+      "source_sha256": "13aa7e84750b05d3352ab98a0bccf69bc2f2e26272522ab2424b761a5f91085d",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "nominal_planar/encounters.csv",
+      "source_archive_record": "data/results/otranto_simultaneous_lookout_20261201/runs/gamma-classical/audit/encounters.csv",
+      "source_sha256": "a0905008ad6342ee56de0569b9c28ee0f448d07b11dd396c53fa44c553a03649",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "nominal_planar/encounters.json",
+      "source_archive_record": "data/results/otranto_simultaneous_lookout_20261201/runs/gamma-classical/audit/encounters.json",
+      "source_sha256": "d17cfd21bced8bc042777c170dda5301cc7a0ead8e05dc9ca7e739bc34216a1c",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "nominal_planar/intervals.csv",
+      "source_archive_record": "data/results/otranto_simultaneous_lookout_20261201/runs/gamma-classical/audit/intervals.csv",
+      "source_sha256": "d64a43b095aa539fd19e44b041a8b8df7174c812858c62227574fa18dd53a182",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "nominal_planar/registered_ships.json",
+      "source_archive_record": "data/results/otranto_simultaneous_lookout_20261201/runs/gamma-classical/audit/registered_ships.json",
+      "source_sha256": "4e916d0b71fb4eca06ab2b04bf30a9fb048ed4ec54742711afbd8371e0e1cf51",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "nominal_planar/ship_pair_separation.json",
+      "source_archive_record": "data/results/otranto_simultaneous_lookout_20261201/runs/gamma-classical/audit/ship_pair_separation.json",
+      "source_sha256": "bcbd1754e6b1905d737bc503f2c4bc49d601d05241162a12786b97ad149c3e94",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "nominal_planar/summary.json",
+      "source_archive_record": "data/results/otranto_simultaneous_lookout_20261201/runs/gamma-classical/audit/summary.json",
+      "source_sha256": "79b127a0de8e356568b4fa0f5b7b4479e435e9c5d93305010c6ff9588b006b74",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "nominal_planar/waypoints.csv",
+      "source_archive_record": "data/results/otranto_simultaneous_lookout_20261201/runs/gamma-classical/audit/waypoints.csv",
+      "source_sha256": "c8ed51f40deb4852c1db78bd716f619d9540cb417cbad69c3bfe304b0e75d5ee",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "nominal_planar/experiment.json",
+      "source_archive_record": "data/results/otranto_simultaneous_lookout_20261201/runs/gamma-classical/experiment.json",
+      "source_sha256": "67ae9e180e770263fe840c227531364eec5504cac15330cac2b2356e288da81e",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "run_configuration"
+    },
+    {
+      "publication_record": "nominal_planar/execution.json",
+      "source_archive_record": "data/results/otranto_simultaneous_lookout_20261201/runs/gamma-classical/execution.json",
+      "source_sha256": "25c6afe4ca6a835366d8342fdcfb382816999e1180745d6b61e5b3b116711349",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "execution_receipt"
+    },
+    {
+      "publication_record": "degraded_planar/decision_timing.csv",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/audit/decision_timing.csv",
+      "source_sha256": "5729d120894d70850121c2ada20d246913a8360f5e557de835fd310f97278156",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "degraded_planar/encounters.csv",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/audit/encounters.csv",
+      "source_sha256": "88ccfab507e0487a61a1dcc7832b5034a4612811ec01c7a67e7c933112241388",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "degraded_planar/encounters.json",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/audit/encounters.json",
+      "source_sha256": "e2134b8b1a2e1bc4679f8229510d4be03fc6e5a3d829868e8a9f0b37e616d95e",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "degraded_planar/intervals.csv",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/audit/intervals.csv",
+      "source_sha256": "2e2559a22098984ce1ef3fafe5ddcdf1a0c4c9d58378cfae56872ab73871aa33",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "degraded_planar/lookout_applied_verified.csv",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/audit/lookout_applied_verified.csv",
+      "source_sha256": "9494155f9afd935cbab83b00ccb9a50668e4d5a0b70e5030131ddd094fdda1e7",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "degraded_planar/lookout_scans_verified.csv",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/audit/lookout_scans_verified.csv",
+      "source_sha256": "670d4ebfdcb2a821a724a195ca728df1fec13260ecd84936a02d6cecf4335fa4",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "degraded_planar/registered_ships.json",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/audit/registered_ships.json",
+      "source_sha256": "8826ace8cd8b0c206f58136258b88e819f2b5cbddf8131824758f48ab4d6c78a",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "degraded_planar/ship_pair_separation.json",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/audit/ship_pair_separation.json",
+      "source_sha256": "2a6a121068dcae2d16a77638c44554047af973c0b5098f3d394c1ce861536b25",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "degraded_planar/summary.json",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/audit/summary.json",
+      "source_sha256": "c0d6a693bb5ba0357da38400d235ee81f5287ca2a2d6c26d4e20a8f4aab391f6",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "degraded_planar/waypoints.csv",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/audit/waypoints.csv",
+      "source_sha256": "1c4d1004b72005ac3c9e314d4f810ad750b93e6db47341bba702648eb3ee5061",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "degraded_planar/experiment.json",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/experiment.json",
+      "source_sha256": "201d610bf9f0cea0db3e6ba9e130990d5f74ce7f2edf6c1fe7bd3791c73f6b5a",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "run_configuration"
+    },
+    {
+      "publication_record": "degraded_planar/execution.json",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/runs/gamma-classical/execution.json",
+      "source_sha256": "764ef75c90962efdf7470ac7def2eedd714f860a2011be595a87569a165904bc",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "execution_receipt"
+    },
+    {
+      "publication_record": "precaution_planar/decision_timing.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/decision_timing.csv",
+      "source_sha256": "74249a90dada42247c9a2ac81177b9585ead279a3a8a65db64d0e08d47cf430e",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/encounters.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/encounters.csv",
+      "source_sha256": "bed6dbeddf661e142ff675917fa5a9020983cefa347e29c1e6e662900bdb92af",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/encounters.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/encounters.json",
+      "source_sha256": "83f95c197e9fc8a88230e61de0eaf17c1e289f1d9ebf64a6b0551b498fa38eda",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/intervals.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/intervals.csv",
+      "source_sha256": "69ed76025a5359d6bc6c3f2de518ae7f5c3f98cc7eab76d27c8a4e8f0667a8d3",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/lookout_applied_verified.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/lookout_applied_verified.csv",
+      "source_sha256": "022d53e4bf04f2372ec51d475787319b3c3ce8f26e3b7168aab28630aeb5d146",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/lookout_scans_verified.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/lookout_scans_verified.csv",
+      "source_sha256": "0e5697be9edd715add4a410d94f0a7ec7eaa5b17ec6a085f5d37ecde1e2f43d2",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/precaution_actions.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/precaution_actions.csv",
+      "source_sha256": "a3895cff2150714465036bf7918bdfbd5c3b49b24b09e725824dd27ad1e088a8",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/registered_ships.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/registered_ships.json",
+      "source_sha256": "5ca9cb88aa84ddae9ad3e5ea603d3ede5a866819a6080b24406a9539b549585d",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/return_preview_actions.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/return_preview_actions.csv",
+      "source_sha256": "5cef33fe9a61a59fa04c37423ee9c2e5517a5aec0b2a92cd5272cf24759c6d7c",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/ship_pair_separation.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/ship_pair_separation.json",
+      "source_sha256": "f63a825a6d11386a24f84312aa620aa58577fcd68797f7ca57f8c2cf1fa7d927",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/summary.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/summary.json",
+      "source_sha256": "dd18cd3c18a287ae579525725e115207ef3ea232813d13b67853cfda2b3e6024",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/waypoints.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/audit/waypoints.csv",
+      "source_sha256": "725edda0f0b9d9e1502de616d14cc4c998de76224785612c5037a5fc555ace91",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_planar/experiment.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/experiment.json",
+      "source_sha256": "31b403e386a89bcb6cf023900dc191c9e88ba6dad88008be23f395d6ac6988af",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "run_configuration"
+    },
+    {
+      "publication_record": "precaution_planar/execution.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview/execution.json",
+      "source_sha256": "d5743d307a5f4c4b6de6353c3ce7b3f6b68e5591c6cc67c982062230448d656e",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "execution_receipt"
+    },
+    {
+      "publication_record": "precaution_coupled/decision_timing.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/audit/decision_timing.csv",
+      "source_sha256": "57a12d5fa50813b0602a37f0a9e375e589127aae6947196dda671ed20a3e2b95",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_coupled/encounters.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/audit/encounters.csv",
+      "source_sha256": "b714dc442bfe056b76071423c53eb14ad53988f771522265f39ba8c7561d79b6",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_coupled/encounters.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/audit/encounters.json",
+      "source_sha256": "39e3dbe0674765cf3b311c3154f0c346f51bb2022290cb6c38869a21c7e4637f",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_coupled/intervals.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/audit/intervals.csv",
+      "source_sha256": "9844f92882ea004c56db1738533c7658a93d0ce81bb8e731dc6e85f2a1650ce7",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_coupled/lookout_applied_verified.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/audit/lookout_applied_verified.csv",
+      "source_sha256": "b8056be76a65554e45d4004339f5f2db098e81a4431fd575aea6041bea4544aa",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_coupled/lookout_scans_verified.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/audit/lookout_scans_verified.csv",
+      "source_sha256": "7575ecf90424d3ba3fcefa5e9c9f842916fc8f6a9e1d3365c85dbc528dba19c3",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_coupled/registered_ships.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/audit/registered_ships.json",
+      "source_sha256": "a0ca0a674d3301661b021e3c7bb03a916c5668455f9f360ea5765e3c4d50ce21",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_coupled/ship_pair_separation.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/audit/ship_pair_separation.json",
+      "source_sha256": "4aada05b616bf83cd98c004e80a1c5f78723d69271968a73286f045cbe0e7799",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_coupled/summary.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/audit/summary.json",
+      "source_sha256": "88e6e05befd48bc11651f5a3993712df8c010aeaf86abd8333233f0a42b04fea",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_coupled/waypoints.csv",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/audit/waypoints.csv",
+      "source_sha256": "b3d09c83b36e2c71f43eafdf8fc7bf76b2f9664d049d47b16133df01995f43e3",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "audit"
+    },
+    {
+      "publication_record": "precaution_coupled/experiment.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/experiment.json",
+      "source_sha256": "aed8b7046536e30d89f3766b2a34c2f08e64cd04a7e9db6b9039b2cacab019bc",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "run_configuration"
+    },
+    {
+      "publication_record": "precaution_coupled/execution.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/runs/cap3_return_preview_acados_6dof/execution.json",
+      "source_sha256": "a6ef4bb6d63ef7ff2b34c708decf1b720f2ddc1623703ec9c0e2e18c322e30af",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "execution_receipt"
+    },
+    {
+      "publication_record": "lookout_comparison.json",
+      "source_archive_record": "data/results/otranto_simultaneous_degraded_lookout_20261201/comparison.json",
+      "source_sha256": "7c631604cb65a4f3908a2aa2358538fa3d4d9c71a3519b2f41c00e46e16c0daf",
+      "publication_transform": "JSON path normalization and removal of out-of-scope references",
+      "record_kind": "paired_comparison"
+    },
+    {
+      "publication_record": "precaution_comparison.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/comparisons/cap3_return_preview/comparison.json",
+      "source_sha256": "5d509b422b07153a2399f6b8ae4d90d0d4545b002cf02a61a28c744bfea28412",
+      "publication_transform": "JSON path normalization and removal of out-of-scope references",
+      "record_kind": "paired_comparison"
+    },
+    {
+      "publication_record": "adaptive_predictor_comparison.json",
+      "source_archive_record": "data/results/otranto_degraded_lookout_clearance_20261201/comparisons/acados_3dof_vs_6dof/comparison.json",
+      "source_sha256": "9903b43f45a8e93b6ae3f65e07c81e6faa53a5f66848e08c358368731d272ae2",
+      "publication_transform": "JSON path normalization and removal of out-of-scope references",
+      "record_kind": "paired_comparison"
+    }
+  ]
+}

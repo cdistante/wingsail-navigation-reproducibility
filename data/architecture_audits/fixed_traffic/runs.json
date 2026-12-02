@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "week_full/early-physics",
+    "case": "crossing_early",
+    "method": "gamma",
+    "status": "completed",
+    "radius_m": 50.0,
+    "control_s": 5.0,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ],
+      [
+        "return",
+        "004"
+      ],
+      [
+        "return",
+        "003"
+      ],
+      [
+        "return",
+        "002"
+      ],
+      [
+        "return",
+        "001"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 48.16076287854275,
+        "elapsed_s": 710.0,
+        "step": 142
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 48.805742437588876,
+        "elapsed_s": 1495.0,
+        "step": 299
+      },
+      {
+        "waypoint": "004",
+        "phase": "outbound",
+        "distance_m": 48.179895708292506,
+        "elapsed_s": 1965.0,
+        "step": 393
+      },
+      {
+        "waypoint": "005",
+        "phase": "outbound",
+        "distance_m": 47.76183127627763,
+        "elapsed_s": 3440.0,
+        "step": 688
+      },
+      {
+        "waypoint": "004",
+        "phase": "return",
+        "distance_m": 49.20562979761391,
+        "elapsed_s": 4265.0,
+        "step": 853
+      },
+      {
+        "waypoint": "003",
+        "phase": "return",
+        "distance_m": 48.17482911654577,
+        "elapsed_s": 5080.0,
+        "step": 1016
+      },
+      {
+        "waypoint": "002",
+        "phase": "return",
+        "distance_m": 46.0309540621686,
+        "elapsed_s": 6720.0,
+        "step": 1344
+      },
+      {
+        "waypoint": "001",
+        "phase": "return",
+        "distance_m": 47.36171446249096,
+        "elapsed_s": 7125.0,
+        "step": 1425
+      }
+    ],
+    "sailing_s": 7125.0,
+    "decision_count": 1425,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 2.082365958005539,
+    "margin_truth_m": 102.40405410499226,
+    "margin_received_m": 102.40408262407963,
+    "margin_reserve_m": 3.0,
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "traffic": "fixed absolute-clock synthetic fixtures",
+    "internal_six_dof_veto_recorded": false,
+    "safety_scope": "Six-DOF applied-action sweep; this historical cohort does not document the later internal six-DOF acados veto.",
+    "gate_wait_s": 290.0,
+    "launch_utc": "2026-11-24T00:04:50Z",
+    "underway_65s_dropouts_verified": true,
+    "negative_action_counts": {
+      "true_hull": 0,
+      "true_nominal_25m": 0,
+      "truth_full_uncertainty": 0,
+      "projected_full_uncertainty": 0,
+      "truth_with_reserve": 0,
+      "projected_with_reserve": 0
+    },
+    "source_records": [
+      "records/week_full/early-physics/summary.json",
+      "records/week_full/early-physics/timing.json",
+      "records/week_full/early-physics/gate.json",
+      "records/week_full/early-physics/clearance.json",
+      "records/week_full/early-physics/experiment.json",
+      "records/week_full/early-physics/route.json",
+      "records/week_full/early-physics/native_control_timing.csv",
+      "paired_parallel_deadline.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/week_full/early-physics/summary.json",
+        "key": "mission_status"
+      },
+      "sailing_s": {
+        "file": "records/week_full/early-physics/summary.json",
+        "key": "sailing_seconds"
+      },
+      "captures": {
+        "file": "records/week_full/early-physics/summary.json",
+        "key": "captures",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/week_full/early-physics/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "file": "records/week_full/early-physics/summary.json",
+        "key": "minimum_truth_full_plus_reserve_m"
+      },
+      "margin_received_m": {
+        "file": "records/week_full/early-physics/summary.json",
+        "key": "minimum_report_full_plus_reserve_m"
+      },
+      "decision_count": {
+        "file": "records/week_full/early-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/week_full/early-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/week_full/early-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "week_full/late-physics",
+    "case": "crossing_late",
+    "method": "gamma",
+    "status": "completed",
+    "radius_m": 50.0,
+    "control_s": 5.0,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ],
+      [
+        "return",
+        "004"
+      ],
+      [
+        "return",
+        "003"
+      ],
+      [
+        "return",
+        "002"
+      ],
+      [
+        "return",
+        "001"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.792905772627904,
+        "elapsed_s": 7020.0,
+        "step": 1404
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 49.03971144597429,
+        "elapsed_s": 8610.0,
+        "step": 1722
+      },
+      {
+        "waypoint": "004",
+        "phase": "outbound",
+        "distance_m": 49.178532532030474,
+        "elapsed_s": 10770.0,
+        "step": 2154
+      },
+      {
+        "waypoint": "005",
+        "phase": "outbound",
+        "distance_m": 49.7521588654908,
+        "elapsed_s": 13640.0,
+        "step": 2728
+      },
+      {
+        "waypoint": "004",
+        "phase": "return",
+        "distance_m": 49.0325309146199,
+        "elapsed_s": 15385.0,
+        "step": 3077
+      },
+      {
+        "waypoint": "003",
+        "phase": "return",
+        "distance_m": 49.98826782196504,
+        "elapsed_s": 20410.0,
+        "step": 4082
+      },
+      {
+        "waypoint": "002",
+        "phase": "return",
+        "distance_m": 48.9171244651269,
+        "elapsed_s": 24725.0,
+        "step": 4945
+      },
+      {
+        "waypoint": "001",
+        "phase": "return",
+        "distance_m": 49.75236739317167,
+        "elapsed_s": 37935.0,
+        "step": 7587
+      }
+    ],
+    "sailing_s": 37935.0,
+    "decision_count": 7587,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 1.878973416001827,
+    "margin_truth_m": 165.6151442240271,
+    "margin_received_m": 165.61528920640873,
+    "margin_reserve_m": 3.0,
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "traffic": "fixed absolute-clock synthetic fixtures",
+    "internal_six_dof_veto_recorded": false,
+    "safety_scope": "Six-DOF applied-action sweep; this historical cohort does not document the later internal six-DOF acados veto.",
+    "gate_wait_s": 290.0,
+    "launch_utc": "2026-11-24T18:04:50Z",
+    "underway_65s_dropouts_verified": true,
+    "negative_action_counts": {
+      "true_hull": 0,
+      "true_nominal_25m": 0,
+      "truth_full_uncertainty": 0,
+      "projected_full_uncertainty": 0,
+      "truth_with_reserve": 0,
+      "projected_with_reserve": 0
+    },
+    "source_records": [
+      "records/week_full/late-physics/summary.json",
+      "records/week_full/late-physics/timing.json",
+      "records/week_full/late-physics/gate.json",
+      "records/week_full/late-physics/clearance.json",
+      "records/week_full/late-physics/experiment.json",
+      "records/week_full/late-physics/route.json",
+      "records/week_full/late-physics/native_control_timing.csv",
+      "paired_parallel_deadline.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/week_full/late-physics/summary.json",
+        "key": "mission_status"
+      },
+      "sailing_s": {
+        "file": "records/week_full/late-physics/summary.json",
+        "key": "sailing_seconds"
+      },
+      "captures": {
+        "file": "records/week_full/late-physics/summary.json",
+        "key": "captures",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/week_full/late-physics/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "file": "records/week_full/late-physics/summary.json",
+        "key": "minimum_truth_full_plus_reserve_m"
+      },
+      "margin_received_m": {
+        "file": "records/week_full/late-physics/summary.json",
+        "key": "minimum_report_full_plus_reserve_m"
+      },
+      "decision_count": {
+        "file": "records/week_full/late-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/week_full/late-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/week_full/late-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "week_full/opposed-early-physics",
+    "case": "opposed_early",
+    "method": "gamma",
+    "status": "completed",
+    "radius_m": 50.0,
+    "control_s": 5.0,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ],
+      [
+        "return",
+        "004"
+      ],
+      [
+        "return",
+        "003"
+      ],
+      [
+        "return",
+        "002"
+      ],
+      [
+        "return",
+        "001"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 46.95407507254075,
+        "elapsed_s": 720.0,
+        "step": 144
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 47.72479942882463,
+        "elapsed_s": 1615.0,
+        "step": 323
+      },
+      {
+        "waypoint": "004",
+        "phase": "outbound",
+        "distance_m": 49.224094346304724,
+        "elapsed_s": 2065.0,
+        "step": 413
+      },
+      {
+        "waypoint": "005",
+        "phase": "outbound",
+        "distance_m": 48.462838996975876,
+        "elapsed_s": 3515.0,
+        "step": 703
+      },
+      {
+        "waypoint": "004",
+        "phase": "return",
+        "distance_m": 48.66559768030115,
+        "elapsed_s": 4335.0,
+        "step": 867
+      },
+      {
+        "waypoint": "003",
+        "phase": "return",
+        "distance_m": 48.81630633196599,
+        "elapsed_s": 5495.0,
+        "step": 1099
+      },
+      {
+        "waypoint": "002",
+        "phase": "return",
+        "distance_m": 48.672601072209375,
+        "elapsed_s": 7105.0,
+        "step": 1421
+      },
+      {
+        "waypoint": "001",
+        "phase": "return",
+        "distance_m": 48.86984577374301,
+        "elapsed_s": 7510.0,
+        "step": 1502
+      }
+    ],
+    "sailing_s": 7510.0,
+    "decision_count": 1502,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 2.1358137920033187,
+    "margin_truth_m": 86.73206741262887,
+    "margin_received_m": 86.73209344962432,
+    "margin_reserve_m": 3.0,
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "traffic": "fixed absolute-clock synthetic fixtures",
+    "internal_six_dof_veto_recorded": false,
+    "safety_scope": "Six-DOF applied-action sweep; this historical cohort does not document the later internal six-DOF acados veto.",
+    "gate_wait_s": 315.0,
+    "launch_utc": "2026-11-24T00:05:15Z",
+    "underway_65s_dropouts_verified": true,
+    "negative_action_counts": {
+      "true_hull": 0,
+      "true_nominal_25m": 0,
+      "truth_full_uncertainty": 0,
+      "projected_full_uncertainty": 0,
+      "truth_with_reserve": 0,
+      "projected_with_reserve": 0
+    },
+    "source_records": [
+      "records/week_full/opposed-early-physics/summary.json",
+      "records/week_full/opposed-early-physics/timing.json",
+      "records/week_full/opposed-early-physics/gate.json",
+      "records/week_full/opposed-early-physics/clearance.json",
+      "records/week_full/opposed-early-physics/experiment.json",
+      "records/week_full/opposed-early-physics/route.json",
+      "records/week_full/opposed-early-physics/native_control_timing.csv",
+      "paired_parallel_deadline.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/week_full/opposed-early-physics/summary.json",
+        "key": "mission_status"
+      },
+      "sailing_s": {
+        "file": "records/week_full/opposed-early-physics/summary.json",
+        "key": "sailing_seconds"
+      },
+      "captures": {
+        "file": "records/week_full/opposed-early-physics/summary.json",
+        "key": "captures",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/week_full/opposed-early-physics/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "file": "records/week_full/opposed-early-physics/summary.json",
+        "key": "minimum_truth_full_plus_reserve_m"
+      },
+      "margin_received_m": {
+        "file": "records/week_full/opposed-early-physics/summary.json",
+        "key": "minimum_report_full_plus_reserve_m"
+      },
+      "decision_count": {
+        "file": "records/week_full/opposed-early-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/week_full/opposed-early-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/week_full/opposed-early-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "week_full/opposed-late-physics",
+    "case": "opposed_late",
+    "method": "gamma",
+    "status": "completed",
+    "radius_m": 50.0,
+    "control_s": 5.0,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ],
+      [
+        "return",
+        "004"
+      ],
+      [
+        "return",
+        "003"
+      ],
+      [
+        "return",
+        "002"
+      ],
+      [
+        "return",
+        "001"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.870916931734136,
+        "elapsed_s": 6405.0,
+        "step": 1281
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 48.88859663778932,
+        "elapsed_s": 7790.0,
+        "step": 1558
+      },
+      {
+        "waypoint": "004",
+        "phase": "outbound",
+        "distance_m": 49.38544739134818,
+        "elapsed_s": 9730.0,
+        "step": 1946
+      },
+      {
+        "waypoint": "005",
+        "phase": "outbound",
+        "distance_m": 49.296671033147405,
+        "elapsed_s": 12870.0,
+        "step": 2574
+      },
+      {
+        "waypoint": "004",
+        "phase": "return",
+        "distance_m": 49.8157799695171,
+        "elapsed_s": 14525.0,
+        "step": 2905
+      },
+      {
+        "waypoint": "003",
+        "phase": "return",
+        "distance_m": 49.83438433013603,
+        "elapsed_s": 19410.0,
+        "step": 3882
+      },
+      {
+        "waypoint": "002",
+        "phase": "return",
+        "distance_m": 49.546144121858205,
+        "elapsed_s": 36580.0,
+        "step": 7316
+      },
+      {
+        "waypoint": "001",
+        "phase": "return",
+        "distance_m": 49.89549383381982,
+        "elapsed_s": 37595.0,
+        "step": 7519
+      }
+    ],
+    "sailing_s": 37595.0,
+    "decision_count": 7519,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 1.8042386250017444,
+    "margin_truth_m": 108.33407407610795,
+    "margin_received_m": 108.33417325402601,
+    "margin_reserve_m": 3.0,
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "traffic": "fixed absolute-clock synthetic fixtures",
+    "internal_six_dof_veto_recorded": false,
+    "safety_scope": "Six-DOF applied-action sweep; this historical cohort does not document the later internal six-DOF acados veto.",
+    "gate_wait_s": 315.0,
+    "launch_utc": "2026-11-24T18:05:15Z",
+    "underway_65s_dropouts_verified": true,
+    "negative_action_counts": {
+      "true_hull": 0,
+      "true_nominal_25m": 0,
+      "truth_full_uncertainty": 0,
+      "projected_full_uncertainty": 0,
+      "truth_with_reserve": 0,
+      "projected_with_reserve": 0
+    },
+    "source_records": [
+      "records/week_full/opposed-late-physics/summary.json",
+      "records/week_full/opposed-late-physics/timing.json",
+      "records/week_full/opposed-late-physics/gate.json",
+      "records/week_full/opposed-late-physics/clearance.json",
+      "records/week_full/opposed-late-physics/experiment.json",
+      "records/week_full/opposed-late-physics/route.json",
+      "records/week_full/opposed-late-physics/native_control_timing.csv",
+      "paired_parallel_deadline.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/week_full/opposed-late-physics/summary.json",
+        "key": "mission_status"
+      },
+      "sailing_s": {
+        "file": "records/week_full/opposed-late-physics/summary.json",
+        "key": "sailing_seconds"
+      },
+      "captures": {
+        "file": "records/week_full/opposed-late-physics/summary.json",
+        "key": "captures",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/week_full/opposed-late-physics/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "file": "records/week_full/opposed-late-physics/summary.json",
+        "key": "minimum_truth_full_plus_reserve_m"
+      },
+      "margin_received_m": {
+        "file": "records/week_full/opposed-late-physics/summary.json",
+        "key": "minimum_report_full_plus_reserve_m"
+      },
+      "decision_count": {
+        "file": "records/week_full/opposed-late-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/week_full/opposed-late-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/week_full/opposed-late-physics/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "week_full/early-diffusion-forecast",
+    "case": "crossing_early",
+    "method": "diffusion",
+    "status": "completed",
+    "radius_m": 50.0,
+    "control_s": 5.0,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ],
+      [
+        "return",
+        "004"
+      ],
+      [
+        "return",
+        "003"
+      ],
+      [
+        "return",
+        "002"
+      ],
+      [
+        "return",
+        "001"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 48.16076287854275,
+        "elapsed_s": 710.0,
+        "step": 142
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 48.805742437588876,
+        "elapsed_s": 1495.0,
+        "step": 299
+      },
+      {
+        "waypoint": "004",
+        "phase": "outbound",
+        "distance_m": 48.179895708292506,
+        "elapsed_s": 1965.0,
+        "step": 393
+      },
+      {
+        "waypoint": "005",
+        "phase": "outbound",
+        "distance_m": 47.76183127627763,
+        "elapsed_s": 3440.0,
+        "step": 688
+      },
+      {
+        "waypoint": "004",
+        "phase": "return",
+        "distance_m": 49.20562979761391,
+        "elapsed_s": 4265.0,
+        "step": 853
+      },
+      {
+        "waypoint": "003",
+        "phase": "return",
+        "distance_m": 48.17482911654577,
+        "elapsed_s": 5080.0,
+        "step": 1016
+      },
+      {
+        "waypoint": "002",
+        "phase": "return",
+        "distance_m": 46.0309540621686,
+        "elapsed_s": 6720.0,
+        "step": 1344
+      },
+      {
+        "waypoint": "001",
+        "phase": "return",
+        "distance_m": 47.36171446249096,
+        "elapsed_s": 7125.0,
+        "step": 1425
+      }
+    ],
+    "sailing_s": 7125.0,
+    "decision_count": 1425,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 2.1569695829966804,
+    "margin_truth_m": 102.40405410499226,
+    "margin_received_m": 102.40408262407963,
+    "margin_reserve_m": 3.0,
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "traffic": "fixed absolute-clock synthetic fixtures",
+    "internal_six_dof_veto_recorded": false,
+    "safety_scope": "Six-DOF applied-action sweep; this historical cohort does not document the later internal six-DOF acados veto.",
+    "gate_wait_s": 290.0,
+    "launch_utc": "2026-11-24T00:04:50Z",
+    "underway_65s_dropouts_verified": true,
+    "negative_action_counts": {
+      "true_hull": 0,
+      "true_nominal_25m": 0,
+      "truth_full_uncertainty": 0,
+      "projected_full_uncertainty": 0,
+      "truth_with_reserve": 0,
+      "projected_with_reserve": 0
+    },
+    "source_records": [
+      "records/week_full/early-diffusion-forecast/summary.json",
+      "records/week_full/early-diffusion-forecast/timing.json",
+      "records/week_full/early-diffusion-forecast/gate.json",
+      "records/week_full/early-diffusion-forecast/clearance.json",
+      "records/week_full/early-diffusion-forecast/experiment.json",
+      "records/week_full/early-diffusion-forecast/route.json",
+      "records/week_full/early-diffusion-forecast/native_control_timing.csv",
+      "paired_parallel_deadline.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/week_full/early-diffusion-forecast/summary.json",
+        "key": "mission_status"
+      },
+      "sailing_s": {
+        "file": "records/week_full/early-diffusion-forecast/summary.json",
+        "key": "sailing_seconds"
+      },
+      "captures": {
+        "file": "records/week_full/early-diffusion-forecast/summary.json",
+        "key": "captures",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/week_full/early-diffusion-forecast/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "file": "records/week_full/early-diffusion-forecast/summary.json",
+        "key": "minimum_truth_full_plus_reserve_m"
+      },
+      "margin_received_m": {
+        "file": "records/week_full/early-diffusion-forecast/summary.json",
+        "key": "minimum_report_full_plus_reserve_m"
+      },
+      "decision_count": {
+        "file": "records/week_full/early-diffusion-forecast/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/week_full/early-diffusion-forecast/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/week_full/early-diffusion-forecast/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  },
+  {
+    "id": "week_full/late-diffusion-forecast",
+    "case": "crossing_late",
+    "method": "diffusion",
+    "status": "completed",
+    "radius_m": 50.0,
+    "control_s": 5.0,
+    "expected_waypoints": [
+      [
+        "outbound",
+        "002"
+      ],
+      [
+        "outbound",
+        "003"
+      ],
+      [
+        "outbound",
+        "004"
+      ],
+      [
+        "outbound",
+        "005"
+      ],
+      [
+        "return",
+        "004"
+      ],
+      [
+        "return",
+        "003"
+      ],
+      [
+        "return",
+        "002"
+      ],
+      [
+        "return",
+        "001"
+      ]
+    ],
+    "captures": [
+      {
+        "waypoint": "002",
+        "phase": "outbound",
+        "distance_m": 49.792905772627904,
+        "elapsed_s": 7020.0,
+        "step": 1404
+      },
+      {
+        "waypoint": "003",
+        "phase": "outbound",
+        "distance_m": 49.03971144597429,
+        "elapsed_s": 8610.0,
+        "step": 1722
+      },
+      {
+        "waypoint": "004",
+        "phase": "outbound",
+        "distance_m": 49.178532532030474,
+        "elapsed_s": 10770.0,
+        "step": 2154
+      },
+      {
+        "waypoint": "005",
+        "phase": "outbound",
+        "distance_m": 49.7521588654908,
+        "elapsed_s": 13640.0,
+        "step": 2728
+      },
+      {
+        "waypoint": "004",
+        "phase": "return",
+        "distance_m": 49.0325309146199,
+        "elapsed_s": 15385.0,
+        "step": 3077
+      },
+      {
+        "waypoint": "003",
+        "phase": "return",
+        "distance_m": 49.98826782196504,
+        "elapsed_s": 20410.0,
+        "step": 4082
+      },
+      {
+        "waypoint": "002",
+        "phase": "return",
+        "distance_m": 48.9171244651269,
+        "elapsed_s": 24725.0,
+        "step": 4945
+      },
+      {
+        "waypoint": "001",
+        "phase": "return",
+        "distance_m": 49.75236739317167,
+        "elapsed_s": 37935.0,
+        "step": 7587
+      }
+    ],
+    "sailing_s": 37935.0,
+    "decision_count": 7587,
+    "decisions_ge_5s": 0,
+    "peak_decision_s": 1.8435824170010164,
+    "margin_truth_m": 165.6151442240271,
+    "margin_received_m": 165.61528920640873,
+    "margin_reserve_m": 3.0,
+    "plant_model": "fossen_6dof",
+    "prediction_model": "fossen_3dof",
+    "controller": "acados-direct",
+    "traffic": "fixed absolute-clock synthetic fixtures",
+    "internal_six_dof_veto_recorded": false,
+    "safety_scope": "Six-DOF applied-action sweep; this historical cohort does not document the later internal six-DOF acados veto.",
+    "gate_wait_s": 290.0,
+    "launch_utc": "2026-11-24T18:04:50Z",
+    "underway_65s_dropouts_verified": true,
+    "negative_action_counts": {
+      "true_hull": 0,
+      "true_nominal_25m": 0,
+      "truth_full_uncertainty": 0,
+      "projected_full_uncertainty": 0,
+      "truth_with_reserve": 0,
+      "projected_with_reserve": 0
+    },
+    "source_records": [
+      "records/week_full/late-diffusion-forecast/summary.json",
+      "records/week_full/late-diffusion-forecast/timing.json",
+      "records/week_full/late-diffusion-forecast/gate.json",
+      "records/week_full/late-diffusion-forecast/clearance.json",
+      "records/week_full/late-diffusion-forecast/experiment.json",
+      "records/week_full/late-diffusion-forecast/route.json",
+      "records/week_full/late-diffusion-forecast/native_control_timing.csv",
+      "paired_parallel_deadline.csv"
+    ],
+    "source_key_bindings": {
+      "status": {
+        "file": "records/week_full/late-diffusion-forecast/summary.json",
+        "key": "mission_status"
+      },
+      "sailing_s": {
+        "file": "records/week_full/late-diffusion-forecast/summary.json",
+        "key": "sailing_seconds"
+      },
+      "captures": {
+        "file": "records/week_full/late-diffusion-forecast/summary.json",
+        "key": "captures",
+        "transform": "waypoint and phase unchanged; distance_metres renamed distance_m; elapsed_s=step*control_s"
+      },
+      "expected_waypoints": {
+        "file": "records/week_full/late-diffusion-forecast/route.json",
+        "key": "expected_waypoints"
+      },
+      "margin_truth_m": {
+        "file": "records/week_full/late-diffusion-forecast/summary.json",
+        "key": "minimum_truth_full_plus_reserve_m"
+      },
+      "margin_received_m": {
+        "file": "records/week_full/late-diffusion-forecast/summary.json",
+        "key": "minimum_report_full_plus_reserve_m"
+      },
+      "decision_count": {
+        "file": "records/week_full/late-diffusion-forecast/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "row_count"
+      },
+      "decisions_ge_5s": {
+        "file": "records/week_full/late-diffusion-forecast/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "count(wall_seconds>=5)"
+      },
+      "peak_decision_s": {
+        "file": "records/week_full/late-diffusion-forecast/native_control_timing.csv",
+        "column": "wall_seconds",
+        "aggregation": "max(wall_seconds)"
+      }
+    }
+  }
+]

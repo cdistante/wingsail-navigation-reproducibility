@@ -1,0 +1,302 @@
+{
+  "case": "opposed-late-physics",
+  "encounter_id": "opposed_crossing",
+  "scope": "all-applied-actions",
+  "AIS_choose_attempts": 7519,
+  "AIS_choose_applied_attempts": 7519,
+  "AIS_choose_unapplied_final_attempts": 0,
+  "maximum_complete_AIS_choose_s": 1.7913010829943232,
+  "AIS_choose_attempts_at_or_above_5s": 0,
+  "all_AIS_choose_attempts_below_5s": true,
+  "AIS_choose_timing_measurement_log": "v2_source/data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/opposed-late-physics/run.log",
+  "AIS_choose_timing_measurement_log_sha256": "c6b2d0dcfc99dff9def4da72e7bc773c626b032afaea95c1d6b64b304fe07c15",
+  "AIS_choose_attempt_timing_csv": "v2_source/data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-late-physics/independent_decision_timing/opposed-late-physics.csv",
+  "AIS_choose_attempt_timing_csv_sha256": "a020a2ad53dc6055716368fcc99c119d88e7c1867e375517f7405a34b9b970ff",
+  "AIS_choose_overrun_or_unapplied_timing_records": [],
+  "AIS_applied_decision_attempts": 7519,
+  "AIS_applied_decision_applied_attempts": 7519,
+  "AIS_applied_decision_unapplied_final_attempts": 0,
+  "maximum_complete_AIS_applied_decision_s": 1.7921390419942327,
+  "AIS_applied_decision_attempts_at_or_above_5s": 0,
+  "all_AIS_applied_decision_attempts_below_5s": true,
+  "AIS_applied_decision_timing_measurement_log": "v2_source/data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/opposed-late-physics/run.log",
+  "AIS_applied_decision_timing_measurement_log_sha256": "c6b2d0dcfc99dff9def4da72e7bc773c626b032afaea95c1d6b64b304fe07c15",
+  "AIS_applied_decision_attempt_timing_csv": "v2_source/data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/audits/week_full/opposed-late-physics/independent_applied_decision_timing/opposed-late-physics.csv",
+  "AIS_applied_decision_attempt_timing_csv_sha256": "511bb317f4fb36a9f544c2315713a362ef659161513d19b058a2ca24e24a2bed",
+  "AIS_applied_decision_overrun_or_unapplied_timing_records": [],
+  "AIS_attempt_timing_scope": "Every complete AISBufferPlanner.choose and entire AIS selection-through-native-assessment attempt, including the final unapplied stop or exception. Both streams are matched to all applied replay timers; the applied-decision scope also includes controller/actuator selection and any fallback.",
+  "requested_checkpoint_seconds": null,
+  "closed_before_or_at_checkpoint": false,
+  "wind_from_degrees": null,
+  "departure_utc": "2026-11-24T18:05:15Z",
+  "monitoring_start_utc": "2026-11-24T18:00:00Z",
+  "traffic_epoch_utc": "2026-11-24T18:00:40Z",
+  "gate_wait_seconds": 315.0,
+  "applied_actions": 7519,
+  "frames": 7520,
+  "integration_substep_seconds": 0.05,
+  "maximum_pose_reconstruction_error_m": 0.0,
+  "maximum_heading_reconstruction_error_deg": 0.0,
+  "minimum_native_integration_surge_mps": -0.8548521973820342,
+  "maximum_first300s_launch_tube_excess_m": -30.0,
+  "observed_launch_displacement_tube_obeyed_first300s": true,
+  "launch_tube_coverage_seconds": 300.0,
+  "maximum_first300s_native_ground_speed_mps": 0.7603769232226328,
+  "launch_tube_check_scope": "Observed native first300s displacement relative to launch origin satisfies the assumed30m+2m/s*t disk; this empirical check is not a general speed-bound proof.",
+  "astern_action_count": 2649,
+  "astern_control_boundary_count": 2063,
+  "maximum_colreg_ground_velocity_error_mps": 0.0,
+  "colreg_fossen_velocity_checks": 7518,
+  "colreg_legacy_sog_velocity_checks": 1,
+  "maximum_recorded_cog_error_deg": 0.0,
+  "maximum_runtime_margin_difference_m": 2.412718913546996e-09,
+  "maximum_truth_outside_report_envelope_m": -7.331968825243685,
+  "distinct_report_ages_s": [
+    20.0,
+    25.0,
+    30.0,
+    35.0,
+    40.0,
+    45.0,
+    50.0,
+    55.0,
+    60.0
+  ],
+  "maximum_applied_held_report_age_s": 65.0,
+  "longest_fault_peak_experienced": true,
+  "truth_minimum_hull_m": 196.20436449094706,
+  "truth_minimum_nominal_m": 171.20436449094706,
+  "truth_centered_minimum_uncertainty_m": 111.33407407610795,
+  "configured_truth_centered_minimum_m": 108.33407407610795,
+  "model_minimum_uncertainty_m": 111.33417325402601,
+  "configured_model_minimum_m": 108.33417325402601,
+  "minimum_details": {
+    "true_hull": {
+      "margin_m": 196.20436449094706,
+      "mmsi": 998100304,
+      "elapsed_s": 488.48875154227335,
+      "action_step": 98,
+      "scenario_seconds": 763.4887515422733,
+      "ais_mode": "route"
+    },
+    "true_nominal_25m": {
+      "margin_m": 171.20436449094706,
+      "mmsi": 998100304,
+      "elapsed_s": 488.48875154227335,
+      "action_step": 98,
+      "scenario_seconds": 763.4887515422733,
+      "ais_mode": "route"
+    },
+    "truth_full_uncertainty": {
+      "margin_m": 111.33407407610795,
+      "mmsi": 998100304,
+      "elapsed_s": 490.0,
+      "action_step": 98,
+      "scenario_seconds": 765.0,
+      "ais_mode": "route"
+    },
+    "projected_full_uncertainty": {
+      "margin_m": 111.33417325402601,
+      "mmsi": 998100304,
+      "elapsed_s": 490.0,
+      "action_step": 98,
+      "scenario_seconds": 765.0,
+      "ais_mode": "route"
+    },
+    "truth_with_reserve": {
+      "margin_m": 108.33407407610795,
+      "mmsi": 998100304,
+      "elapsed_s": 490.0,
+      "action_step": 98,
+      "scenario_seconds": 765.0,
+      "ais_mode": "route"
+    },
+    "projected_with_reserve": {
+      "margin_m": 108.33417325402601,
+      "mmsi": 998100304,
+      "elapsed_s": 490.0,
+      "action_step": 98,
+      "scenario_seconds": 765.0,
+      "ais_mode": "route"
+    }
+  },
+  "negative_action_counts": {
+    "true_hull": 0,
+    "true_nominal_25m": 0,
+    "truth_full_uncertainty": 0,
+    "projected_full_uncertainty": 0,
+    "truth_with_reserve": 0,
+    "projected_with_reserve": 0
+  },
+  "ais_modes": {
+    "route": 7486,
+    "predictive fallback": 33
+  },
+  "verified_constant_velocity_truth_extended_after_s": 600.0,
+  "mission_status": "completed",
+  "strict_clearance_stop": false,
+  "waypoint_arrivals": [
+    {
+      "phase": "outbound",
+      "waypoint": "002",
+      "step": 1281,
+      "distance_metres": 49.870916931734136
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "003",
+      "step": 1558,
+      "distance_metres": 48.88859663778932
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "004",
+      "step": 1946,
+      "distance_metres": 49.38544739134818
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "005",
+      "step": 2574,
+      "distance_metres": 49.296671033147405
+    },
+    {
+      "phase": "return",
+      "waypoint": "004",
+      "step": 2905,
+      "distance_metres": 49.8157799695171
+    },
+    {
+      "phase": "return",
+      "waypoint": "003",
+      "step": 3882,
+      "distance_metres": 49.83438433013603
+    },
+    {
+      "phase": "return",
+      "waypoint": "002",
+      "step": 7316,
+      "distance_metres": 49.546144121858205
+    },
+    {
+      "phase": "return",
+      "waypoint": "001",
+      "step": 7519,
+      "distance_metres": 49.89549383381982
+    }
+  ],
+  "goal_captures": [
+    {
+      "phase": "outbound",
+      "waypoint": "002",
+      "step": 1281,
+      "distance_metres": 49.870916931734136
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "003",
+      "step": 1558,
+      "distance_metres": 48.88859663778932
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "004",
+      "step": 1946,
+      "distance_metres": 49.38544739134818
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "005",
+      "step": 2574,
+      "distance_metres": 49.296671033147405
+    },
+    {
+      "phase": "return",
+      "waypoint": "004",
+      "step": 2905,
+      "distance_metres": 49.8157799695171
+    },
+    {
+      "phase": "return",
+      "waypoint": "003",
+      "step": 3882,
+      "distance_metres": 49.83438433013603
+    },
+    {
+      "phase": "return",
+      "waypoint": "002",
+      "step": 7316,
+      "distance_metres": 49.546144121858205
+    },
+    {
+      "phase": "return",
+      "waypoint": "001",
+      "step": 7519,
+      "distance_metres": 49.89549383381982
+    }
+  ],
+  "final_goal_distance_m": 49.89549383381982,
+  "replay_sha256": "d58fe553e969017b8c6b0d0ead8f0514ee4fa0992b7ce7d7e01e3339bd506ada",
+  "replay_measurement_path": "v2_source/data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/opposed-late-physics/navigation.jsonl.gz",
+  "run_log_measurement_path": "v2_source/data/results/fossen_6dof_20261128/otranto_parallel_deadline_8workers/week_full/opposed-late-physics/run.log",
+  "source_live_recording_path": null,
+  "checkpoint_inputs_frozen": false,
+  "run_log_sha256": "c6b2d0dcfc99dff9def4da72e7bc773c626b032afaea95c1d6b64b304fe07c15",
+  "history_sha256": "953b3d801b2c1e87a6c69d7c29cebeb9d68047c8bf8e529920b2f2fe44f1668b",
+  "audit_source_sha256": "60e14b26ccb88dd4ed19114a1a9bbe3a2f6218ebab395b6e9454d9015c565d84",
+  "truth_fixture_sha256": "83133d93f653d32409a3dde32e024406577ced221421bd31604c3d6bb32cb218",
+  "truth_trace_sha256": "a8d58051594de52efdfd9832f6025e75e908d01b0c85e68e09e50c6c8df5b99a",
+  "underway_truth_fixture_sha256": "75e4fadac4c0694e6ab6809c1e819929772245a8e17119fcd30d1ed558e2db98",
+  "underway_truth_trace_sha256": "664efb45c19f224d1eebbd20916e4c7d938b10f5df0f08caf6453fd1df31b723",
+  "underway_target_mmsi": 998100304,
+  "underway_first_emission_s": 400.0,
+  "underway_first_delivery_s": 420.0,
+  "underway_first_acquisition_encounter_elapsed_s": 420.0,
+  "underway_report_age_peak_intervals": [
+    {
+      "encounter_interval_s": [
+        700.0,
+        705.0
+      ],
+      "navigation_interval_s": [
+        425.0,
+        430.0
+      ],
+      "maximum_actual_held_age_s": 65.0,
+      "all4_contacts_visible": true
+    },
+    {
+      "encounter_interval_s": [
+        760.0,
+        765.0
+      ],
+      "navigation_interval_s": [
+        485.0,
+        490.0
+      ],
+      "maximum_actual_held_age_s": 65.0,
+      "all4_contacts_visible": true
+    }
+  ],
+  "underway_both65s_age_peaks_verified": true,
+  "underway_modes_420_to_900_s": {
+    "predictive fallback": 33,
+    "route": 63
+  },
+  "regatta_frames_with_reported_search_wall_s": 0,
+  "maximum_recorded_regatta_search_wall_s": null,
+  "regatta_guidance_telemetry_frame_counts": {},
+  "regatta_timing_scope": "Reported last upstream forecast-search cost, possibly repeated by cached references. It is separate from AIS selection and is not an end-to-end control-decision or unique-call count.",
+  "underway_active_ais_or_colreg_steps_420_to_900_s": 33,
+  "physical_clearance_scope": "All4physical contacts throughout. Before acquisition the fourth receives a labeled hypothetical65s allowance; report-centered clearance uses only actually received contacts.",
+  "departure_gate_summary_sha256": "6a2dc5cd6ec9e340dca700c6741705148dd843c1921cddcc7248d6db1b89f3cf",
+  "departure_gate_log_sha256": "507042ad2fe482cedf1be0807a506998155dd512acecda5d9dd8d0c31ec40fc3",
+  "measurement": "Exact minima on relative-position and radius chords between 0.05 s plant integration samples; report- and truth-centered uncertainty are distinct.",
+  "radius_m": {
+    "nominal_clearance_beyond_combined_hulls": 25.0,
+    "initial_uncertainty": 5.0,
+    "linear_growth_mps": 0.05,
+    "acceleration_bound_mps2": 0.026,
+    "steering_reserve": 3.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "case": "opposed-early-physics",
+  "attempts": 1502,
+  "applied_attempts": 1502,
+  "unapplied_terminal_attempts": 0,
+  "maximum_complete_native_control_decision_s": 2.1358137920033187,
+  "attempts_at_or_above_5s": 0,
+  "all_complete_native_control_attempts_below_5s": true,
+  "all_applied_timers_and_AIS_acceptance_attempts_bound": true,
+  "overrun_or_unapplied_records": [],
+  "timing_csv_sha256": "9a35d3e9d9646befaf2256389a73af245ba43333fc75ccfb7815a90b2e98ba83",
+  "run_log_sha256": "16f94da19b5eea08ebe08eb4c1ece135af3aef64c0fbd1dd93916484918db76d",
+  "replay_sha256": "ddd16df7a200d7e3fdeed4537c234c452c33572581edca6f9d38390f3559567f",
+  "scope": "Before world.observe/local map and all upstream guidance, controller and AIS selection through command acceptance or strict stop; excludes plant integration and replay I/O."
+}

@@ -1,0 +1,36 @@
+{
+  "route_name": "small route",
+  "route": [
+    {
+      "latitude": 40.593730886,
+      "longitude": 18.192885376,
+      "name": "001"
+    },
+    {
+      "latitude": 40.595546735,
+      "longitude": 18.195317283,
+      "name": "002"
+    },
+    {
+      "latitude": 40.598778207,
+      "longitude": 18.194506647,
+      "name": "003"
+    }
+  ],
+  "return_to_start": false,
+  "expected_waypoints": [
+    [
+      "outbound",
+      "002"
+    ],
+    [
+      "outbound",
+      "003"
+    ]
+  ],
+  "source_replay_sha256": "ce4c771893f5bebbbad7c362a8bd5d1c531d4fc8d1210c1ea2b8e6d2518541c3",
+  "source_fields": [
+    "route_name",
+    "route"
+  ]
+}

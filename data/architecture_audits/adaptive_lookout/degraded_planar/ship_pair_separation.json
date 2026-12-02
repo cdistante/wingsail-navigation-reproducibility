@@ -1,0 +1,2488 @@
+{
+  "pairs": [
+    {
+      "mmsis": [
+        998140011,
+        998140012
+      ],
+      "closest_s": 130.7893598007546,
+      "hull_gap_m": 56.58737937770896,
+      "distance_from_vessel_route_m": 35.42218727401976
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140013
+      ],
+      "closest_s": 30.0,
+      "hull_gap_m": 228.11922087411284,
+      "distance_from_vessel_route_m": 2.2696112576590846
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140021
+      ],
+      "closest_s": 1110.0,
+      "hull_gap_m": 3196.7478567701096,
+      "distance_from_vessel_route_m": 1065.3269790560234
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140022
+      ],
+      "closest_s": 1110.0,
+      "hull_gap_m": 3129.3950008293496,
+      "distance_from_vessel_route_m": 1088.0686050798327
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140023
+      ],
+      "closest_s": 1110.0,
+      "hull_gap_m": 3377.4217109693836,
+      "distance_from_vessel_route_m": 1122.7893119337582
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140031
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 5691.255771811196,
+      "distance_from_vessel_route_m": 2152.4694168492324
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140032
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 5902.9284834171685,
+      "distance_from_vessel_route_m": 2023.172498607786
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140033
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 5737.586236534294,
+      "distance_from_vessel_route_m": 2148.7932879795294
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140041
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 6838.740987484547,
+      "distance_from_vessel_route_m": 2876.4058139017325
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140042
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 6919.471771025128,
+      "distance_from_vessel_route_m": 2840.892646052626
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140043
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 6579.3442848663935,
+      "distance_from_vessel_route_m": 3007.326111003529
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 11514.925494966568,
+      "distance_from_vessel_route_m": 5432.68640939535
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140052
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 11997.000366770852,
+      "distance_from_vessel_route_m": 5190.406135509212
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 11360.085689332496,
+      "distance_from_vessel_route_m": 5516.0265358702945
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 14564.180334669489,
+      "distance_from_vessel_route_m": 6415.000107910784
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 14650.126961772927,
+      "distance_from_vessel_route_m": 6371.754129430254
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 14016.082689491694,
+      "distance_from_vessel_route_m": 6692.037946095547
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 17905.07615194627,
+      "distance_from_vessel_route_m": 7634.959614208216
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 17414.925051999653,
+      "distance_from_vessel_route_m": 7885.9327136168295
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 18045.581761075046,
+      "distance_from_vessel_route_m": 7560.2561767683255
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 21517.40781775194,
+      "distance_from_vessel_route_m": 10626.36891235333
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 21675.132371733718,
+      "distance_from_vessel_route_m": 10554.834878282005
+    },
+    {
+      "mmsis": [
+        998140011,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 22052.431368055546,
+      "distance_from_vessel_route_m": 10354.33280870695
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140013
+      ],
+      "closest_s": 180.57860824773718,
+      "hull_gap_m": 42.23949428961064,
+      "distance_from_vessel_route_m": 57.93737037692999
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140021
+      ],
+      "closest_s": 1110.0,
+      "hull_gap_m": 2594.6689469682406,
+      "distance_from_vessel_route_m": 1056.9282689153415
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140022
+      ],
+      "closest_s": 1110.0,
+      "hull_gap_m": 2543.9586152143365,
+      "distance_from_vessel_route_m": 1079.9621220639656
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140023
+      ],
+      "closest_s": 1110.0,
+      "hull_gap_m": 3080.9462948497476,
+      "distance_from_vessel_route_m": 860.0555417998071
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140031
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 5011.249717544054,
+      "distance_from_vessel_route_m": 2191.5699041643165
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140032
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 4385.553437410282,
+      "distance_from_vessel_route_m": 2492.3067123734154
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140033
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 5131.718137485007,
+      "distance_from_vessel_route_m": 2130.6368821946426
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140041
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 6231.078462921485,
+      "distance_from_vessel_route_m": 2886.6983405043734
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140042
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 6267.417141778157,
+      "distance_from_vessel_route_m": 2871.5992378791134
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140043
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 6010.16914707722,
+      "distance_from_vessel_route_m": 3012.2585189109736
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 11212.916267350116,
+      "distance_from_vessel_route_m": 5295.469583704706
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140052
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 10817.575001233163,
+      "distance_from_vessel_route_m": 5487.613165304387
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 11511.320242706157,
+      "distance_from_vessel_route_m": 5145.346245214633
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 13320.047453263878,
+      "distance_from_vessel_route_m": 6739.893104817537
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 13264.297525080183,
+      "distance_from_vessel_route_m": 6766.683367993445
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 13855.171594374006,
+      "distance_from_vessel_route_m": 6479.089396191117
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 16216.057899222616,
+      "distance_from_vessel_route_m": 8177.67166769851
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140072
+      ],
+      "closest_s": 6590.620333496414,
+      "hull_gap_m": 16667.39696685152,
+      "distance_from_vessel_route_m": 9890.855049724643
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 15974.32616931482,
+      "distance_from_vessel_route_m": 8297.93591264587
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 21747.098965432186,
+      "distance_from_vessel_route_m": 10211.748335610413
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 21871.301301186468,
+      "distance_from_vessel_route_m": 10143.704053315163
+    },
+    {
+      "mmsis": [
+        998140012,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 21165.445422275137,
+      "distance_from_vessel_route_m": 10497.161795573149
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140021
+      ],
+      "closest_s": 1110.0,
+      "hull_gap_m": 2484.1152399596,
+      "distance_from_vessel_route_m": 766.2885726016689
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140022
+      ],
+      "closest_s": 1110.0,
+      "hull_gap_m": 2428.1421214733436,
+      "distance_from_vessel_route_m": 773.7126240521412
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140023
+      ],
+      "closest_s": 1110.0,
+      "hull_gap_m": 2624.2954577455343,
+      "distance_from_vessel_route_m": 860.7294893710449
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140031
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 4549.707406685928,
+      "distance_from_vessel_route_m": 1668.4285868492652
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140032
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 4832.340339799937,
+      "distance_from_vessel_route_m": 1481.2500100846912
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140033
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 4578.487337254307,
+      "distance_from_vessel_route_m": 1683.8191294989406
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140041
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 5497.539228692156,
+      "distance_from_vessel_route_m": 2250.0029043691975
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140042
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 5564.39453557944,
+      "distance_from_vessel_route_m": 2225.457544799553
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140043
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 5314.9092651405,
+      "distance_from_vessel_route_m": 2335.950847853627
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 9341.286399709808,
+      "distance_from_vessel_route_m": 4373.922743689093
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140052
+      ],
+      "closest_s": 7955.0,
+      "hull_gap_m": 8929.641687217123,
+      "distance_from_vessel_route_m": 14321.798646462374
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 9150.540707817161,
+      "distance_from_vessel_route_m": 4476.770972147687
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140061
+      ],
+      "closest_s": 7955.0,
+      "hull_gap_m": 10499.364253888365,
+      "distance_from_vessel_route_m": 13150.5941138455
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140062
+      ],
+      "closest_s": 7955.0,
+      "hull_gap_m": 10584.006443057488,
+      "distance_from_vessel_route_m": 13107.556123862001
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 11385.6312312348,
+      "distance_from_vessel_route_m": 5430.494434024282
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140071
+      ],
+      "closest_s": 7955.0,
+      "hull_gap_m": 13751.668950954205,
+      "distance_from_vessel_route_m": 11513.327280343445
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 14239.82532753342,
+      "distance_from_vessel_route_m": 6405.945837452162
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 14919.596583773162,
+      "distance_from_vessel_route_m": 6053.205756385623
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 17546.28024356594,
+      "distance_from_vessel_route_m": 8709.668934919779
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 17661.093640114323,
+      "distance_from_vessel_route_m": 8662.387031647668
+    },
+    {
+      "mmsis": [
+        998140013,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 18122.23880738844,
+      "distance_from_vessel_route_m": 8416.900493483792
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140022
+      ],
+      "closest_s": 1110.0,
+      "hull_gap_m": 116.45557778302017,
+      "distance_from_vessel_route_m": 31.691955193064146
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140023
+      ],
+      "closest_s": 1229.0092374097535,
+      "hull_gap_m": 86.39709247707457,
+      "distance_from_vessel_route_m": 120.13119748315543
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140031
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 2068.606068696033,
+      "distance_from_vessel_route_m": 1044.492403086723
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140032
+      ],
+      "closest_s": 2031.64760581231,
+      "hull_gap_m": 2629.569056950329,
+      "distance_from_vessel_route_m": 1105.980200407126
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140033
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 1894.864194764895,
+      "distance_from_vessel_route_m": 1130.9408051373628
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140041
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 3662.76984350263,
+      "distance_from_vessel_route_m": 1567.5323136652162
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140042
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 3537.271554506181,
+      "distance_from_vessel_route_m": 1627.5393171489457
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140043
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 4239.465153665399,
+      "distance_from_vessel_route_m": 1289.4269191434335
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 8705.539831654092,
+      "distance_from_vessel_route_m": 3947.6730452265515
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140052
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 8671.656703390365,
+      "distance_from_vessel_route_m": 3956.584852906414
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 8516.06441916174,
+      "distance_from_vessel_route_m": 4055.174855999227
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 11125.15727497797,
+      "distance_from_vessel_route_m": 5238.594832648107
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 11103.274605227187,
+      "distance_from_vessel_route_m": 5250.87025649331
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 11056.42441718985,
+      "distance_from_vessel_route_m": 5279.836821553721
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 13539.972959783807,
+      "distance_from_vessel_route_m": 6923.9046156496515
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 13492.55144792716,
+      "distance_from_vessel_route_m": 6938.655209098472
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 13687.594746288405,
+      "distance_from_vessel_route_m": 6857.93756362414
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 18695.84750773709,
+      "distance_from_vessel_route_m": 9147.629191538323
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 18377.697709254277,
+      "distance_from_vessel_route_m": 9304.520067189109
+    },
+    {
+      "mmsis": [
+        998140021,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 18814.282443744574,
+      "distance_from_vessel_route_m": 9076.715725115733
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140023
+      ],
+      "closest_s": 1255.23296360455,
+      "hull_gap_m": 24.030468816955818,
+      "distance_from_vessel_route_m": 64.19015835064607
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140031
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 1994.8224901360213,
+      "distance_from_vessel_route_m": 982.9072724651284
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140032
+      ],
+      "closest_s": 7955.0,
+      "hull_gap_m": 2594.1606751422846,
+      "distance_from_vessel_route_m": 18192.269281661127
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140033
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 1827.6490940432384,
+      "distance_from_vessel_route_m": 1068.9640830006813
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140041
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 3548.7274202427225,
+      "distance_from_vessel_route_m": 1518.3952122264304
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140042
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 3440.4726472584684,
+      "distance_from_vessel_route_m": 1573.3297121395246
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140043
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 4082.0679932085577,
+      "distance_from_vessel_route_m": 1257.0551776777515
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 8536.519112285225,
+      "distance_from_vessel_route_m": 3928.0073091980903
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140052
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 8633.454119046908,
+      "distance_from_vessel_route_m": 3881.3239025929324
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 8291.129364431628,
+      "distance_from_vessel_route_m": 4055.3697658523893
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 11100.48974923524,
+      "distance_from_vessel_route_m": 5157.074413647571
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 11101.314432841538,
+      "distance_from_vessel_route_m": 5159.4584724228425
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 10876.499774525866,
+      "distance_from_vessel_route_m": 5265.66431666724
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 13620.741960251995,
+      "distance_from_vessel_route_m": 6798.869104533522
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 13431.847677139553,
+      "distance_from_vessel_route_m": 6873.93009379683
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 13813.544430853373,
+      "distance_from_vessel_route_m": 6711.511942677889
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 18461.889804361388,
+      "distance_from_vessel_route_m": 9160.840926291437
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 18167.71349743457,
+      "distance_from_vessel_route_m": 9305.08880955288
+    },
+    {
+      "mmsis": [
+        998140022,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 18736.132792285996,
+      "distance_from_vessel_route_m": 9018.95490092189
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140031
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 1567.7101602927828,
+      "distance_from_vessel_route_m": 199.05091560994927
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140032
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 1232.1386940457126,
+      "distance_from_vessel_route_m": 498.1302316080226
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140033
+      ],
+      "closest_s": 1915.0,
+      "hull_gap_m": 1732.6359733984564,
+      "distance_from_vessel_route_m": 113.52669570445083
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140041
+      ],
+      "closest_s": 6756.5978250638,
+      "hull_gap_m": 632.0069202549643,
+      "distance_from_vessel_route_m": 12379.192413995606
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140042
+      ],
+      "closest_s": 4246.486733688902,
+      "hull_gap_m": 2088.032915784316,
+      "distance_from_vessel_route_m": 5693.420043132691
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140043
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 1783.3881733537542,
+      "distance_from_vessel_route_m": 1108.3732000383707
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 6266.770090907993,
+      "distance_from_vessel_route_m": 2883.94386242953
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140052
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 6360.471485114302,
+      "distance_from_vessel_route_m": 2878.1886486304006
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 6448.426897292628,
+      "distance_from_vessel_route_m": 2787.075715498045
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 8494.54875025756,
+      "distance_from_vessel_route_m": 3877.0555021539935
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 8530.24994619001,
+      "distance_from_vessel_route_m": 3867.3091216561456
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 8493.917122703115,
+      "distance_from_vessel_route_m": 3840.590298402094
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 11401.35517979326,
+      "distance_from_vessel_route_m": 4827.318504240981
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 11363.173829321955,
+      "distance_from_vessel_route_m": 4804.953227693844
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 11296.132134871983,
+      "distance_from_vessel_route_m": 4902.286430880109
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 14888.863398603507,
+      "distance_from_vessel_route_m": 6999.1468966889115
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140082
+      ],
+      "closest_s": 7955.0,
+      "hull_gap_m": 15102.375064852697,
+      "distance_from_vessel_route_m": 7809.339291443585
+    },
+    {
+      "mmsis": [
+        998140023,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 14815.1850066523,
+      "distance_from_vessel_route_m": 7047.10215095237
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140032
+      ],
+      "closest_s": 2040.025325110065,
+      "hull_gap_m": 64.30647415148557,
+      "distance_from_vessel_route_m": 17.632964677205887
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140033
+      ],
+      "closest_s": 1981.928419979861,
+      "hull_gap_m": 121.13692897429338,
+      "distance_from_vessel_route_m": 10.446966491131281
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140041
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 1326.3419778593118,
+      "distance_from_vessel_route_m": 356.7952998992947
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140042
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 1305.182698790426,
+      "distance_from_vessel_route_m": 336.3932355108084
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140043
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 1473.5880892222328,
+      "distance_from_vessel_route_m": 496.8217624055104
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 6346.1483599652,
+      "distance_from_vessel_route_m": 2721.7597392692383
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140052
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 5880.086620576802,
+      "distance_from_vessel_route_m": 2939.577787693977
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 6620.112463025774,
+      "distance_from_vessel_route_m": 2575.87244249585
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 8362.886175931468,
+      "distance_from_vessel_route_m": 4201.593490321993
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 8291.310062218445,
+      "distance_from_vessel_route_m": 4235.627652005625
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 8951.61186016862,
+      "distance_from_vessel_route_m": 3912.6587606318444
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 11115.160372892435,
+      "distance_from_vessel_route_m": 5710.416281859027
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 11621.24361703534,
+      "distance_from_vessel_route_m": 5454.190488202206
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 10880.08529618114,
+      "distance_from_vessel_route_m": 5825.987953743707
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 16852.04398420932,
+      "distance_from_vessel_route_m": 7643.742291316557
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 16902.876589840587,
+      "distance_from_vessel_route_m": 7612.52653994668
+    },
+    {
+      "mmsis": [
+        998140031,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 16233.694743420258,
+      "distance_from_vessel_route_m": 7950.137140831945
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140033
+      ],
+      "closest_s": 2061.6271093034534,
+      "hull_gap_m": 47.91544123800887,
+      "distance_from_vessel_route_m": 6.152116041452658
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140041
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 1013.3898317697497,
+      "distance_from_vessel_route_m": 257.0505986271927
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140042
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 884.4565164552957,
+      "distance_from_vessel_route_m": 310.4428544095126
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140043
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 1596.7687654293784,
+      "distance_from_vessel_route_m": 3.8337084836866437
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 5951.444689630456,
+      "distance_from_vessel_route_m": 2624.771988086429
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140052
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 6024.523773689322,
+      "distance_from_vessel_route_m": 2592.843385734286
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 5718.6155372565345,
+      "distance_from_vessel_route_m": 2749.84499150054
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 8491.324421307347,
+      "distance_from_vessel_route_m": 3863.302319363469
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 8490.478205982954,
+      "distance_from_vessel_route_m": 3867.6299456376373
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 8283.47059976046,
+      "distance_from_vessel_route_m": 3962.2245210462966
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 11009.243810286835,
+      "distance_from_vessel_route_m": 5506.7372384764785
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 10824.728866147449,
+      "distance_from_vessel_route_m": 5575.011816712539
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 11201.603445016837,
+      "distance_from_vessel_route_m": 5422.13629607736
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 15860.108141445226,
+      "distance_from_vessel_route_m": 7857.386787385102
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 15564.730403225916,
+      "distance_from_vessel_route_m": 8001.846290262993
+    },
+    {
+      "mmsis": [
+        998140032,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 16130.262884695332,
+      "distance_from_vessel_route_m": 7716.879352383811
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140041
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 928.4084734663916,
+      "distance_from_vessel_route_m": 252.3487968616403
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140042
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 970.0540267134232,
+      "distance_from_vessel_route_m": 257.9127626893098
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140043
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 871.871008120591,
+      "distance_from_vessel_route_m": 386.9629062319087
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 5379.212166453432,
+      "distance_from_vessel_route_m": 2425.4601584322954
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140052
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 5088.437115131453,
+      "distance_from_vessel_route_m": 2572.5360265953805
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 5678.311855731963,
+      "distance_from_vessel_route_m": 2277.3053253555718
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 7398.835607434169,
+      "distance_from_vessel_route_m": 3706.7928599651405
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 7368.554788243047,
+      "distance_from_vessel_route_m": 3725.2787781141615
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 7820.4776094043145,
+      "distance_from_vessel_route_m": 3490.684078294239
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 10247.161863126208,
+      "distance_from_vessel_route_m": 4946.514980103771
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140072
+      ],
+      "closest_s": 7416.696426641618,
+      "hull_gap_m": 10492.29764345047,
+      "distance_from_vessel_route_m": 8855.304573371946
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 10022.534125403268,
+      "distance_from_vessel_route_m": 5064.331023697266
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 15007.26672830264,
+      "distance_from_vessel_route_m": 6917.585783293153
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140082
+      ],
+      "closest_s": 7955.0,
+      "hull_gap_m": 15194.964951475915,
+      "distance_from_vessel_route_m": 7832.97986749073
+    },
+    {
+      "mmsis": [
+        998140033,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 14533.28501556503,
+      "distance_from_vessel_route_m": 7151.9443819150865
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140042
+      ],
+      "closest_s": 2370.0,
+      "hull_gap_m": 120.50082844317055,
+      "distance_from_vessel_route_m": 4.004221626780389
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140043
+      ],
+      "closest_s": 2480.259492616528,
+      "hull_gap_m": 38.26056392488745,
+      "distance_from_vessel_route_m": 21.91307511373344
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 4726.899442884333,
+      "distance_from_vessel_route_m": 2108.9712860894497
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140052
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 4841.34020209793,
+      "distance_from_vessel_route_m": 2106.4126374596644
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 4902.694769476614,
+      "distance_from_vessel_route_m": 2013.3604984064552
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 7409.7416567149685,
+      "distance_from_vessel_route_m": 3305.437317199269
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 7449.307512725506,
+      "distance_from_vessel_route_m": 3294.7973260098333
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 7382.581264010016,
+      "distance_from_vessel_route_m": 3277.6511921846436
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 10825.76572963132,
+      "distance_from_vessel_route_m": 4491.083795758926
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 10763.254814180407,
+      "distance_from_vessel_route_m": 4480.488056320377
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 10731.030436575815,
+      "distance_from_vessel_route_m": 4562.115934899388
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 15089.940685740774,
+      "distance_from_vessel_route_m": 7101.541945344387
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 15410.036683364862,
+      "distance_from_vessel_route_m": 6941.17466325173
+    },
+    {
+      "mmsis": [
+        998140041,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 15046.997556886803,
+      "distance_from_vessel_route_m": 7133.130945793938
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140043
+      ],
+      "closest_s": 2501.0226493754467,
+      "hull_gap_m": 170.50928343166356,
+      "distance_from_vessel_route_m": 18.18721872039811
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 4660.695594918579,
+      "distance_from_vessel_route_m": 2155.741940416984
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140052
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 4637.038008903785,
+      "distance_from_vessel_route_m": 2196.2725248731695
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 4896.815061967508,
+      "distance_from_vessel_route_m": 2032.8455255230608
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 7195.952420755495,
+      "distance_from_vessel_route_m": 3419.6710294278155
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 7213.682972471878,
+      "distance_from_vessel_route_m": 3417.580264715401
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 7330.174280864435,
+      "distance_from_vessel_route_m": 3316.8963836957555
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 10537.499753514234,
+      "distance_from_vessel_route_m": 4655.215401823012
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 10610.438299290323,
+      "distance_from_vessel_route_m": 4577.141309147045
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 10389.688188792776,
+      "distance_from_vessel_route_m": 4745.013413978255
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 15092.56484622513,
+      "distance_from_vessel_route_m": 7104.058245290606
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 15396.9925914368,
+      "distance_from_vessel_route_m": 6952.404489269923
+    },
+    {
+      "mmsis": [
+        998140042,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 14888.197587856866,
+      "distance_from_vessel_route_m": 7219.874892497466
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140051
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 3610.0687342129113,
+      "distance_from_vessel_route_m": 1417.395317069932
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140052
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 3582.5388167564824,
+      "distance_from_vessel_route_m": 1408.5107404551015
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140053
+      ],
+      "closest_s": 4060.0,
+      "hull_gap_m": 3432.1719779615632,
+      "distance_from_vessel_route_m": 1524.1203544821467
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 5597.667197812514,
+      "distance_from_vessel_route_m": 2473.7610852563707
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 5578.173500808348,
+      "distance_from_vessel_route_m": 2486.4744781915897
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 5530.122834850903,
+      "distance_from_vessel_route_m": 2522.507069692352
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 7516.786167241223,
+      "distance_from_vessel_route_m": 3913.329481885661
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 7463.083689506971,
+      "distance_from_vessel_route_m": 3924.39804863351
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 7670.519746061421,
+      "distance_from_vessel_route_m": 3850.877208703121
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 11850.085829733982,
+      "distance_from_vessel_route_m": 5719.187096410929
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 11530.690518119281,
+      "distance_from_vessel_route_m": 5875.732505993337
+    },
+    {
+      "mmsis": [
+        998140043,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 11956.281930563297,
+      "distance_from_vessel_route_m": 5647.922817112621
+    },
+    {
+      "mmsis": [
+        998140051,
+        998140052
+      ],
+      "closest_s": 4148.281434078127,
+      "hull_gap_m": 20.0909377690828,
+      "distance_from_vessel_route_m": 17.339194689545845
+    },
+    {
+      "mmsis": [
+        998140051,
+        998140053
+      ],
+      "closest_s": 4242.211117757299,
+      "hull_gap_m": 223.11794933699827,
+      "distance_from_vessel_route_m": 20.9760879886108
+    },
+    {
+      "mmsis": [
+        998140051,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 1967.244524406088,
+      "distance_from_vessel_route_m": 812.8333241062678
+    },
+    {
+      "mmsis": [
+        998140051,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 1881.4820566801154,
+      "distance_from_vessel_route_m": 855.8405489287161
+    },
+    {
+      "mmsis": [
+        998140051,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 2496.8574749111744,
+      "distance_from_vessel_route_m": 530.378725009041
+    },
+    {
+      "mmsis": [
+        998140051,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 4376.562325672295,
+      "distance_from_vessel_route_m": 2475.339288463795
+    },
+    {
+      "mmsis": [
+        998140051,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 4869.838580755026,
+      "distance_from_vessel_route_m": 2238.1372489742794
+    },
+    {
+      "mmsis": [
+        998140051,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 4240.934596506369,
+      "distance_from_vessel_route_m": 2542.7675478474675
+    },
+    {
+      "mmsis": [
+        998140051,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 10359.512283189055,
+      "distance_from_vessel_route_m": 4283.301214374317
+    },
+    {
+      "mmsis": [
+        998140051,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 10199.22002682064,
+      "distance_from_vessel_route_m": 4372.093464823257
+    },
+    {
+      "mmsis": [
+        998140051,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 9838.563909595843,
+      "distance_from_vessel_route_m": 4543.259170870894
+    },
+    {
+      "mmsis": [
+        998140052,
+        998140053
+      ],
+      "closest_s": 4192.223727620458,
+      "hull_gap_m": 112.02177840244109,
+      "distance_from_vessel_route_m": 26.02596412203155
+    },
+    {
+      "mmsis": [
+        998140052,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 2534.294074570153,
+      "distance_from_vessel_route_m": 533.541947519694
+    },
+    {
+      "mmsis": [
+        998140052,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 2614.4386791233915,
+      "distance_from_vessel_route_m": 495.86689863048446
+    },
+    {
+      "mmsis": [
+        998140052,
+        998140063
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 1931.0320472676938,
+      "distance_from_vessel_route_m": 833.7223443900211
+    },
+    {
+      "mmsis": [
+        998140052,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 5708.465184738279,
+      "distance_from_vessel_route_m": 1869.2640120029296
+    },
+    {
+      "mmsis": [
+        998140052,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 5176.481133473614,
+      "distance_from_vessel_route_m": 2129.589360459318
+    },
+    {
+      "mmsis": [
+        998140052,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 5908.158522928347,
+      "distance_from_vessel_route_m": 1755.8402302582301
+    },
+    {
+      "mmsis": [
+        998140052,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 9399.713287952876,
+      "distance_from_vessel_route_m": 4778.114287254462
+    },
+    {
+      "mmsis": [
+        998140052,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 9425.539238852738,
+      "distance_from_vessel_route_m": 4779.483223085902
+    },
+    {
+      "mmsis": [
+        998140052,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 10017.977904642012,
+      "distance_from_vessel_route_m": 4467.118597690232
+    },
+    {
+      "mmsis": [
+        998140053,
+        998140061
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 1518.7145892053277,
+      "distance_from_vessel_route_m": 703.7798440857928
+    },
+    {
+      "mmsis": [
+        998140053,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 1433.1484034640819,
+      "distance_from_vessel_route_m": 740.2278826657023
+    },
+    {
+      "mmsis": [
+        998140053,
+        998140063
+      ],
+      "closest_s": 5316.992742256819,
+      "hull_gap_m": 2086.180304560385,
+      "distance_from_vessel_route_m": 1474.2874233918449
+    },
+    {
+      "mmsis": [
+        998140053,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 3837.0264742967215,
+      "distance_from_vessel_route_m": 2149.6174888618916
+    },
+    {
+      "mmsis": [
+        998140053,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 4368.532906333825,
+      "distance_from_vessel_route_m": 1884.772188312236
+    },
+    {
+      "mmsis": [
+        998140053,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 3632.0815124859805,
+      "distance_from_vessel_route_m": 2247.342131072877
+    },
+    {
+      "mmsis": [
+        998140053,
+        998140081
+      ],
+      "closest_s": 7955.0,
+      "hull_gap_m": 9250.894275915625,
+      "distance_from_vessel_route_m": 4831.036997591267
+    },
+    {
+      "mmsis": [
+        998140053,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 9287.487101737532,
+      "distance_from_vessel_route_m": 3804.830813463705
+    },
+    {
+      "mmsis": [
+        998140053,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 8738.636897254783,
+      "distance_from_vessel_route_m": 4083.036534099866
+    },
+    {
+      "mmsis": [
+        998140061,
+        998140062
+      ],
+      "closest_s": 4925.0,
+      "hull_gap_m": 74.53009995257061,
+      "distance_from_vessel_route_m": 136.83144137451865
+    },
+    {
+      "mmsis": [
+        998140061,
+        998140063
+      ],
+      "closest_s": 5031.6501581211,
+      "hull_gap_m": 51.816103970966964,
+      "distance_from_vessel_route_m": 4.841281394981704
+    },
+    {
+      "mmsis": [
+        998140061,
+        998140071
+      ],
+      "closest_s": 7955.0,
+      "hull_gap_m": 3320.2626733379293,
+      "distance_from_vessel_route_m": 6270.646724996101
+    },
+    {
+      "mmsis": [
+        998140061,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 2847.8697890814115,
+      "distance_from_vessel_route_m": 733.8295872212634
+    },
+    {
+      "mmsis": [
+        998140061,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 3463.3162100489258,
+      "distance_from_vessel_route_m": 363.3920217993885
+    },
+    {
+      "mmsis": [
+        998140061,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 6923.045217375458,
+      "distance_from_vessel_route_m": 3365.9750429094274
+    },
+    {
+      "mmsis": [
+        998140061,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 7073.311910252388,
+      "distance_from_vessel_route_m": 3315.9914473877957
+    },
+    {
+      "mmsis": [
+        998140061,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 7474.117105934381,
+      "distance_from_vessel_route_m": 3078.028865403609
+    },
+    {
+      "mmsis": [
+        998140062,
+        998140063
+      ],
+      "closest_s": 5046.4317545557815,
+      "hull_gap_m": 26.911984606244843,
+      "distance_from_vessel_route_m": 45.745152427624625
+    },
+    {
+      "mmsis": [
+        998140062,
+        998140071
+      ],
+      "closest_s": 7955.0,
+      "hull_gap_m": 3233.473276263049,
+      "distance_from_vessel_route_m": 6227.5350522544895
+    },
+    {
+      "mmsis": [
+        998140062,
+        998140072
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 2761.9907254522636,
+      "distance_from_vessel_route_m": 698.7610399453926
+    },
+    {
+      "mmsis": [
+        998140062,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 3376.316725984508,
+      "distance_from_vessel_route_m": 328.1851470774447
+    },
+    {
+      "mmsis": [
+        998140062,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 6836.022004755368,
+      "distance_from_vessel_route_m": 3323.0184709632795
+    },
+    {
+      "mmsis": [
+        998140062,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 6986.404751012825,
+      "distance_from_vessel_route_m": 3273.3130969322906
+    },
+    {
+      "mmsis": [
+        998140062,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 7387.119398037145,
+      "distance_from_vessel_route_m": 3034.9154330435995
+    },
+    {
+      "mmsis": [
+        998140063,
+        998140071
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 2184.184305755466,
+      "distance_from_vessel_route_m": 1226.4664276220296
+    },
+    {
+      "mmsis": [
+        998140063,
+        998140072
+      ],
+      "closest_s": 5945.246423567152,
+      "hull_gap_m": 2665.036447772292,
+      "distance_from_vessel_route_m": 1041.1087539691
+    },
+    {
+      "mmsis": [
+        998140063,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 1942.9705020901451,
+      "distance_from_vessel_route_m": 1341.3969335451634
+    },
+    {
+      "mmsis": [
+        998140063,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 7890.778957092353,
+      "distance_from_vessel_route_m": 3146.1605374098253
+    },
+    {
+      "mmsis": [
+        998140063,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 7923.077305697931,
+      "distance_from_vessel_route_m": 3118.620655858955
+    },
+    {
+      "mmsis": [
+        998140063,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 7268.623246988422,
+      "distance_from_vessel_route_m": 3453.2036971179004
+    },
+    {
+      "mmsis": [
+        998140071,
+        998140072
+      ],
+      "closest_s": 6020.787472232428,
+      "hull_gap_m": 56.37191960034091,
+      "distance_from_vessel_route_m": 97.06403160130054
+    },
+    {
+      "mmsis": [
+        998140071,
+        998140073
+      ],
+      "closest_s": 5920.0,
+      "hull_gap_m": 228.14599757220103,
+      "distance_from_vessel_route_m": 348.7807678893038
+    },
+    {
+      "mmsis": [
+        998140071,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 3603.3172771752847,
+      "distance_from_vessel_route_m": 1759.4213620206178
+    },
+    {
+      "mmsis": [
+        998140071,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 3742.481164704894,
+      "distance_from_vessel_route_m": 1741.4754857894268
+    },
+    {
+      "mmsis": [
+        998140071,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 4173.235176073418,
+      "distance_from_vessel_route_m": 1455.049318399609
+    },
+    {
+      "mmsis": [
+        998140072,
+        998140073
+      ],
+      "closest_s": 6070.60976883632,
+      "hull_gap_m": 42.383079974468856,
+      "distance_from_vessel_route_m": 58.362506478610435
+    },
+    {
+      "mmsis": [
+        998140072,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 5079.438683643686,
+      "distance_from_vessel_route_m": 1882.4517386836148
+    },
+    {
+      "mmsis": [
+        998140072,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 5191.315249836419,
+      "distance_from_vessel_route_m": 1811.118819262934
+    },
+    {
+      "mmsis": [
+        998140072,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 4487.474129726831,
+      "distance_from_vessel_route_m": 2165.3864791584056
+    },
+    {
+      "mmsis": [
+        998140073,
+        998140081
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 2618.462880564431,
+      "distance_from_vessel_route_m": 1366.1876476406583
+    },
+    {
+      "mmsis": [
+        998140073,
+        998140082
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 2710.925103862669,
+      "distance_from_vessel_route_m": 1363.3852517138976
+    },
+    {
+      "mmsis": [
+        998140073,
+        998140083
+      ],
+      "closest_s": 7575.0,
+      "hull_gap_m": 3221.6291044373374,
+      "distance_from_vessel_route_m": 1056.1684423564163
+    },
+    {
+      "mmsis": [
+        998140081,
+        998140082
+      ],
+      "closest_s": 7660.201351638104,
+      "hull_gap_m": 132.1673542746287,
+      "distance_from_vessel_route_m": 1.7548442168690415
+    },
+    {
+      "mmsis": [
+        998140081,
+        998140083
+      ],
+      "closest_s": 7690.5579650407535,
+      "hull_gap_m": 22.900187523941643,
+      "distance_from_vessel_route_m": 37.731484681754374
+    },
+    {
+      "mmsis": [
+        998140082,
+        998140083
+      ],
+      "closest_s": 7707.965087000558,
+      "hull_gap_m": 152.21112068044656,
+      "distance_from_vessel_route_m": 35.89706136267165
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "run_id": "brindisi_004__gamma_direct",
+  "route": "opencpn_001_004_test",
+  "method": "gamma_direct",
+  "method_label": "Gamma · Direct acados",
+  "directory": "runs/brindisi_004__gamma_direct",
+  "route_file": "v2_source/current_route/opencpn_001_004_test.gpx",
+  "departure": "2026-10-01T13:00:00Z",
+  "scope": "full_route",
+  "radius_m": 50,
+  "cap_s": 6000,
+  "dt_s": 5,
+  "chart": "v2_source/data/bathymetry/gebco_2026_n44.0_s37.0_w14.0_e22.0.nc",
+  "prediction_model": "fossen_3dof",
+  "plant": "fossen_6dof",
+  "controller": "acados-direct",
+  "planner": "gamma",
+  "return_to_start": false,
+  "environment": "native archived wind, current and waves",
+  "ais": false,
+  "heading_deg": 45,
+  "initial_flap_deg": -10,
+  "status": "completed",
+  "steps": 764,
+  "phase": "outbound",
+  "departure_waypoint": "001",
+  "arrival_radius_metres": 50.0,
+  "waypoint_arrivals": [
+    {
+      "phase": "outbound",
+      "waypoint": "002",
+      "step": 391,
+      "distance_metres": 49.13381935135617
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "003",
+      "step": 645,
+      "distance_metres": 48.952455186040055
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "004",
+      "step": 764,
+      "distance_metres": 49.36899772441491
+    }
+  ],
+  "active_waypoint": null,
+  "waypoint_distance_metres": 49.36899772441491,
+  "nmpc_acados": 764,
+  "audit_status": "verified",
+  "expected_captures": 3,
+  "capture_count": 3,
+  "simulated_seconds": 3820,
+  "track_length_m": 2041.9025621071937,
+  "max_absolute_attitude": {
+    "heave_m": 0.195067711800345,
+    "heel": 5.0246970941772595,
+    "pitch": 1.9047888481622677
+  },
+  "replay_sha256": "472ca7425563339cffeb8ab0a06e98c0c33797e8ecae947b1fac1d6242365310",
+  "return_code": 0,
+  "wall_seconds": 16.98802358299872,
+  "launched_utc": "2026-12-01T16:17:52.467706+00:00",
+  "control_timing": {
+    "samples": 764,
+    "applied": 764,
+    "median_applied_s": 0.017260250000617816,
+    "max_applied_s": 0.020186707999528153,
+    "at_or_above_5s": 0
+  }
+}

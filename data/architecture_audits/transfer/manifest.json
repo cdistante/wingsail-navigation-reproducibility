@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "sha256": {
+    "brindisi_21_1440/audit.json": "04417c58e9a7b6acf90ee4d708168e796a3e38b71a46ddc0353dd4b4f84fd30c",
+    "brindisi_21_1440/decision_timing.csv": "43c56f07eb98540af75d715e84123be8461f80554b968ec3b8240aed96727e83",
+    "brindisi_21_1440/execution.json": "dfa92d897a1b0f275c1915bc11d232ba0df9467484db015fb399880039fbee63",
+    "brindisi_21_1440/experiment.json": "50b10c9927cd243cf60e089eb882d8770a1af0c6ed3cc2125f56d39e90e22a66",
+    "brindisi_23_1035/audit.json": "23ab0f97c13dbf6a1ce835612fcf578bd08b87a601b6db3f2a536248b95556db",
+    "brindisi_23_1035/decision_timing.csv": "bc4e90c295b3dca05543a8e8ab9257245e1f5c05b608c6ca6eaf01891f23330a",
+    "brindisi_23_1035/execution.json": "f1599f728a884b07d773bcf46a8f5d7918a8c05cba084965b37cf3c620282f67",
+    "brindisi_23_1035/experiment.json": "e8ba62b848b0d7fdef267c4d10be0f4397c1391e03553cf8bac8e342d2d41bcf",
+    "otranto_20_0910/audit.json": "e54db5dfc2222a93e8a65ef756df32cf0d550903fb549bf0eb1157268be03d5c",
+    "otranto_20_0910/decision_timing.csv": "093b63289db659a7d6c1a97c72377306f7c8a23e2d168d619d670681866c41fc",
+    "otranto_20_0910/execution.json": "c6b0a8adecebd4ec61ea2bcb8ae839ce51e2ddb4638a6aba826b683781c53730",
+    "otranto_20_0910/experiment.json": "e472f1e01f0369d4d1af516ad539034a4f2f831af935325bd788bff2c0f64ddd",
+    "otranto_22_1720/audit.json": "3ad3321c0ea0a46da2c3dab8fcb0998ffa46247789ad4b750cf8b37c95210d58",
+    "otranto_22_1720/decision_timing.csv": "6e12481941248fb8483564c20a58ad47616ce1f8549f843dd58a1d80634abd4f",
+    "otranto_22_1720/execution.json": "ff5858e100a574d1d817047eb1f5725b2a3f445825cfb3f56ad23fdf49915f90",
+    "otranto_22_1720/experiment.json": "57041bd7a28e11eaffdb44822be041f05f20dc4a3b94ff44702a55f7677f1591",
+    "physics_controls.csv": "f35b1ce7d66cd6f74a4cf25edeb150ad61c561460e62f6c9a64044433db644d9",
+    "provenance.json": "110a9b416f2c4c5f73bfce52d291f7e9bba81f985117ff6850ea1c8022dca713",
+    "runs.json": "2603ce46df4b309632385edbf3639e3a4fde3b5b8f0a561a1f9f14409b7e2ae5"
+  }
+}

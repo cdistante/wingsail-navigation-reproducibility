@@ -1,0 +1,15 @@
+{
+  "case": "3dof",
+  "attempts": 1438,
+  "applied_attempts": 1438,
+  "unapplied_terminal_attempts": 0,
+  "maximum_complete_native_control_decision_s": 1.4354875829994853,
+  "attempts_at_or_above_5s": 0,
+  "all_complete_native_control_attempts_below_5s": true,
+  "all_applied_timers_and_AIS_acceptance_attempts_bound": true,
+  "overrun_or_unapplied_records": [],
+  "timing_csv_sha256": "80097046a727f8fd5f63d9735ed5d9fce56e646730097a1977a95c7512a04ba6",
+  "run_log_sha256": "5712f1c14d6b7e6f82ba0ce9871e61672d2f68bb6f24e3376bd7b3dcd7e267bc",
+  "replay_sha256": "9f664cab64f6b970f1b82ab994e985d6ae0ef8f09ef0bc2cf280cdc5170721ec",
+  "scope": "Before world.observe/local map and all upstream guidance, controller and AIS selection through command acceptance or strict stop; excludes plant integration and replay I/O."
+}

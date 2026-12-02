@@ -1,8 +1,19 @@
 # Autonomous wingsail navigation reproducibility
 
+## I-Boat architecture edition
+
+Start with the [reviewer verification guide](docs/IBOAT_ARCHITECTURE.md) for
+the architecture-focused article. It provides the
+[English architecture figure](docs/figures/iboat_navigation_architecture_en.png),
+[classical experiment audits](data/architecture_audits/) and a Python
+verifier. The `paper-v1.3` release branch contains the figure, evidence and guide. Public
+HTTPS checkout and verification require no GitHub account.
+
+## Earlier studies and releases
+
 Research materials for *Forecast and Learned Guidance for an Autonomous Wingsail Vessel in Six-DOF Simulation with Delayed AIS*. The study evaluates closed-loop waypoint execution under archived wind, current and waves, with synthetic traffic and controlled AIS report delays and dropouts.
 
-## Start here
+### Earlier verification and simulator guides
 
 - [Clone the public repository and verify the reported results](docs/RESULTS.md#verify-from-a-fresh-checkout) from the pinned six-DOF results commit.
 - [Inspect the six-DOF Otranto audit](data/reviewer_reruns/otranto_6dof/) and [Brindisi plant comparisons](data/reviewer_reruns/brindisi_6dof/) with recorded waypoint, clearance and timing results.

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "scope": "Source hashes describe the original simulation audit archive. Publication hashes bind the released evidence files.",
+  "records": [
+    {
+      "publication_record": "otranto_20_0910/audit.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/otranto_20_0910__physics/audit.json",
+      "source_sha256": "1f076c111e0b1d8c95c557165f9cbe2953572d1edd6f1ae8f6c864d7cd410510",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "independent_audit"
+    },
+    {
+      "publication_record": "otranto_20_0910/experiment.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/otranto_20_0910__physics/experiment.json",
+      "source_sha256": "8deebc3127f426062c290b5118d2fb3dc3ff259089c1114f8fbad5dbe285684d",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "run_configuration"
+    },
+    {
+      "publication_record": "otranto_20_0910/execution.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/otranto_20_0910__physics/execution.json",
+      "source_sha256": "c6b0a8adecebd4ec61ea2bcb8ae839ce51e2ddb4638a6aba826b683781c53730",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "execution_receipt"
+    },
+    {
+      "publication_record": "otranto_20_0910/decision_timing.csv",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/otranto_20_0910__physics/run.log",
+      "source_sha256": "1089b8ae52ba45c763b2d57a5204d7ade9fc52c53c64ed7d7eb3cc3fe0d2370c",
+      "publication_transform": "Complete native decision records extracted without numerical alteration",
+      "record_kind": "native_complete_decision_timing"
+    },
+    {
+      "publication_record": "otranto_22_1720/audit.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/otranto_22_1720__physics/audit.json",
+      "source_sha256": "39ff66045d0149db14321edd8cbdda04319aa4ad658f854018672013446e6d2e",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "independent_audit"
+    },
+    {
+      "publication_record": "otranto_22_1720/experiment.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/otranto_22_1720__physics/experiment.json",
+      "source_sha256": "15d999ab839cab46ea05b3cb527225ce8b5017ae87cf7978562e7c3d9429dfff",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "run_configuration"
+    },
+    {
+      "publication_record": "otranto_22_1720/execution.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/otranto_22_1720__physics/execution.json",
+      "source_sha256": "ff5858e100a574d1d817047eb1f5725b2a3f445825cfb3f56ad23fdf49915f90",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "execution_receipt"
+    },
+    {
+      "publication_record": "otranto_22_1720/decision_timing.csv",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/otranto_22_1720__physics/run.log",
+      "source_sha256": "d6c09bf2046b190618aea2fc33d8d072ce2d4204850ac8e98d58bf0401f79c7a",
+      "publication_transform": "Complete native decision records extracted without numerical alteration",
+      "record_kind": "native_complete_decision_timing"
+    },
+    {
+      "publication_record": "brindisi_21_1440/audit.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/brindisi_21_1440__physics/audit.json",
+      "source_sha256": "0fa6ac7267eee5e3cd9e501d1ac10ddf0968cdac3bccdae4edf93313bde8f083",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "independent_audit"
+    },
+    {
+      "publication_record": "brindisi_21_1440/experiment.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/brindisi_21_1440__physics/experiment.json",
+      "source_sha256": "aa836c16376354b8237fc45b4bb787abe205b1733552fcf93ee3b311f9879016",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "run_configuration"
+    },
+    {
+      "publication_record": "brindisi_21_1440/execution.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/brindisi_21_1440__physics/execution.json",
+      "source_sha256": "dfa92d897a1b0f275c1915bc11d232ba0df9467484db015fb399880039fbee63",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "execution_receipt"
+    },
+    {
+      "publication_record": "brindisi_21_1440/decision_timing.csv",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/brindisi_21_1440__physics/run.log",
+      "source_sha256": "f188ad0767b1401d3ab0abacbea2042e1d8a3e145b453285f80918ea7155e655",
+      "publication_transform": "Complete native decision records extracted without numerical alteration",
+      "record_kind": "native_complete_decision_timing"
+    },
+    {
+      "publication_record": "brindisi_23_1035/audit.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/brindisi_23_1035__physics/audit.json",
+      "source_sha256": "d451de49a218560326077fccf95f2b75bfbf76e0c8c94bb4b5eb5ee5ae295cbd",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "independent_audit"
+    },
+    {
+      "publication_record": "brindisi_23_1035/experiment.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/brindisi_23_1035__physics/experiment.json",
+      "source_sha256": "8b94902008044a23e2145075013226b52d15262bff3d185f48c91ded643fadd0",
+      "publication_transform": "sanitized excerpt retaining fields used by the paper",
+      "record_kind": "run_configuration"
+    },
+    {
+      "publication_record": "brindisi_23_1035/execution.json",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/brindisi_23_1035__physics/execution.json",
+      "source_sha256": "f1599f728a884b07d773bcf46a8f5d7918a8c05cba084965b37cf3c620282f67",
+      "publication_transform": "unchanged bytes",
+      "record_kind": "execution_receipt"
+    },
+    {
+      "publication_record": "brindisi_23_1035/decision_timing.csv",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/runs/brindisi_23_1035__physics/run.log",
+      "source_sha256": "cd4f99b1f11a6c49ca4dedc4005108c3a4137a5a6e9d2178e72c4076b0262236",
+      "publication_transform": "Complete native decision records extracted without numerical alteration",
+      "record_kind": "native_complete_decision_timing"
+    },
+    {
+      "publication_record": "physics_controls.csv",
+      "source_archive_record": "data/results/maneuver_cross_attention/validated/paired_comparison.csv",
+      "source_sha256": "a87c613eac368de0331d21fc9ee30296ad1b4123099a6a4ffae04b6e885c27f8",
+      "publication_transform": "Physics rows and architecture-relevant columns only",
+      "record_kind": "comparison_subset"
+    }
+  ]
+}

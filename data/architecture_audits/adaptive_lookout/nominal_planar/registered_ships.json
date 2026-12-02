@@ -1,0 +1,1684 @@
+{
+  "ships": [
+    {
+      "mmsi": 998140011,
+      "name": "OTRANTO LEG 01 CROSSING 1",
+      "callsign": "OL011",
+      "ship_type": 52,
+      "length_metres": 11.0,
+      "beam_metres": 3.2,
+      "course_deg": 265.0417999146924,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.224991449915606,
+        18.746729493497487
+      ],
+      "center_at_trigger_en_m": [
+        268.27613732033456,
+        171.26934599473196
+      ],
+      "velocity_en_mps": [
+        -2.8891482496351215,
+        -0.2506439539073557
+      ],
+      "leg": 1,
+      "slot": 1,
+      "nominal_ownship_intersection_s": 205.96344568994283,
+      "nominal_ship_intersection_s": 60.48569456154279,
+      "nominal_intersection_en_m": [
+        93.52399874988863,
+        156.10897235499425
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 88.0,
+      "planned_dcpa_m": 87.0,
+      "relative_bearing_deg": 38.690774160823906,
+      "initial_range_m": 318.2848955463991,
+      "initial_full_65s_margin_m": 221.2756837404465,
+      "nominal_full_65s_cpa_margin_m": 62.05021306914398,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 640.0,
+      "minimum_hull_gap_from_existing_m": null,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 62.05021306914398,
+      "nominal_after_ais_full_margin_m": 39.09047940099832,
+      "predicted_first_lookout_range_m": 303.2111170276563,
+      "predicted_first_lookout_tcpa_s": 82.99997693432168,
+      "predicted_first_lookout_dcpa_m": 87.00002446081912,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 42.23949573920158,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 30.0,
+      "birth_utc": "2026-11-24T00:05:20Z",
+      "phase": "outbound",
+      "target_waypoint": "002",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 310.0,
+      "first_emission_sailing_s": 60.0,
+      "expected_first_delivery_sailing_s": 80.0,
+      "accepted_first_action": {
+        "rudder": 5.446933639806633,
+        "flap": 14.89601157634647
+      },
+      "reported_through_mission": true,
+      "birth_s": 30.0,
+      "center_at_birth_en_m": [
+        268.27613732033456,
+        171.26934599473196
+      ],
+      "first_emission_s": 60.0
+    },
+    {
+      "mmsi": 998140012,
+      "name": "OTRANTO LEG 01 CROSSING 2",
+      "callsign": "OL012",
+      "ship_type": 52,
+      "length_metres": 12.0,
+      "beam_metres": 3.5,
+      "course_deg": 136.04179991469238,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.224991449915606,
+        18.746729493497487
+      ],
+      "center_at_trigger_en_m": [
+        -249.86587590413995,
+        292.2046390047757
+      ],
+      "velocity_en_mps": [
+        2.012986842804036,
+        -2.087554543167157
+      ],
+      "leg": 1,
+      "slot": 2,
+      "nominal_ownship_intersection_s": 28.718969833866474,
+      "nominal_ship_intersection_s": 130.08530975487622,
+      "nominal_intersection_en_m": [
+        11.994141074513372,
+        20.644459626676962
+      ],
+      "designed_approach_side": "port",
+      "planned_tcpa_s": 116.0,
+      "planned_dcpa_m": 78.0,
+      "relative_bearing_deg": -59.28872635059895,
+      "initial_range_m": 384.4691235941507,
+      "initial_full_65s_margin_m": 286.9379131848459,
+      "nominal_full_65s_cpa_margin_m": 130.69383646899345,
+      "native_colreg_encounter": "crossing_stand_on",
+      "minimum_chart_depth_m": 637.0,
+      "minimum_hull_gap_from_existing_m": null,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 130.69383646899345,
+      "nominal_after_ais_full_margin_m": 29.375744710062648,
+      "predicted_first_lookout_range_m": 368.79018657107486,
+      "predicted_first_lookout_tcpa_s": 110.9999881605077,
+      "predicted_first_lookout_dcpa_m": 77.99992939993558,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 42.23949573920158,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 30.0,
+      "birth_utc": "2026-11-24T00:05:20Z",
+      "phase": "outbound",
+      "target_waypoint": "002",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 310.0,
+      "first_emission_sailing_s": 60.0,
+      "expected_first_delivery_sailing_s": 80.0,
+      "accepted_first_action": {
+        "rudder": 5.446933639806633,
+        "flap": 14.89601157634647
+      },
+      "reported_through_mission": true,
+      "birth_s": 30.0,
+      "center_at_birth_en_m": [
+        -249.86587590413995,
+        292.2046390047757
+      ],
+      "first_emission_s": 60.0
+    },
+    {
+      "mmsi": 998140013,
+      "name": "OTRANTO LEG 01 CROSSING 3",
+      "callsign": "OL013",
+      "ship_type": 52,
+      "length_metres": 13.0,
+      "beam_metres": 4.0,
+      "course_deg": 274.0417999146924,
+      "speed_mps": 2.4,
+      "origin_latitude_longitude": [
+        40.224991449915606,
+        18.746729493497487
+      ],
+      "center_at_trigger_en_m": [
+        438.93747182098843,
+        1.6045125144959884
+      ],
+      "velocity_en_mps": [
+        -2.394030946146642,
+        0.1691621378802449
+      ],
+      "leg": 1,
+      "slot": 3,
+      "nominal_ownship_intersection_s": 42.6849441285614,
+      "nominal_ship_intersection_s": 175.65319621733133,
+      "nominal_intersection_en_m": [
+        18.418284287128994,
+        31.318382712117902
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 148.0,
+      "planned_dcpa_m": 87.0,
+      "relative_bearing_deg": 71.0357765200672,
+      "initial_range_m": 438.94040441614646,
+      "initial_full_65s_margin_m": 340.858458752474,
+      "nominal_full_65s_cpa_margin_m": 200.71938278739458,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 640.0,
+      "minimum_hull_gap_from_existing_m": null,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 200.71938278739458,
+      "nominal_after_ais_full_margin_m": 37.93606899492649,
+      "predicted_first_lookout_range_m": 425.8835591858699,
+      "predicted_first_lookout_tcpa_s": 142.9999522775217,
+      "predicted_first_lookout_dcpa_m": 86.99997098854962,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 42.23949573920158,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 30.0,
+      "birth_utc": "2026-11-24T00:05:20Z",
+      "phase": "outbound",
+      "target_waypoint": "002",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 310.0,
+      "first_emission_sailing_s": 60.0,
+      "expected_first_delivery_sailing_s": 80.0,
+      "accepted_first_action": {
+        "rudder": 5.446933639806633,
+        "flap": 14.89601157634647
+      },
+      "reported_through_mission": true,
+      "birth_s": 30.0,
+      "center_at_birth_en_m": [
+        438.93747182098843,
+        1.6045125144959884
+      ],
+      "first_emission_s": 60.0
+    },
+    {
+      "mmsi": 998140021,
+      "name": "OTRANTO LEG 02 CROSSING 1",
+      "callsign": "OL021",
+      "ship_type": 52,
+      "length_metres": 11.0,
+      "beam_metres": 3.2,
+      "course_deg": 17.98728853822601,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22833572165368,
+        18.749717036932484
+      ],
+      "center_at_trigger_en_m": [
+        77.53440322534294,
+        -237.44929188306955
+      ],
+      "velocity_en_mps": [
+        0.8955373662400761,
+        2.7582626462445137
+      ],
+      "leg": 2,
+      "slot": 1,
+      "nominal_ownship_intersection_s": 177.6283500772576,
+      "nominal_ship_intersection_s": 90.07840234404388,
+      "nominal_intersection_en_m": [
+        158.2029784156419,
+        11.010600535890937
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 88.0,
+      "planned_dcpa_m": 78.0,
+      "relative_bearing_deg": 75.0082500663263,
+      "initial_range_m": 249.78740940904373,
+      "initial_full_65s_margin_m": 152.77819760309112,
+      "nominal_full_65s_cpa_margin_m": 31.852599949217506,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 637.0,
+      "minimum_hull_gap_from_existing_m": 4301.607728059603,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 31.852599949217506,
+      "nominal_after_ais_full_margin_m": 30.000191265752086,
+      "predicted_first_lookout_range_m": 236.95410293561682,
+      "predicted_first_lookout_tcpa_s": 83.00000000144902,
+      "predicted_first_lookout_dcpa_m": 77.99999773185789,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 39.94555204194176,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 1960.0,
+      "birth_utc": "2026-11-24T00:37:30Z",
+      "phase": "outbound",
+      "target_waypoint": "003",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 2240.0,
+      "first_emission_sailing_s": 1990.0,
+      "expected_first_delivery_sailing_s": 2010.0,
+      "accepted_first_action": {
+        "rudder": -1.3807833528616307,
+        "flap": 14.999999999993044
+      },
+      "reported_through_mission": true,
+      "birth_s": 1960.0,
+      "center_at_birth_en_m": [
+        77.53440322534294,
+        -237.44929188306955
+      ],
+      "first_emission_s": 1990.0
+    },
+    {
+      "mmsi": 998140022,
+      "name": "OTRANTO LEG 02 CROSSING 2",
+      "callsign": "OL022",
+      "ship_type": 52,
+      "length_metres": 12.0,
+      "beam_metres": 3.5,
+      "course_deg": 340.98728853822604,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22833572165368,
+        18.749717036932484
+      ],
+      "center_at_trigger_en_m": [
+        148.53718422931695,
+        -354.977242724659
+      ],
+      "velocity_en_mps": [
+        -0.944755957055518,
+        2.7417943361251793
+      ],
+      "leg": 2,
+      "slot": 2,
+      "nominal_ownship_intersection_s": 28.842734289258196,
+      "nominal_ship_intersection_s": 130.092894568279,
+      "nominal_intersection_en_m": [
+        25.631147115339928,
+        1.7107187727784374
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 116.0,
+      "planned_dcpa_m": 78.0,
+      "relative_bearing_deg": 70.38522820788165,
+      "initial_range_m": 384.8014266490907,
+      "initial_full_65s_margin_m": 287.2702162397859,
+      "nominal_full_65s_cpa_margin_m": 130.7311805311025,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 647.0,
+      "minimum_hull_gap_from_existing_m": 4501.905851928613,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 130.7311805311025,
+      "nominal_after_ais_full_margin_m": 29.375772299581556,
+      "predicted_first_lookout_range_m": 368.85545496412925,
+      "predicted_first_lookout_tcpa_s": 110.99999929084724,
+      "predicted_first_lookout_dcpa_m": 78.00000336205606,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 39.94555204194176,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 1960.0,
+      "birth_utc": "2026-11-24T00:37:30Z",
+      "phase": "outbound",
+      "target_waypoint": "003",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 2240.0,
+      "first_emission_sailing_s": 1990.0,
+      "expected_first_delivery_sailing_s": 2010.0,
+      "accepted_first_action": {
+        "rudder": -1.3807833528616307,
+        "flap": 14.999999999993044
+      },
+      "reported_through_mission": true,
+      "birth_s": 1960.0,
+      "center_at_birth_en_m": [
+        148.53718422931695,
+        -354.977242724659
+      ],
+      "first_emission_s": 1990.0
+    },
+    {
+      "mmsi": 998140023,
+      "name": "OTRANTO LEG 02 CROSSING 3",
+      "callsign": "OL023",
+      "ship_type": 52,
+      "length_metres": 13.0,
+      "beam_metres": 4.0,
+      "course_deg": 202.987288538226,
+      "speed_mps": 2.4,
+      "origin_latitude_longitude": [
+        40.22833572165368,
+        18.749717036932484
+      ],
+      "center_at_trigger_en_m": [
+        200.40244972658186,
+        392.57740731698664
+      ],
+      "velocity_en_mps": [
+        -0.9372645565390105,
+        -2.2094196412306406
+      ],
+      "leg": 2,
+      "slot": 3,
+      "nominal_ownship_intersection_s": 39.207640185492636,
+      "nominal_ship_intersection_s": 176.61598559739338,
+      "nominal_intersection_en_m": [
+        34.866546307940695,
+        2.358579782797812
+      ],
+      "designed_approach_side": "port",
+      "planned_tcpa_s": 148.0,
+      "planned_dcpa_m": 90.0,
+      "relative_bearing_deg": -59.86496878229086,
+      "initial_range_m": 440.7699656194174,
+      "initial_full_65s_margin_m": 342.68801995574495,
+      "nominal_full_65s_cpa_margin_m": 201.68221248733204,
+      "native_colreg_encounter": "crossing_stand_on",
+      "minimum_chart_depth_m": 647.0,
+      "minimum_hull_gap_from_existing_m": 4565.705742839134,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 201.68221248733204,
+      "nominal_after_ais_full_margin_m": 40.92999598209506,
+      "predicted_first_lookout_range_m": 426.6194985418796,
+      "predicted_first_lookout_tcpa_s": 142.99999879776647,
+      "predicted_first_lookout_dcpa_m": 90.00000435639478,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 39.94555204194176,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 1960.0,
+      "birth_utc": "2026-11-24T00:37:30Z",
+      "phase": "outbound",
+      "target_waypoint": "003",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 2240.0,
+      "first_emission_sailing_s": 1990.0,
+      "expected_first_delivery_sailing_s": 2010.0,
+      "accepted_first_action": {
+        "rudder": -1.3807833528616307,
+        "flap": 14.999999999993044
+      },
+      "reported_through_mission": true,
+      "birth_s": 1960.0,
+      "center_at_birth_en_m": [
+        200.40244972658186,
+        392.57740731698664
+      ],
+      "first_emission_s": 1990.0
+    },
+    {
+      "mmsi": 998140031,
+      "name": "OTRANTO LEG 03 CROSSING 1",
+      "callsign": "OL031",
+      "ship_type": 52,
+      "length_metres": 11.0,
+      "beam_metres": 3.2,
+      "course_deg": 190.51661595446035,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22658878341534,
+        18.75602361290121
+      ],
+      "center_at_trigger_en_m": [
+        -105.77395130191296,
+        206.55235660837
+      ],
+      "velocity_en_mps": [
+        -0.5293099279482198,
+        -2.8512858503095493
+      ],
+      "leg": 3,
+      "slot": 1,
+      "nominal_ownship_intersection_s": 186.28610922103348,
+      "nominal_ship_intersection_s": 97.76988339996736,
+      "nominal_intersection_en_m": [
+        -157.52452123985555,
+        -72.21752851637142
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 88.0,
+      "planned_dcpa_m": 78.0,
+      "relative_bearing_deg": 96.98142143480396,
+      "initial_range_m": 232.0603473118376,
+      "initial_full_65s_margin_m": 135.051135505885,
+      "nominal_full_65s_cpa_margin_m": 25.660444799583786,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 649.0,
+      "minimum_hull_gap_from_existing_m": 2790.2618729937803,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 25.660444799583786,
+      "nominal_after_ais_full_margin_m": 29.974024014349546,
+      "predicted_first_lookout_range_m": 220.7627123071945,
+      "predicted_first_lookout_tcpa_s": 83.00000197220736,
+      "predicted_first_lookout_dcpa_m": 78.00003899639339,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 23.615810286471415,
+      "common_first_lookout_ensemble_satisfied": 7,
+      "birth_sailing_s": 3260.0,
+      "birth_utc": "2026-11-24T00:59:10Z",
+      "phase": "outbound",
+      "target_waypoint": "004",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 3540.0,
+      "first_emission_sailing_s": 3290.0,
+      "expected_first_delivery_sailing_s": 3310.0,
+      "accepted_first_action": {
+        "rudder": -3.666830411877432,
+        "flap": -14.754913049949266
+      },
+      "reported_through_mission": true,
+      "birth_s": 3260.0,
+      "center_at_birth_en_m": [
+        -105.77395130191296,
+        206.55235660837
+      ],
+      "first_emission_s": 3290.0
+    },
+    {
+      "mmsi": 998140032,
+      "name": "OTRANTO LEG 03 CROSSING 2",
+      "callsign": "OL032",
+      "ship_type": 52,
+      "length_metres": 12.0,
+      "beam_metres": 3.5,
+      "course_deg": 350.51661595446035,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22658878341534,
+        18.75602361290121
+      ],
+      "center_at_trigger_en_m": [
+        38.43524842580602,
+        -386.23632564313033
+      ],
+      "velocity_en_mps": [
+        -0.4778085617836607,
+        2.8603669307077073
+      ],
+      "leg": 3,
+      "slot": 2,
+      "nominal_ownship_intersection_s": 27.524946708133662,
+      "nominal_ship_intersection_s": 131.0139054300211,
+      "nominal_intersection_en_m": [
+        -24.164317301372908,
+        -11.48848308823101
+      ],
+      "designed_approach_side": "port",
+      "planned_tcpa_s": 116.0,
+      "planned_dcpa_m": 82.0,
+      "relative_bearing_deg": -61.584847580536064,
+      "initial_range_m": 388.1440036479498,
+      "initial_full_65s_margin_m": 290.61279323864505,
+      "nominal_full_65s_cpa_margin_m": 133.06534243862336,
+      "native_colreg_encounter": "crossing_stand_on",
+      "minimum_chart_depth_m": 665.0,
+      "minimum_hull_gap_from_existing_m": 2201.66663260084,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 133.06534243862336,
+      "nominal_after_ais_full_margin_m": 33.37280428372803,
+      "predicted_first_lookout_range_m": 371.3646923427437,
+      "predicted_first_lookout_tcpa_s": 110.99999946507823,
+      "predicted_first_lookout_dcpa_m": 82.00001562888927,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 23.615810286471415,
+      "common_first_lookout_ensemble_satisfied": 7,
+      "birth_sailing_s": 3260.0,
+      "birth_utc": "2026-11-24T00:59:10Z",
+      "phase": "outbound",
+      "target_waypoint": "004",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 3540.0,
+      "first_emission_sailing_s": 3290.0,
+      "expected_first_delivery_sailing_s": 3310.0,
+      "accepted_first_action": {
+        "rudder": -3.666830411877432,
+        "flap": -14.754913049949266
+      },
+      "reported_through_mission": true,
+      "birth_s": 3260.0,
+      "center_at_birth_en_m": [
+        38.43524842580602,
+        -386.23632564313033
+      ],
+      "first_emission_s": 3290.0
+    },
+    {
+      "mmsi": 998140033,
+      "name": "OTRANTO LEG 03 CROSSING 3",
+      "callsign": "OL033",
+      "ship_type": 52,
+      "length_metres": 13.0,
+      "beam_metres": 4.0,
+      "course_deg": 162.51661595446035,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22658878341534,
+        18.75602361290121
+      ],
+      "center_at_trigger_en_m": [
+        -187.69778251260496,
+        399.62346273428096
+      ],
+      "velocity_en_mps": [
+        0.8712446973359083,
+        -2.7660319371554736
+      ],
+      "leg": 3,
+      "slot": 3,
+      "nominal_ownship_intersection_s": 62.96665047253163,
+      "nominal_ship_intersection_s": 153.5300584829131,
+      "nominal_intersection_en_m": [
+        -53.935533177695035,
+        -25.045582342804273
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 148.0,
+      "planned_dcpa_m": 82.0,
+      "relative_bearing_deg": 98.93926047616634,
+      "initial_range_m": 441.5080628118657,
+      "initial_full_65s_margin_m": 343.42611714819327,
+      "nominal_full_65s_cpa_margin_m": 201.07380611566708,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 665.0,
+      "minimum_hull_gap_from_existing_m": 2910.89726759522,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 201.07380611566708,
+      "nominal_after_ais_full_margin_m": 32.94989942303729,
+      "predicted_first_lookout_range_m": 427.52771204463284,
+      "predicted_first_lookout_tcpa_s": 143.00001348453253,
+      "predicted_first_lookout_dcpa_m": 81.99994489013667,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 7,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 23.615810286471415,
+      "common_first_lookout_ensemble_satisfied": 7,
+      "birth_sailing_s": 3260.0,
+      "birth_utc": "2026-11-24T00:59:10Z",
+      "phase": "outbound",
+      "target_waypoint": "004",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 3540.0,
+      "first_emission_sailing_s": 3290.0,
+      "expected_first_delivery_sailing_s": 3310.0,
+      "accepted_first_action": {
+        "rudder": -3.666830411877432,
+        "flap": -14.754913049949266
+      },
+      "reported_through_mission": true,
+      "birth_s": 3260.0,
+      "center_at_birth_en_m": [
+        -187.69778251260496,
+        399.62346273428096
+      ],
+      "first_emission_s": 3290.0
+    },
+    {
+      "mmsi": 998140041,
+      "name": "OTRANTO LEG 04 CROSSING 1",
+      "callsign": "OL041",
+      "ship_type": 52,
+      "length_metres": 11.0,
+      "beam_metres": 3.2,
+      "course_deg": 204.3671351155674,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22370463238162,
+        18.75155837691424
+      ],
+      "center_at_trigger_en_m": [
+        -50.40417266793691,
+        244.42990842264965
+      ],
+      "velocity_en_mps": [
+        -1.1964877806972307,
+        -2.641669356797367
+      ],
+      "leg": 4,
+      "slot": 1,
+      "nominal_ownship_intersection_s": 177.9794967154242,
+      "nominal_ship_intersection_s": 90.11213703632737,
+      "nominal_intersection_en_m": [
+        -158.22224352441694,
+        6.383437338258544
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 88.0,
+      "planned_dcpa_m": 78.0,
+      "relative_bearing_deg": 66.72568816574454,
+      "initial_range_m": 249.57275643355806,
+      "initial_full_65s_margin_m": 152.56354462760544,
+      "nominal_full_65s_cpa_margin_m": 31.859494404286067,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 632.0,
+      "minimum_hull_gap_from_existing_m": 1157.1751935195036,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 31.859494404286067,
+      "nominal_after_ais_full_margin_m": 30.000221113871397,
+      "predicted_first_lookout_range_m": 236.97194323250113,
+      "predicted_first_lookout_tcpa_s": 83.00000000707031,
+      "predicted_first_lookout_dcpa_m": 77.99999983574608,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 20.96044855842826,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 3900.0,
+      "birth_utc": "2026-11-24T01:09:50Z",
+      "phase": "outbound",
+      "target_waypoint": "005",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 4180.0,
+      "first_emission_sailing_s": 3930.0,
+      "expected_first_delivery_sailing_s": 3950.0,
+      "accepted_first_action": {
+        "rudder": -5.909779381987254,
+        "flap": -14.99999999732776
+      },
+      "reported_through_mission": true,
+      "birth_s": 3900.0,
+      "center_at_birth_en_m": [
+        -50.40417266793691,
+        244.42990842264965
+      ],
+      "first_emission_s": 3930.0
+    },
+    {
+      "mmsi": 998140042,
+      "name": "OTRANTO LEG 04 CROSSING 2",
+      "callsign": "OL042",
+      "ship_type": 52,
+      "length_metres": 12.0,
+      "beam_metres": 3.5,
+      "course_deg": 189.3671351155674,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22370463238162,
+        18.75155837691424
+      ],
+      "center_at_trigger_en_m": [
+        28.852633116916806,
+        347.13596576697176
+      ],
+      "velocity_en_mps": [
+        -0.472004107811861,
+        -2.8613304811239
+      ],
+      "leg": 4,
+      "slot": 2,
+      "nominal_ownship_intersection_s": 31.822448924070393,
+      "nominal_ship_intersection_s": 120.96664244551171,
+      "nominal_intersection_en_m": [
+        -28.244119025573337,
+        1.01042453841303
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 116.0,
+      "planned_dcpa_m": 78.0,
+      "relative_bearing_deg": 83.12868186286659,
+      "initial_range_m": 348.3329630780693,
+      "initial_full_65s_margin_m": 250.80175266876458,
+      "nominal_full_65s_cpa_margin_m": 110.99921093114506,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 648.0,
+      "minimum_hull_gap_from_existing_m": 1037.2563168430618,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 110.99921093114506,
+      "nominal_after_ais_full_margin_m": 29.361822165425053,
+      "predicted_first_lookout_range_m": 334.23481037558497,
+      "predicted_first_lookout_tcpa_s": 111.00000000489182,
+      "predicted_first_lookout_dcpa_m": 77.99999989820193,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 20.96044855842826,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 3900.0,
+      "birth_utc": "2026-11-24T01:09:50Z",
+      "phase": "outbound",
+      "target_waypoint": "005",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 4180.0,
+      "first_emission_sailing_s": 3930.0,
+      "expected_first_delivery_sailing_s": 3950.0,
+      "accepted_first_action": {
+        "rudder": -5.909779381987254,
+        "flap": -14.99999999732776
+      },
+      "reported_through_mission": true,
+      "birth_s": 3900.0,
+      "center_at_birth_en_m": [
+        28.852633116916806,
+        347.13596576697176
+      ],
+      "first_emission_s": 3930.0
+    },
+    {
+      "mmsi": 998140043,
+      "name": "OTRANTO LEG 04 CROSSING 3",
+      "callsign": "OL043",
+      "ship_type": 52,
+      "length_metres": 13.0,
+      "beam_metres": 4.0,
+      "course_deg": 29.367135115567407,
+      "speed_mps": 2.4,
+      "origin_latitude_longitude": [
+        40.22370463238162,
+        18.75155837691424
+      ],
+      "center_at_trigger_en_m": [
+        -244.405650277008,
+        -365.96271249253596
+      ],
+      "velocity_en_mps": [
+        1.1769694662186563,
+        2.0915886009416313
+      ],
+      "leg": 4,
+      "slot": 3,
+      "nominal_ownship_intersection_s": 42.43797581568829,
+      "nominal_ship_intersection_s": 175.63845201233698,
+      "nominal_intersection_en_m": [
+        -37.68455516457667,
+        1.4006716235018775
+      ],
+      "designed_approach_side": "port",
+      "planned_tcpa_s": 148.0,
+      "planned_dcpa_m": 87.0,
+      "relative_bearing_deg": -67.88590177982775,
+      "initial_range_m": 440.07139059727757,
+      "initial_full_65s_margin_m": 341.9894449336051,
+      "nominal_full_65s_cpa_margin_m": 200.59429555342564,
+      "native_colreg_encounter": "crossing_stand_on",
+      "minimum_chart_depth_m": 632.0,
+      "minimum_hull_gap_from_existing_m": 662.9830818341115,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 200.59429555342564,
+      "nominal_after_ais_full_margin_m": 37.935899469615215,
+      "predicted_first_lookout_range_m": 425.69688434297643,
+      "predicted_first_lookout_tcpa_s": 142.9999998161044,
+      "predicted_first_lookout_dcpa_m": 87.00000053317572,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 20.96044855842826,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 3900.0,
+      "birth_utc": "2026-11-24T01:09:50Z",
+      "phase": "outbound",
+      "target_waypoint": "005",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 4180.0,
+      "first_emission_sailing_s": 3930.0,
+      "expected_first_delivery_sailing_s": 3950.0,
+      "accepted_first_action": {
+        "rudder": -5.909779381987254,
+        "flap": -14.99999999732776
+      },
+      "reported_through_mission": true,
+      "birth_s": 3900.0,
+      "center_at_birth_en_m": [
+        -244.405650277008,
+        -365.96271249253596
+      ],
+      "first_emission_s": 3930.0
+    },
+    {
+      "mmsi": 998140051,
+      "name": "OTRANTO LEG 05 CROSSING 1",
+      "callsign": "OL051",
+      "ship_type": 52,
+      "length_metres": 11.0,
+      "beam_metres": 3.2,
+      "course_deg": 37.99462492770519,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22678357476982,
+        18.752019455687677
+      ],
+      "center_at_trigger_en_m": [
+        -62.90286102970971,
+        -272.35278103516146
+      ],
+      "velocity_en_mps": [
+        1.785203886859771,
+        2.2853986703288256
+      ],
+      "leg": 5,
+      "slot": 1,
+      "nominal_ownship_intersection_s": 359.8824621030924,
+      "nominal_ship_intersection_s": 76.33751737069929,
+      "nominal_intersection_en_m": [
+        73.375171693688,
+        -97.8911203399617
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 88.0,
+      "planned_dcpa_m": 90.0,
+      "relative_bearing_deg": 35.07916053393936,
+      "initial_range_m": 279.5224628957565,
+      "initial_full_65s_margin_m": 182.5132510898039,
+      "nominal_full_65s_cpa_margin_m": 48.53928249799179,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 637.0,
+      "minimum_hull_gap_from_existing_m": 3191.869480479993,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 48.53928249799179,
+      "nominal_after_ais_full_margin_m": 42.01396861632221,
+      "predicted_first_lookout_range_m": 265.25199241967454,
+      "predicted_first_lookout_tcpa_s": 83.00000171160924,
+      "predicted_first_lookout_dcpa_m": 89.99999167230082,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 8,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 24.981569157633928,
+      "common_first_lookout_ensemble_satisfied": 6,
+      "birth_sailing_s": 5485.0,
+      "birth_utc": "2026-11-24T01:36:15Z",
+      "phase": "return",
+      "target_waypoint": "004",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 5765.0,
+      "first_emission_sailing_s": 5515.0,
+      "expected_first_delivery_sailing_s": 5535.0,
+      "accepted_first_action": {
+        "rudder": 22.02779443029668,
+        "flap": -1.5995875658395573
+      },
+      "reported_through_mission": true,
+      "birth_s": 5485.0,
+      "center_at_birth_en_m": [
+        -62.90286102970971,
+        -272.35278103516146
+      ],
+      "first_emission_s": 5515.0
+    },
+    {
+      "mmsi": 998140052,
+      "name": "OTRANTO LEG 05 CROSSING 2",
+      "callsign": "OL052",
+      "ship_type": 52,
+      "length_metres": 12.0,
+      "beam_metres": 3.5,
+      "course_deg": 268.9946249277052,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22678357476982,
+        18.752019455687677
+      ],
+      "center_at_trigger_en_m": [
+        353.3254309736181,
+        -115.41752129868823
+      ],
+      "velocity_en_mps": [
+        -2.899553555147459,
+        -0.050883993865754776
+      ],
+      "leg": 5,
+      "slot": 2,
+      "nominal_ownship_intersection_s": 441.293409528241,
+      "nominal_ship_intersection_s": 90.79279342277975,
+      "nominal_intersection_en_m": [
+        90.0668640228282,
+        -120.0374212422677
+      ],
+      "designed_approach_side": "port",
+      "planned_tcpa_s": 116.0,
+      "planned_dcpa_m": 90.0,
+      "relative_bearing_deg": -49.835707103271375,
+      "initial_range_m": 371.6988894191454,
+      "initial_full_65s_margin_m": 274.16767900984064,
+      "nominal_full_65s_cpa_margin_m": 126.8836679746014,
+      "native_colreg_encounter": "crossing_stand_on",
+      "minimum_chart_depth_m": 647.0,
+      "minimum_hull_gap_from_existing_m": 2743.448035150156,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 126.8836679746014,
+      "nominal_after_ais_full_margin_m": 41.36057253557006,
+      "predicted_first_lookout_range_m": 357.0123019528143,
+      "predicted_first_lookout_tcpa_s": 111.00001943623286,
+      "predicted_first_lookout_dcpa_m": 89.99999569083492,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 6,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 24.981569157633928,
+      "common_first_lookout_ensemble_satisfied": 6,
+      "birth_sailing_s": 5485.0,
+      "birth_utc": "2026-11-24T01:36:15Z",
+      "phase": "return",
+      "target_waypoint": "004",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 5765.0,
+      "first_emission_sailing_s": 5515.0,
+      "expected_first_delivery_sailing_s": 5535.0,
+      "accepted_first_action": {
+        "rudder": 22.02779443029668,
+        "flap": -1.5995875658395573
+      },
+      "reported_through_mission": true,
+      "birth_s": 5485.0,
+      "center_at_birth_en_m": [
+        353.3254309736181,
+        -115.41752129868823
+      ],
+      "first_emission_s": 5515.0
+    },
+    {
+      "mmsi": 998140053,
+      "name": "OTRANTO LEG 05 CROSSING 3",
+      "callsign": "OL053",
+      "ship_type": 52,
+      "length_metres": 13.0,
+      "beam_metres": 4.0,
+      "course_deg": 37.99462492770519,
+      "speed_mps": 2.4,
+      "origin_latitude_longitude": [
+        40.22678357476982,
+        18.752019455687677
+      ],
+      "center_at_trigger_en_m": [
+        -113.73241183162222,
+        -364.2799162643615
+      ],
+      "velocity_en_mps": [
+        1.4774101132632589,
+        1.8913644168238557
+      ],
+      "leg": 5,
+      "slot": 3,
+      "nominal_ownship_intersection_s": 410.1262033143273,
+      "nominal_ship_intersection_s": 133.6183227527306,
+      "nominal_intersection_en_m": [
+        83.67664952053623,
+        -111.55897517416147
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 148.0,
+      "planned_dcpa_m": 87.0,
+      "relative_bearing_deg": 39.41308297472179,
+      "initial_range_m": 381.62143400837425,
+      "initial_full_65s_margin_m": 283.5394883447018,
+      "nominal_full_65s_cpa_margin_m": 162.93253591208787,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 637.0,
+      "minimum_hull_gap_from_existing_m": 3405.4127267984,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 162.93253591208787,
+      "nominal_after_ais_full_margin_m": 37.88807301051501,
+      "predicted_first_lookout_range_m": 369.2992933006876,
+      "predicted_first_lookout_tcpa_s": 143.0000038738921,
+      "predicted_first_lookout_dcpa_m": 86.99998346792462,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 8,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 24.981569157633928,
+      "common_first_lookout_ensemble_satisfied": 6,
+      "birth_sailing_s": 5485.0,
+      "birth_utc": "2026-11-24T01:36:15Z",
+      "phase": "return",
+      "target_waypoint": "004",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 5765.0,
+      "first_emission_sailing_s": 5515.0,
+      "expected_first_delivery_sailing_s": 5535.0,
+      "accepted_first_action": {
+        "rudder": 22.02779443029668,
+        "flap": -1.5995875658395573
+      },
+      "reported_through_mission": true,
+      "birth_s": 5485.0,
+      "center_at_birth_en_m": [
+        -113.73241183162222,
+        -364.2799162643615
+      ],
+      "first_emission_s": 5515.0
+    },
+    {
+      "mmsi": 998140061,
+      "name": "OTRANTO LEG 06 CROSSING 1",
+      "callsign": "OL061",
+      "ship_type": 52,
+      "length_metres": 11.0,
+      "beam_metres": 3.2,
+      "course_deg": 239.6031324421491,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22371155961633,
+        18.751408551189193
+      ],
+      "center_at_trigger_en_m": [
+        167.1955553439313,
+        260.17144082528455
+      ],
+      "velocity_en_mps": [
+        -2.5013698671711824,
+        -1.467361164678969
+      ],
+      "leg": 6,
+      "slot": 1,
+      "nominal_ownship_intersection_s": 235.05696448674578,
+      "nominal_ship_intersection_s": 60.299237400431345,
+      "nominal_intersection_en_m": [
+        16.364859897090735,
+        171.690681604134
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 88.0,
+      "planned_dcpa_m": 90.0,
+      "relative_bearing_deg": 22.13410115279109,
+      "initial_range_m": 309.26288550013584,
+      "initial_full_65s_margin_m": 212.25367369418322,
+      "nominal_full_65s_cpa_margin_m": 60.32135541594741,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 637.0,
+      "minimum_hull_gap_from_existing_m": 1718.3432830493998,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 60.32135541594741,
+      "nominal_after_ais_full_margin_m": 42.06591244982686,
+      "predicted_first_lookout_range_m": 295.53108925075486,
+      "predicted_first_lookout_tcpa_s": 82.99999429071018,
+      "predicted_first_lookout_dcpa_m": 90.00001661136774,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 62.627283417080974,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 6495.0,
+      "birth_utc": "2026-11-24T01:53:05Z",
+      "phase": "return",
+      "target_waypoint": "003",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 6775.0,
+      "first_emission_sailing_s": 6525.0,
+      "expected_first_delivery_sailing_s": 6545.0,
+      "accepted_first_action": {
+        "rudder": 11.853350305406547,
+        "flap": 14.999999999999998
+      },
+      "reported_through_mission": true,
+      "birth_s": 6495.0,
+      "center_at_birth_en_m": [
+        167.1955553439313,
+        260.17144082528455
+      ],
+      "first_emission_s": 6525.0
+    },
+    {
+      "mmsi": 998140062,
+      "name": "OTRANTO LEG 06 CROSSING 2",
+      "callsign": "OL062",
+      "ship_type": 52,
+      "length_metres": 12.0,
+      "beam_metres": 3.5,
+      "course_deg": 239.6031324421491,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22371155961633,
+        18.751408551189193
+      ],
+      "center_at_trigger_en_m": [
+        239.2691472176371,
+        322.0028132559717
+      ],
+      "velocity_en_mps": [
+        -2.5013698671711824,
+        -1.467361164678969
+      ],
+      "leg": 6,
+      "slot": 2,
+      "nominal_ownship_intersection_s": 263.0569644867457,
+      "nominal_ship_intersection_s": 88.29923740043137,
+      "nominal_intersection_en_m": [
+        18.40009549000341,
+        192.43594142380994
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 116.0,
+      "planned_dcpa_m": 90.0,
+      "relative_bearing_deg": 26.022600840920006,
+      "initial_range_m": 401.16771624224134,
+      "initial_full_65s_margin_m": 303.63650583293656,
+      "nominal_full_65s_cpa_margin_m": 143.88027811076955,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 637.0,
+      "minimum_hull_gap_from_existing_m": 1625.796793353447,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 143.88027811076955,
+      "nominal_after_ais_full_margin_m": 41.371680485531385,
+      "predicted_first_lookout_range_m": 387.06401357154573,
+      "predicted_first_lookout_tcpa_s": 110.9999916359001,
+      "predicted_first_lookout_dcpa_m": 90.00002433564887,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 62.627283417080974,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 6495.0,
+      "birth_utc": "2026-11-24T01:53:05Z",
+      "phase": "return",
+      "target_waypoint": "003",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 6775.0,
+      "first_emission_sailing_s": 6525.0,
+      "expected_first_delivery_sailing_s": 6545.0,
+      "accepted_first_action": {
+        "rudder": 11.853350305406547,
+        "flap": 14.999999999999998
+      },
+      "reported_through_mission": true,
+      "birth_s": 6495.0,
+      "center_at_birth_en_m": [
+        239.2691472176371,
+        322.0028132559717
+      ],
+      "first_emission_s": 6525.0
+    },
+    {
+      "mmsi": 998140063,
+      "name": "OTRANTO LEG 06 CROSSING 3",
+      "callsign": "OL063",
+      "ship_type": 52,
+      "length_metres": 13.0,
+      "beam_metres": 4.0,
+      "course_deg": 88.60313244214912,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22371155961633,
+        18.751408551189193
+      ],
+      "center_at_trigger_en_m": [
+        -439.80049429640434,
+        9.155387002142884
+      ],
+      "velocity_en_mps": [
+        2.8991381896848027,
+        0.07069481672034862
+      ],
+      "leg": 6,
+      "slot": 3,
+      "nominal_ownship_intersection_s": 30.20548654040456,
+      "nominal_ship_intersection_s": 152.20913558531913,
+      "nominal_intersection_en_m": [
+        1.4748234979064108,
+        19.915783945509713
+      ],
+      "designed_approach_side": "port",
+      "planned_tcpa_s": 148.0,
+      "planned_dcpa_m": 90.0,
+      "relative_bearing_deg": -99.39960026531827,
+      "initial_range_m": 439.89577844589576,
+      "initial_full_65s_margin_m": 341.8138327822233,
+      "nominal_full_65s_cpa_margin_m": 200.6174123229908,
+      "native_colreg_encounter": "crossing_stand_on",
+      "minimum_chart_depth_m": 630.0,
+      "minimum_hull_gap_from_existing_m": 1702.4878552322527,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 200.6174123229908,
+      "nominal_after_ais_full_margin_m": 40.92859850246271,
+      "predicted_first_lookout_range_m": 425.02793924392483,
+      "predicted_first_lookout_tcpa_s": 142.99997657613147,
+      "predicted_first_lookout_dcpa_m": 89.99998386566591,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 62.627283417080974,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 6495.0,
+      "birth_utc": "2026-11-24T01:53:05Z",
+      "phase": "return",
+      "target_waypoint": "003",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 6775.0,
+      "first_emission_sailing_s": 6525.0,
+      "expected_first_delivery_sailing_s": 6545.0,
+      "accepted_first_action": {
+        "rudder": 11.853350305406547,
+        "flap": 14.999999999999998
+      },
+      "reported_through_mission": true,
+      "birth_s": 6495.0,
+      "center_at_birth_en_m": [
+        -439.80049429640434,
+        9.155387002142884
+      ],
+      "first_emission_s": 6525.0
+    },
+    {
+      "mmsi": 998140071,
+      "name": "OTRANTO LEG 07 CROSSING 1",
+      "callsign": "OL071",
+      "ship_type": 52,
+      "length_metres": 11.0,
+      "beam_metres": 3.2,
+      "course_deg": 269.4292527850614,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.226739695600905,
+        18.756224018729654
+      ],
+      "center_at_trigger_en_m": [
+        276.67143012498514,
+        134.82992602063484
+      ],
+      "velocity_en_mps": [
+        -2.8998561179065514,
+        -0.028887634723927927
+      ],
+      "leg": 7,
+      "slot": 1,
+      "nominal_ownship_intersection_s": 224.51586846260034,
+      "nominal_ship_intersection_s": 62.82809760832666,
+      "nominal_intersection_en_m": [
+        94.47898689904912,
+        133.0149708865262
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 88.0,
+      "planned_dcpa_m": 82.0,
+      "relative_bearing_deg": 30.27253921076081,
+      "initial_range_m": 307.7761998565425,
+      "initial_full_65s_margin_m": 210.7669880505899,
+      "nominal_full_65s_cpa_margin_m": 55.57472027478923,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 657.0,
+      "minimum_hull_gap_from_existing_m": 1606.5047598548492,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 55.57472027478923,
+      "nominal_after_ais_full_margin_m": 34.08799575206117,
+      "predicted_first_lookout_range_m": 292.42152528524804,
+      "predicted_first_lookout_tcpa_s": 82.99997730337869,
+      "predicted_first_lookout_dcpa_m": 82.00001442350745,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 21.060629539656304,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 7555.0,
+      "birth_utc": "2026-11-24T02:10:45Z",
+      "phase": "return",
+      "target_waypoint": "002",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 7835.0,
+      "first_emission_sailing_s": 7585.0,
+      "expected_first_delivery_sailing_s": 7605.0,
+      "accepted_first_action": {
+        "rudder": 5.513156663319445,
+        "flap": 12.98506166380718
+      },
+      "reported_through_mission": true,
+      "birth_s": 7555.0,
+      "center_at_birth_en_m": [
+        276.67143012498514,
+        134.82992602063484
+      ],
+      "first_emission_s": 7585.0
+    },
+    {
+      "mmsi": 998140072,
+      "name": "OTRANTO LEG 07 CROSSING 2",
+      "callsign": "OL072",
+      "ship_type": 52,
+      "length_metres": 12.0,
+      "beam_metres": 3.5,
+      "course_deg": 118.42925278506138,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.226739695600905,
+        18.756224018729654
+      ],
+      "center_at_trigger_en_m": [
+        -194.2397014959116,
+        285.6634430687838
+      ],
+      "velocity_en_mps": [
+        2.5502763118101366,
+        -1.380612448669099
+      ],
+      "leg": 7,
+      "slot": 2,
+      "nominal_ownship_intersection_s": 220.08993720571317,
+      "nominal_ship_intersection_s": 112.47530804747736,
+      "nominal_intersection_en_m": [
+        92.6034122811179,
+        130.37863261054486
+      ],
+      "designed_approach_side": "port",
+      "planned_tcpa_s": 116.0,
+      "planned_dcpa_m": 78.0,
+      "relative_bearing_deg": -67.9602913715101,
+      "initial_range_m": 345.44560258184373,
+      "initial_full_65s_margin_m": 247.91439217253898,
+      "nominal_full_65s_cpa_margin_m": 109.47262790817203,
+      "native_colreg_encounter": "crossing_stand_on",
+      "minimum_chart_depth_m": 666.0,
+      "minimum_hull_gap_from_existing_m": 2464.003691451343,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 109.47262790817203,
+      "nominal_after_ais_full_margin_m": 29.36079532871041,
+      "predicted_first_lookout_range_m": 331.5439096979948,
+      "predicted_first_lookout_tcpa_s": 110.99998617251649,
+      "predicted_first_lookout_dcpa_m": 78.00003730564687,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 21.060629539656304,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 7555.0,
+      "birth_utc": "2026-11-24T02:10:45Z",
+      "phase": "return",
+      "target_waypoint": "002",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 7835.0,
+      "first_emission_sailing_s": 7585.0,
+      "expected_first_delivery_sailing_s": 7605.0,
+      "accepted_first_action": {
+        "rudder": 5.513156663319445,
+        "flap": 12.98506166380718
+      },
+      "reported_through_mission": true,
+      "birth_s": 7555.0,
+      "center_at_birth_en_m": [
+        -194.2397014959116,
+        285.6634430687838
+      ],
+      "first_emission_s": 7585.0
+    },
+    {
+      "mmsi": 998140073,
+      "name": "OTRANTO LEG 07 CROSSING 3",
+      "callsign": "OL073",
+      "ship_type": 52,
+      "length_metres": 13.0,
+      "beam_metres": 4.0,
+      "course_deg": 290.4292527850614,
+      "speed_mps": 2.65,
+      "origin_latitude_longitude": [
+        40.226739695600905,
+        18.756224018729654
+      ],
+      "center_at_trigger_en_m": [
+        419.7929976352235,
+        -135.90695763524198
+      ],
+      "velocity_en_mps": [
+        -2.4833253384348994,
+        0.9249839260696328
+      ],
+      "leg": 7,
+      "slot": 3,
+      "nominal_ownship_intersection_s": 28.431962451866173,
+      "nominal_ship_intersection_s": 164.4602826142519,
+      "nominal_intersection_en_m": [
+        11.384610653087261,
+        16.216160259810096
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 148.0,
+      "planned_dcpa_m": 87.0,
+      "relative_bearing_deg": 74.19307530540715,
+      "initial_range_m": 441.2446736191092,
+      "initial_full_65s_margin_m": 343.16272795543676,
+      "nominal_full_65s_cpa_margin_m": 201.68437265860325,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 657.0,
+      "minimum_hull_gap_from_existing_m": 1441.938913266168,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 201.68437265860325,
+      "nominal_after_ais_full_margin_m": 37.937379178844786,
+      "predicted_first_lookout_range_m": 427.32354564957444,
+      "predicted_first_lookout_tcpa_s": 142.99995870273918,
+      "predicted_first_lookout_dcpa_m": 87.00001368717511,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 21.060629539656304,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 7555.0,
+      "birth_utc": "2026-11-24T02:10:45Z",
+      "phase": "return",
+      "target_waypoint": "002",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 7835.0,
+      "first_emission_sailing_s": 7585.0,
+      "expected_first_delivery_sailing_s": 7605.0,
+      "accepted_first_action": {
+        "rudder": 5.513156663319445,
+        "flap": 12.98506166380718
+      },
+      "reported_through_mission": true,
+      "birth_s": 7555.0,
+      "center_at_birth_en_m": [
+        419.7929976352235,
+        -135.90695763524198
+      ],
+      "first_emission_s": 7585.0
+    },
+    {
+      "mmsi": 998140081,
+      "name": "OTRANTO LEG 08 CROSSING 1",
+      "callsign": "OL081",
+      "ship_type": 52,
+      "length_metres": 11.0,
+      "beam_metres": 3.2,
+      "course_deg": 126.70012621897993,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22841308387243,
+        18.750151256122827
+      ],
+      "center_at_trigger_en_m": [
+        -310.9685034232805,
+        11.447390991229577
+      ],
+      "velocity_en_mps": [
+        2.3251455503630383,
+        -1.7331180483818647
+      ],
+      "leg": 8,
+      "slot": 1,
+      "nominal_ownship_intersection_s": 150.3180397436859,
+      "nominal_ship_intersection_s": 71.99494789423659,
+      "nominal_intersection_en_m": [
+        -143.5697706783775,
+        -113.32835259658374
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 88.0,
+      "planned_dcpa_m": 78.0,
+      "relative_bearing_deg": 40.08370948084925,
+      "initial_range_m": 311.17913310795905,
+      "initial_full_65s_margin_m": 214.16992130200643,
+      "nominal_full_65s_cpa_margin_m": 54.81079106162119,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 640.0,
+      "minimum_hull_gap_from_existing_m": 3199.5161164635324,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 54.81079106162119,
+      "nominal_after_ais_full_margin_m": 30.108360275540917,
+      "predicted_first_lookout_range_m": 294.6338892325183,
+      "predicted_first_lookout_tcpa_s": 83.0000406790808,
+      "predicted_first_lookout_dcpa_m": 78.00004155347716,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 66.9678628787399,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 9385.0,
+      "birth_utc": "2026-11-24T02:41:15Z",
+      "phase": "return",
+      "target_waypoint": "001",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 9665.0,
+      "first_emission_sailing_s": 9415.0,
+      "expected_first_delivery_sailing_s": 9435.0,
+      "accepted_first_action": {
+        "rudder": 1.498317716854052,
+        "flap": -13.323277449280386
+      },
+      "reported_through_mission": true,
+      "birth_s": 9385.0,
+      "center_at_birth_en_m": [
+        -310.9685034232805,
+        11.447390991229577
+      ],
+      "first_emission_s": 9415.0
+    },
+    {
+      "mmsi": 998140082,
+      "name": "OTRANTO LEG 08 CROSSING 2",
+      "callsign": "OL082",
+      "ship_type": 52,
+      "length_metres": 12.0,
+      "beam_metres": 3.5,
+      "course_deg": 148.70012621897993,
+      "speed_mps": 2.9,
+      "origin_latitude_longitude": [
+        40.22841308387243,
+        18.750151256122827
+      ],
+      "center_at_trigger_en_m": [
+        -238.52616503682395,
+        267.16758344651464
+      ],
+      "velocity_en_mps": [
+        1.506599965722452,
+        -2.477933926335629
+      ],
+      "leg": 8,
+      "slot": 2,
+      "nominal_ownship_intersection_s": 53.84040267922051,
+      "nominal_ship_intersection_s": 124.18654949782804,
+      "nominal_intersection_en_m": [
+        -51.42671382020667,
+        -40.55848074871228
+      ],
+      "designed_approach_side": "starboard",
+      "planned_tcpa_s": 116.0,
+      "planned_dcpa_m": 82.0,
+      "relative_bearing_deg": 86.21713362462356,
+      "initial_range_m": 358.1525499725285,
+      "initial_full_65s_margin_m": 260.6213395632237,
+      "nominal_full_65s_cpa_margin_m": 117.22920038402003,
+      "native_colreg_encounter": "crossing_give_way",
+      "minimum_chart_depth_m": 647.0,
+      "minimum_hull_gap_from_existing_m": 3220.2183655396516,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 117.22920038402003,
+      "nominal_after_ais_full_margin_m": 33.361945111865104,
+      "predicted_first_lookout_range_m": 343.50134523986594,
+      "predicted_first_lookout_tcpa_s": 111.00003042018238,
+      "predicted_first_lookout_dcpa_m": 81.99993598931451,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 66.9678628787399,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 9385.0,
+      "birth_utc": "2026-11-24T02:41:15Z",
+      "phase": "return",
+      "target_waypoint": "001",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 9665.0,
+      "first_emission_sailing_s": 9415.0,
+      "expected_first_delivery_sailing_s": 9435.0,
+      "accepted_first_action": {
+        "rudder": 1.498317716854052,
+        "flap": -13.323277449280386
+      },
+      "reported_through_mission": true,
+      "birth_s": 9385.0,
+      "center_at_birth_en_m": [
+        -238.52616503682395,
+        267.16758344651464
+      ],
+      "first_emission_s": 9415.0
+    },
+    {
+      "mmsi": 998140083,
+      "name": "OTRANTO LEG 08 CROSSING 3",
+      "callsign": "OL083",
+      "ship_type": 52,
+      "length_metres": 13.0,
+      "beam_metres": 4.0,
+      "course_deg": 314.7001262189799,
+      "speed_mps": 2.65,
+      "origin_latitude_longitude": [
+        40.22841308387243,
+        18.750151256122827
+      ],
+      "center_at_trigger_en_m": [
+        63.90510859624891,
+        -413.5229592468064
+      ],
+      "velocity_en_mps": [
+        -1.8836144994935997,
+        1.8640001119360148
+      ],
+      "leg": 8,
+      "slot": 3,
+      "nominal_ownship_intersection_s": 206.14985349658207,
+      "nominal_ship_intersection_s": 138.45628302059225,
+      "nominal_intersection_en_m": [
+        -196.89315364732815,
+        -155.44043219817794
+      ],
+      "designed_approach_side": "port",
+      "planned_tcpa_s": 148.0,
+      "planned_dcpa_m": 78.0,
+      "relative_bearing_deg": -60.80940895616885,
+      "initial_range_m": 418.4317157302184,
+      "initial_full_65s_margin_m": 320.34977006654594,
+      "nominal_full_65s_cpa_margin_m": 185.25292050665144,
+      "native_colreg_encounter": "crossing_stand_on",
+      "minimum_chart_depth_m": 640.0,
+      "minimum_hull_gap_from_existing_m": 4061.429833735729,
+      "predicted_first_lookout_s": 5.0,
+      "nominal_first_ais_delivery_s": 50.0,
+      "nominal_pre_ais_full_margin_m": 185.25292050665144,
+      "nominal_after_ais_full_margin_m": 28.93840992281767,
+      "predicted_first_lookout_range_m": 404.8449390127345,
+      "predicted_first_lookout_tcpa_s": 143.00000351811582,
+      "predicted_first_lookout_dcpa_m": 77.99997244163146,
+      "predicted_first_lookout_colreg_ensemble_satisfied": 9,
+      "predicted_first_lookout_colreg_ensemble_total": 9,
+      "minimum_triplet_hull_gap_m": 66.9678628787399,
+      "common_first_lookout_ensemble_satisfied": 9,
+      "birth_sailing_s": 9385.0,
+      "birth_utc": "2026-11-24T02:41:15Z",
+      "phase": "return",
+      "target_waypoint": "001",
+      "traffic_epoch_utc": "2026-11-24T00:00:40Z",
+      "first_emission_traffic_s": 9665.0,
+      "first_emission_sailing_s": 9415.0,
+      "expected_first_delivery_sailing_s": 9435.0,
+      "accepted_first_action": {
+        "rudder": 1.498317716854052,
+        "flap": -13.323277449280386
+      },
+      "reported_through_mission": true,
+      "birth_s": 9385.0,
+      "center_at_birth_en_m": [
+        63.90510859624891,
+        -413.5229592468064
+      ],
+      "first_emission_s": 9415.0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "route_name": "otranto_001_002_test",
+  "route": [
+    {
+      "latitude": 40.225,
+      "longitude": 18.746666667,
+      "name": "001"
+    },
+    {
+      "latitude": 40.228333333,
+      "longitude": 18.75,
+      "name": "002"
+    }
+  ],
+  "return_to_start": false,
+  "expected_waypoints": [
+    [
+      "outbound",
+      "002"
+    ]
+  ],
+  "source_replay_sha256": "b7540030457ebcc125bc16d8895a6d5d4f80bc039f712394b5afec70e1d138d4",
+  "source_fields": [
+    "route_name",
+    "route"
+  ]
+}

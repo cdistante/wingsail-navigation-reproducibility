@@ -1,0 +1,23 @@
+{
+  "run_id": "naples__diffusion_direct",
+  "route": "naples",
+  "method": "diffusion_direct",
+  "method_label": "Anisotropic Diffusion · Direct acados",
+  "directory": "runs/naples__diffusion_direct",
+  "route_file": "v2_source/current_route/naples_8_8nm_round_trip.gpx",
+  "departure": "2026-09-30T13:00:00Z",
+  "scope": "bounded_progress",
+  "radius_m": 100,
+  "cap_s": 10800,
+  "dt_s": 5,
+  "chart": "v2_source/data/bathymetry/gebco_2026_n44.0_s37.0_w14.0_e22.0.nc",
+  "prediction_model": "fossen_3dof",
+  "plant": "fossen_6dof",
+  "controller": "acados-direct",
+  "planner": "diffusion",
+  "return_to_start": false,
+  "environment": "native archived wind, current and waves",
+  "ais": false,
+  "heading_deg": 45,
+  "initial_flap_deg": -10
+}

@@ -1,0 +1,30 @@
+{
+  "plant_model": "fossen_6dof",
+  "prediction_model": "fossen_6dof",
+  "request_utc": "2026-11-24T00:00:00Z",
+  "traffic_fixture": "reproducibility_repository/data/results/otranto_native_schedule_veto/fixtures/crossing_fan/ground_truth.json",
+  "underway_traffic_fixture": "reproducibility_repository/data/results/otranto_native_schedule_veto/underway_fixtures/crossing_fan/ground_truth.json",
+  "marine_inputs": {
+    "current": {
+      "path": "data/results/november_full_forcing_replay_20261126/inputs/current/current.nc",
+      "sha256": "5b5808fa95d6508ea3d79618c28d7dc4b039bcc5a2f2c55854c48b410bce7a00"
+    },
+    "wave": {
+      "path": "data/results/november_full_forcing_replay_20261126/inputs/waves/med-arco/wave.nc",
+      "sha256": "dbc8b71b0e64e184637c92a2ae7cd24e92c2544915e2a8b47e0583f1b781f4ad"
+    }
+  },
+  "departure_utc": "2026-11-24T00:00:00Z",
+  "encounter_id": "crossing_fan",
+  "reference_launch_utc": "2026-11-24T00:04:50Z",
+  "reference_wind_manifest_sha256": "43a5589130a3e4df3a4b073d970f8eeef4a3eafde12107d2293988066da6b377",
+  "reference_experiment_sha256": "def94212b173cd0e7c3ddbca86d6c2d55e54037cdc50072a76dc08f62393f228",
+  "screening_model": "fossen_6dof",
+  "model_sources_sha256": {
+    "fossen_6dof.py": "fd5d93803b4b347cb55ecd8c44fe81ecb6c5595096c787f5d01699784a4b5f3e",
+    "acados_nmpc.py": "640a2c64357952a6208eb809253d16835dce146a01d4d1c401369ccc922b0553",
+    "acados_fossen_6dof.py": "f60f9661614b34cfdf61302f186ccd7c59491da731b684350648348bbbfe6e88",
+    "run_legacy_fossen.py": "10f76043ee281edd246880669d0980ddb7c2e257cce4ff4fe38a60240009df02",
+    "fossen_6dof_integration.py": "3cad320f160b9842e6d7372b496fa3b3712993ab18195a7376e27882b66d6275"
+  }
+}

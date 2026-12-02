@@ -1,0 +1,43 @@
+{
+  "case": "brindisi_23_1035",
+  "arm": "physics",
+  "status": "completed",
+  "ordered_waypoints": true,
+  "captures": 2,
+  "expected_captures": 2,
+  "waypoint_arrivals": [
+    {
+      "phase": "outbound",
+      "waypoint": "002",
+      "step": 284,
+      "distance_metres": 47.46046718114873,
+      "elapsed_s": 1420.0
+    },
+    {
+      "phase": "outbound",
+      "waypoint": "003",
+      "step": 407,
+      "distance_metres": 46.35408807354244,
+      "elapsed_s": 2035.0
+    }
+  ],
+  "sailing_seconds": 2035.0,
+  "sailed_m": 1753.5562637723078,
+  "recorded_ais_max_age_end_s": 65.0,
+  "minimum_truth_full_m": 108.03857239477591,
+  "minimum_report_full_m": 108.03954595078284,
+  "minimum_truth_nominal_m": 124.06549949500784,
+  "truth_buffer_violations": 0,
+  "report_buffer_violations": 0,
+  "reserve_m": 3.0,
+  "timed_attempts": 407,
+  "max_decision_s": 0.26844504100154154,
+  "decision_p95_s": 0.046279287300421496,
+  "decisions_at_or_above_5s": 0,
+  "applied_actions": 407,
+  "max_position_reconstruction_error_m": 0.0,
+  "solver_nx": 9,
+  "solver_nu": 2,
+  "replay_sha256": "db02132948f28e5b865609f6ed58791f06d0926a79be1139802fb6be3c6cc366",
+  "state_trajectory_sha256": "13c1b6917c032335f0dc0166fbf51ffd808cc0efeec19756f7a6d433188a1b62"
+}
