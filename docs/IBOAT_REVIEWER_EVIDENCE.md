@@ -2,16 +2,16 @@
 
 `paper-v1.4.1` provides the evidence for the architecture-focused manuscript
 *Closed-Loop Navigation of an Autonomous Wingsail Vessel with Forecast Tacking
-and Time-Aware AIS*. Download the [reviewer evidence archive](https://github.com/cdistante/wingsail-navigation-reproducibility/releases/download/paper-v1.4.1/reviewer_evidence.zip)
+and Time-Aware AIS*. Download the [reviewer evidence archive](https://github.com/cdistante/wingsail-navigation-reproducibility/releases/download/paper-v1.4/reviewer_evidence.zip)
 and [SHA-256 checksums](../releases/paper-v1.4.1/SHA256SUMS), or use the checkout below.
 
 ## Verify from a clean checkout
 
 ```sh
-git clone --depth 1 --branch paper-v1.4.1 --single-branch \
+git clone --depth 1 --branch reviewer-evidence-v1.4.1 --single-branch \
   https://github.com/cdistante/wingsail-navigation-reproducibility.git
 cd wingsail-navigation-reproducibility/releases/paper-v1.4.1
-release=https://github.com/cdistante/wingsail-navigation-reproducibility/releases/download/paper-v1.4.1
+release=https://github.com/cdistante/wingsail-navigation-reproducibility/releases/download/paper-v1.4
 curl --fail --location --remote-name "$release/reviewer_evidence.zip"
 shasum -a 256 -c SHA256SUMS
 python3 -m zipfile -e reviewer_evidence.zip .
@@ -19,6 +19,8 @@ cd reviewer_evidence
 python3 verify.py
 ```
 
+The corrected checkout contains the byte-exact Taranto CSVs. The ZIP is the
+original public asset from `paper-v1.4`, bound by the checksums in this checkout.
 The checkout and archive are public. Use Python 3.9 or later and its standard
 library. On systems with `sha256sum`, use `sha256sum -c SHA256SUMS` for the
 outer integrity check. `python3 verify.py --json` emits a machine-readable

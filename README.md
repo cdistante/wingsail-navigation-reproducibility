@@ -3,7 +3,7 @@
 ## I-Boat architecture edition
 
 The `paper-v1.4.1` release provides the [current reviewer guide](docs/IBOAT_REVIEWER_EVIDENCE.md),
-the [reviewer evidence archive](https://github.com/cdistante/wingsail-navigation-reproducibility/releases/download/paper-v1.4.1/reviewer_evidence.zip) and the
+the [reviewer evidence archive](https://github.com/cdistante/wingsail-navigation-reproducibility/releases/download/paper-v1.4/reviewer_evidence.zip) and the
 [Taranto recentered-chart comparison](docs/IBOAT_REVIEWER_EVIDENCE.md#taranto-recentered-chart-comparison).
 Public HTTPS checkout and offline verification require no login.
 
