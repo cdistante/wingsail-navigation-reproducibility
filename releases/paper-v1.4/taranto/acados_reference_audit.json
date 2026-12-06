@@ -1,0 +1,706 @@
+{
+  "runs": {
+    "gamma": {
+      "leg_counts": [
+        {
+          "arm": "gamma",
+          "from": "001",
+          "waypoint": "002",
+          "applied_updates": 317,
+          "native_input_calls": 269,
+          "updates_without_acados_input": 48,
+          "applied_acados": 269,
+          "raster_input_applied": 8,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 255,
+          "raster_candidates_sent": 8,
+          "source_raster ETA": 8,
+          "source_AIS supervision": 48,
+          "source_planner reactive backup": 6
+        },
+        {
+          "arm": "gamma",
+          "from": "002",
+          "waypoint": "003",
+          "applied_updates": 448,
+          "native_input_calls": 415,
+          "updates_without_acados_input": 33,
+          "applied_acados": 415,
+          "raster_input_applied": 94,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 312,
+          "raster_candidates_sent": 94,
+          "source_raster ETA": 94,
+          "source_AIS supervision": 39,
+          "source_planner reactive backup": 3
+        },
+        {
+          "arm": "gamma",
+          "from": "003",
+          "waypoint": "004",
+          "applied_updates": 274,
+          "native_input_calls": 268,
+          "updates_without_acados_input": 6,
+          "applied_acados": 268,
+          "raster_input_applied": 17,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 246,
+          "raster_candidates_sent": 17,
+          "source_AIS supervision": 6,
+          "source_planner reactive backup": 5,
+          "source_raster ETA": 17
+        },
+        {
+          "arm": "gamma",
+          "from": "004",
+          "waypoint": "005",
+          "applied_updates": 449,
+          "native_input_calls": 449,
+          "updates_without_acados_input": 0,
+          "applied_acados": 449,
+          "raster_input_applied": 289,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 160,
+          "raster_candidates_sent": 289,
+          "source_raster ETA": 289
+        },
+        {
+          "arm": "gamma",
+          "from": "005",
+          "waypoint": "006",
+          "applied_updates": 396,
+          "native_input_calls": 396,
+          "updates_without_acados_input": 0,
+          "applied_acados": 396,
+          "raster_input_applied": 117,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 279,
+          "raster_candidates_sent": 117,
+          "source_raster ETA": 117
+        },
+        {
+          "arm": "gamma",
+          "from": "006",
+          "waypoint": "007",
+          "applied_updates": 412,
+          "native_input_calls": 411,
+          "updates_without_acados_input": 1,
+          "applied_acados": 411,
+          "raster_input_applied": 0,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 410,
+          "raster_candidates_sent": 0,
+          "source_AIS supervision": 1,
+          "source_planner reactive backup": 1
+        },
+        {
+          "arm": "gamma",
+          "from": "007",
+          "waypoint": "008",
+          "applied_updates": 815,
+          "native_input_calls": 812,
+          "updates_without_acados_input": 3,
+          "applied_acados": 812,
+          "raster_input_applied": 95,
+          "superseded_or_unapplied_inputs": 0,
+          "source_planner reactive backup": 39,
+          "raster_candidates_sent": 95,
+          "source_shared forecast": 678,
+          "source_AIS supervision": 3,
+          "source_raster ETA": 95
+        },
+        {
+          "arm": "gamma",
+          "from": "008",
+          "waypoint": "009",
+          "applied_updates": 636,
+          "native_input_calls": 617,
+          "updates_without_acados_input": 19,
+          "applied_acados": 617,
+          "raster_input_applied": 110,
+          "superseded_or_unapplied_inputs": 0,
+          "source_automatic offshore aim": 91,
+          "raster_candidates_sent": 110,
+          "source_shared forecast": 412,
+          "source_raster ETA": 110,
+          "source_AIS supervision": 22,
+          "source_planner reactive backup": 1
+        },
+        {
+          "arm": "gamma",
+          "from": "009",
+          "waypoint": "010",
+          "applied_updates": 558,
+          "native_input_calls": 558,
+          "updates_without_acados_input": 0,
+          "applied_acados": 558,
+          "raster_input_applied": 12,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 546,
+          "raster_candidates_sent": 12,
+          "source_raster ETA": 12
+        },
+        {
+          "arm": "gamma",
+          "from": "010",
+          "waypoint": "011",
+          "applied_updates": 470,
+          "native_input_calls": 470,
+          "updates_without_acados_input": 0,
+          "applied_acados": 470,
+          "raster_input_applied": 89,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 374,
+          "raster_candidates_sent": 89,
+          "source_planner reactive backup": 7,
+          "source_raster ETA": 89
+        },
+        {
+          "arm": "gamma",
+          "from": "011",
+          "waypoint": "012",
+          "applied_updates": 434,
+          "native_input_calls": 434,
+          "updates_without_acados_input": 0,
+          "applied_acados": 434,
+          "raster_input_applied": 259,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 175,
+          "raster_candidates_sent": 259,
+          "source_raster ETA": 259
+        },
+        {
+          "arm": "gamma",
+          "from": "012",
+          "waypoint": "Taranto",
+          "applied_updates": 409,
+          "native_input_calls": 409,
+          "updates_without_acados_input": 0,
+          "applied_acados": 409,
+          "raster_input_applied": 145,
+          "superseded_or_unapplied_inputs": 0,
+          "source_raster ETA": 145,
+          "raster_candidates_sent": 145,
+          "source_shared forecast": 264
+        }
+      ],
+      "reference_violations": [],
+      "unapplied_terminal_input_calls": 0,
+      "baseline_first_difference": {
+        "state": null,
+        "commands": null,
+        "reference": null,
+        "raw_path": null,
+        "length": null
+      },
+      "baseline_replay_sha256": "f5163d763555ae0743609b241b5c99bba42e10575b83c02b0ee772d5c0e03388",
+      "replay_sha256": "e7d7f617ca3eaf201d5a06ac62f2b4abebc72f1f2b7b21d0007c3080a29bceef",
+      "native_log_sha256": "f7474c506caf0715e699bc0bdf1a6ce68f2fa685ca412afa4c02b4198e6ad269"
+    },
+    "diffusion": {
+      "leg_counts": [
+        {
+          "arm": "diffusion",
+          "from": "001",
+          "waypoint": "002",
+          "applied_updates": 317,
+          "native_input_calls": 269,
+          "updates_without_acados_input": 48,
+          "applied_acados": 269,
+          "raster_input_applied": 8,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 255,
+          "raster_candidates_sent": 8,
+          "source_raster ETA": 8,
+          "source_AIS supervision": 48,
+          "source_planner reactive backup": 6
+        },
+        {
+          "arm": "diffusion",
+          "from": "002",
+          "waypoint": "003",
+          "applied_updates": 448,
+          "native_input_calls": 415,
+          "updates_without_acados_input": 33,
+          "applied_acados": 415,
+          "raster_input_applied": 94,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 312,
+          "raster_candidates_sent": 94,
+          "source_raster ETA": 94,
+          "source_AIS supervision": 39,
+          "source_planner reactive backup": 3
+        },
+        {
+          "arm": "diffusion",
+          "from": "003",
+          "waypoint": "004",
+          "applied_updates": 274,
+          "native_input_calls": 268,
+          "updates_without_acados_input": 6,
+          "applied_acados": 268,
+          "raster_input_applied": 17,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 246,
+          "raster_candidates_sent": 17,
+          "source_AIS supervision": 6,
+          "source_planner reactive backup": 5,
+          "source_raster ETA": 17
+        },
+        {
+          "arm": "diffusion",
+          "from": "004",
+          "waypoint": "005",
+          "applied_updates": 449,
+          "native_input_calls": 449,
+          "updates_without_acados_input": 0,
+          "applied_acados": 449,
+          "raster_input_applied": 289,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 160,
+          "raster_candidates_sent": 289,
+          "source_raster ETA": 289
+        },
+        {
+          "arm": "diffusion",
+          "from": "005",
+          "waypoint": "006",
+          "applied_updates": 396,
+          "native_input_calls": 396,
+          "updates_without_acados_input": 0,
+          "applied_acados": 396,
+          "raster_input_applied": 117,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 279,
+          "raster_candidates_sent": 117,
+          "source_raster ETA": 117
+        },
+        {
+          "arm": "diffusion",
+          "from": "006",
+          "waypoint": "007",
+          "applied_updates": 412,
+          "native_input_calls": 411,
+          "updates_without_acados_input": 1,
+          "applied_acados": 411,
+          "raster_input_applied": 0,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 410,
+          "raster_candidates_sent": 0,
+          "source_AIS supervision": 1,
+          "source_planner reactive backup": 1
+        },
+        {
+          "arm": "diffusion",
+          "from": "007",
+          "waypoint": "008",
+          "applied_updates": 815,
+          "native_input_calls": 812,
+          "updates_without_acados_input": 3,
+          "applied_acados": 812,
+          "raster_input_applied": 95,
+          "superseded_or_unapplied_inputs": 0,
+          "source_planner reactive backup": 39,
+          "raster_candidates_sent": 95,
+          "source_shared forecast": 678,
+          "source_AIS supervision": 3,
+          "source_raster ETA": 95
+        },
+        {
+          "arm": "diffusion",
+          "from": "008",
+          "waypoint": "009",
+          "applied_updates": 636,
+          "native_input_calls": 617,
+          "updates_without_acados_input": 19,
+          "applied_acados": 617,
+          "raster_input_applied": 110,
+          "superseded_or_unapplied_inputs": 0,
+          "source_automatic offshore aim": 91,
+          "raster_candidates_sent": 110,
+          "source_shared forecast": 412,
+          "source_raster ETA": 110,
+          "source_AIS supervision": 22,
+          "source_planner reactive backup": 1
+        },
+        {
+          "arm": "diffusion",
+          "from": "009",
+          "waypoint": "010",
+          "applied_updates": 562,
+          "native_input_calls": 562,
+          "updates_without_acados_input": 0,
+          "applied_acados": 562,
+          "raster_input_applied": 8,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 554,
+          "raster_candidates_sent": 8,
+          "source_raster ETA": 8
+        },
+        {
+          "arm": "diffusion",
+          "from": "010",
+          "waypoint": "011",
+          "applied_updates": 469,
+          "native_input_calls": 469,
+          "updates_without_acados_input": 0,
+          "applied_acados": 469,
+          "raster_input_applied": 88,
+          "superseded_or_unapplied_inputs": 0,
+          "source_shared forecast": 373,
+          "raster_candidates_sent": 88,
+          "source_planner reactive backup": 8,
+          "source_raster ETA": 88
+        },
+        {
+          "arm": "diffusion",
+          "from": "011",
+          "waypoint": "012",
+          "applied_updates": 512,
+          "native_input_calls": 512,
+          "updates_without_acados_input": 0,
+          "applied_acados": 512,
+          "raster_input_applied": 205,
+          "superseded_or_unapplied_inputs": 0,
+          "source_raster ETA": 205,
+          "raster_candidates_sent": 205,
+          "source_shared forecast": 307
+        },
+        {
+          "arm": "diffusion",
+          "from": "012",
+          "waypoint": "Taranto",
+          "applied_updates": 405,
+          "native_input_calls": 405,
+          "updates_without_acados_input": 0,
+          "applied_acados": 405,
+          "raster_input_applied": 147,
+          "superseded_or_unapplied_inputs": 0,
+          "source_raster ETA": 147,
+          "raster_candidates_sent": 147,
+          "source_shared forecast": 258
+        }
+      ],
+      "reference_violations": [],
+      "unapplied_terminal_input_calls": 0,
+      "baseline_first_difference": {
+        "state": null,
+        "commands": null,
+        "reference": null,
+        "raw_path": null,
+        "length": null
+      },
+      "baseline_replay_sha256": "accd9e2389bd92ba5895a20e3f1299095049649cf79673f4729712130ff457bd",
+      "replay_sha256": "6ac6400d21b24fb4260eeaad573b86b0420611b92079dc9a7038c480c3b2243a",
+      "native_log_sha256": "38cb4a8f84c786cfac2b5c510b6aef1534d4b90fbec3126c27c04ce0f44eec03"
+    }
+  },
+  "first_different_raw_path": {
+    "step": 536,
+    "pre_action_state_identical": true,
+    "gamma": {
+      "time_utc": "2026-10-02T09:44:35.000000000",
+      "waypoint": "003",
+      "source": "raster ETA",
+      "used_input": {
+        "observation_utc": "2026-10-02T09:44:35.000000000",
+        "requested_course_deg": 315.0,
+        "requested_bow_deg": 325.9608490330172,
+        "leg_start_lat_lon": [
+          40.44724238530501,
+          17.233625071515032
+        ],
+        "target_lat_lon": [
+          40.450164314152886,
+          17.22978549880898
+        ],
+        "stage_endpoint_east_north_m": [
+          -325.26911934579476,
+          325.2691193455203
+        ],
+        "stage_direction_east_north": [
+          -0.7071067811868458,
+          0.7071067811862491
+        ],
+        "stage_bow_deg": 325.9608490330172
+      },
+      "effective_segment_course_deg": 314.99999999997584,
+      "applied_rudder_deg": -3.7664968634608624,
+      "applied_flap_deg": -14.999999999999993,
+      "raster_candidate_course_deg": 315.0,
+      "raster_selected_edges": 3,
+      "raster_lookahead_m": 460.0,
+      "raster_candidate_mode": "accepted",
+      "raster_candidate_reason": "raster predicted faster",
+      "raster_eta_common_s": 1301.7549740123593,
+      "raster_eta_candidate_s": 1295.4708731215062,
+      "raster_path": [
+        [
+          20,
+          20
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          17,
+          17
+        ]
+      ]
+    },
+    "diffusion": {
+      "time_utc": "2026-10-02T09:44:35.000000000",
+      "waypoint": "003",
+      "source": "raster ETA",
+      "used_input": {
+        "observation_utc": "2026-10-02T09:44:35.000000000",
+        "requested_course_deg": 315.0,
+        "requested_bow_deg": 325.9608490330172,
+        "leg_start_lat_lon": [
+          40.44724238530501,
+          17.233625071515032
+        ],
+        "target_lat_lon": [
+          40.450164314152886,
+          17.22978549880898
+        ],
+        "stage_endpoint_east_north_m": [
+          -325.26911934579476,
+          325.2691193455203
+        ],
+        "stage_direction_east_north": [
+          -0.7071067811868458,
+          0.7071067811862491
+        ],
+        "stage_bow_deg": 325.9608490330172
+      },
+      "effective_segment_course_deg": 314.99999999997584,
+      "applied_rudder_deg": -3.7664968634608624,
+      "applied_flap_deg": -14.999999999999993,
+      "raster_candidate_course_deg": 315.0,
+      "raster_selected_edges": 4,
+      "raster_lookahead_m": 460.0,
+      "raster_candidate_mode": "accepted",
+      "raster_candidate_reason": "raster predicted faster",
+      "raster_eta_common_s": 1301.7549740123593,
+      "raster_eta_candidate_s": 1295.4708731215062,
+      "raster_path": [
+        [
+          20,
+          20
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          17
+        ]
+      ]
+    }
+  },
+  "first_different_applied_acados_input": {
+    "step": 3895,
+    "pre_action_state_identical": true,
+    "gamma": {
+      "time_utc": "2026-10-02T14:24:30.000000000",
+      "waypoint": "010",
+      "source": "raster ETA",
+      "used_input": {
+        "observation_utc": "2026-10-02T14:24:30.000000000",
+        "requested_course_deg": 116.56505117707799,
+        "requested_bow_deg": 103.89624295330336,
+        "leg_start_lat_lon": [
+          40.40091526004981,
+          17.208413093459406
+        ],
+        "target_lat_lon": [
+          40.39906726998576,
+          17.213266467662976
+        ],
+        "stage_endpoint_east_north_m": [
+          411.43650786068395,
+          -205.718253930047
+        ],
+        "stage_direction_east_north": [
+          0.8944271910001723,
+          -0.44721359549944495
+        ],
+        "stage_bow_deg": 103.89624295330336
+      },
+      "effective_segment_course_deg": 116.56505117704515,
+      "applied_rudder_deg": -2.8456040223346064,
+      "applied_flap_deg": 14.999999999997089,
+      "raster_candidate_course_deg": 116.56505117707799,
+      "raster_selected_edges": 4,
+      "raster_lookahead_m": 460.0,
+      "raster_candidate_mode": "accepted",
+      "raster_candidate_reason": "raster predicted faster",
+      "raster_eta_common_s": 3816.593134761201,
+      "raster_eta_candidate_s": 3810.4045867726704,
+      "raster_path": [
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          22,
+          25
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          22,
+          27
+        ],
+        [
+          22,
+          28
+        ]
+      ]
+    },
+    "diffusion": {
+      "time_utc": "2026-10-02T14:24:30.000000000",
+      "waypoint": "010",
+      "source": "shared forecast",
+      "used_input": {
+        "observation_utc": "2026-10-02T14:24:30.000000000",
+        "requested_course_deg": 100.92400120124925,
+        "requested_bow_deg": 84.08461631365543,
+        "leg_start_lat_lon": [
+          40.40091526004981,
+          17.208413093459406
+        ],
+        "target_lat_lon": [
+          40.400719488594355,
+          17.209745071139963
+        ],
+        "stage_endpoint_east_north_m": [
+          112.91613266413604,
+          -21.7932784209313
+        ],
+        "stage_direction_east_north": [
+          0.98187941446492,
+          -0.1895067688765386
+        ],
+        "stage_bow_deg": 84.08461631365543
+      },
+      "effective_segment_course_deg": 100.92400120115686,
+      "applied_rudder_deg": 6.991283315181835,
+      "applied_flap_deg": 14.999999999999845,
+      "raster_candidate_course_deg": 90.0,
+      "raster_selected_edges": null,
+      "raster_lookahead_m": 460.0,
+      "raster_candidate_mode": "fallback",
+      "raster_candidate_reason": "no current-aware sailable trim",
+      "raster_eta_common_s": null,
+      "raster_eta_candidate_s": null,
+      "raster_path": [
+        [
+          20,
+          20
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          20,
+          23
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          20,
+          26
+        ],
+        [
+          20,
+          27
+        ],
+        [
+          20,
+          28
+        ],
+        [
+          20,
+          29
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          20,
+          31
+        ],
+        [
+          20,
+          32
+        ],
+        [
+          19,
+          31
+        ],
+        [
+          19,
+          32
+        ],
+        [
+          18,
+          31
+        ],
+        [
+          18,
+          32
+        ]
+      ]
+    }
+  }
+}
